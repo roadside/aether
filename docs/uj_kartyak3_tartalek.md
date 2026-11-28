@@ -122,11 +122,11 @@ Keresés: Ixodes scapularis range expansion climate|Lyme disease tick warming no
 
 === tiszta_fozes ===
 Korszak: II. (Mérséklés)
-Kérdés: Mennyit segít, ha a nyílt tűz helyett tiszta tűzhelyen főznek az emberek?
+Kérdés: Mennyit segít, ha a nyílt tűz helyett füstmentes tűzhelyen főznek az emberek?
 Röviden: Sok család ma is nyílt tűzön vagy rossz tűzhelyen főz, fával, szénnel vagy trágyával. A füst a házban marad, és megbetegíti az ott élőket.
 Ha kikutatod:
-Mire jó?: A tiszta tűzhely egyszerre véd életet és éghajlatot: kevesebb a füst a házban, és kevesebb korom és metán jut a levegőbe.
-Mi a gond vele?: A tiszta tűzhely és a hozzá való áram vagy gáz sok családnak túl drága. A mostani ütemben 2030-ra is csak az emberek 78%-a főz majd tisztán.
+Mire jó?: A füstmentes tűzhely (például a villany- vagy a gáztűzhely) egyszerre véd életet és éghajlatot: kevesebb a füst a házban, és kevesebb korom és metán jut a levegőbe.
+Mi a gond vele?: Az ilyen tűzhely és a hozzá való áram vagy gáz sok családnak túl drága. A mostani ütemben 2030-ra is csak az emberek 78%-a főz majd füst nélkül.
 Mennyire bizonyított?: Az Egészségügyi Világszervezet adatai szerint nagyjából 2,1 milliárd ember főz nyílt tűzön vagy rossz tűzhelyen. A házban lévő füst 2021-ben a becslés szerint 2,9 millió ember halálát okozta, közülük több mint 309 ezer öt évnél fiatalabb gyerek volt.
 Kérdés angolul: How much does it help if people cook on clean stoves instead of open fires?
 Röviden angolul: Many families still cook on open fires or poor stoves, with wood, coal or dung. The smoke stays in the house and makes the people living there ill.
