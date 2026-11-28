@@ -46,7 +46,13 @@ const MYTH := {"napaktivitas": "A Nap okozza a melegedést, nem az ember.", "koz
 	"tcre": "A levegőben túl kevés a CO2 ahhoz, hogy számítson.", "felhok": "A felhők majd megállítják a melegedést."}
 const MYTH_COLOR := Color("#b9a2ff")
 const LEVELS := ["", "Gyorsabban telnek az évek: egy kör 90 helyett 75 másodpercig tart.", "Érzékenyebb a Föld.", "Egy csoport makacsabb.", "A csoportok könnyebben elbizonytalanodnak.", "Eggyel kevesebb lépésed van."]
-const CDR_NAME := {"erdo": "Erdősítés", "bioszen": "Bioszén", "kozet": "Kőzetmállasztás", "levegoszures": "CO2-szűrés a levegőből", "novenyi_energia": "Növényi energia CO2-tárolással"}
+const CDR_NAME := {"erdo": "Erdősítés", "bioszen": "Bioszén", "kozet": "Kőzetmállasztás", "levegoszures": "CO2-szűrés a levegőből", "novenyi_energia": "Növényi energia CO2-tárolással",
+	"talaj": "Szénmegkötés a talajban", "lap": "Lápok és vizes élőhelyek helyreállítása"}
+const FUSS := ["Fuss és mtsai 2018", "https://doi.org/10.1088/1748-9326/aabf9f"]
+const IPCC12 := ["IPCC 2022", "https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/"]
+## A kivonások forrása (ahol nincs megadva: Fuss és mtsai 2018): [a sáv szövege, források]
+const CDR_SRC := {"talaj": ["Évi %s–%s milliárd tonna CO2 (IPCC 2022; Fuss és mtsai 2018)", [IPCC12, FUSS]],
+	"lap": ["Évi %s–%s milliárd tonna CO2 (IPCC 2022)", [IPCC12]]}
 
 var world: World
 var globe
@@ -3005,8 +3011,9 @@ func _open_cdr() -> void:
 		var c := UI.card(UI.GREEN)
 		var rng: Array = World.CDR[id]
 		c.add_child(UI.label(L.t(CDR_NAME[id]), 19, UI.TEXT, true))
-		c.add_child(UI.label(L.t("Évi %s–%s milliárd tonna CO2 (Fuss és mtsai 2018)") % [L.num_short(rng[0], 1), L.num_short(rng[1], 1)], 15, UI.SOFT))
-		c.add_child(UI.sources(L.t("Forrás:"), [[L.t("Fuss és mtsai 2018"), "https://doi.org/10.1088/1748-9326/aabf9f"]], 13))
+		var src: Array = CDR_SRC.get(id, ["Évi %s–%s milliárd tonna CO2 (Fuss és mtsai 2018)", [FUSS]])
+		c.add_child(UI.label(L.t(src[0]) % [L.num_short(rng[0], 1), L.num_short(rng[1], 1)], 15, UI.SOFT))
+		c.add_child(UI.sources(L.t("Forrás:"), src[1].map(func(x: Array) -> Array: return [L.t(x[0]), x[1]]), 13))
 		var running: bool = world.cdr.any(func(x: Dictionary) -> bool: return x["id"] == id)
 		if running:
 			var grown: bool = world.cdr.any(func(x: Dictionary) -> bool: return x["id"] == id and x.has("gt2"))

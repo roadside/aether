@@ -1061,3 +1061,10 @@ A te döntéseid szerint átírva (nem kell újra lektorálni):
 Új szöveg – még nem lektorált (2026-11-27 20:05):
 - Jelölőnégyzet az Új játék ablakban, a három fokozat alatt: Segítség az első körben, lépésről lépésre
 - Halvány felirat a lebegő történetlap alatt és az ablak címe: %s története (például: Lili története; Zoltán szövege, 2026-11-27 20:50)
+
+Új szöveg – még nem lektorált (2026-11-28 23:20), két új CO2-kivonás:
+- A CO2-kivonás ablakában az új lehetőség neve: Szénmegkötés a talajban  (a „talaj” kártyával indítható)
+- Alatta: Évi 0,6–5 milliárd tonna CO2 (IPCC 2022; Fuss és mtsai 2018)
+- A CO2-kivonás ablakában az új lehetőség neve: Lápok és vizes élőhelyek helyreállítása  (a „láp” kártyával indítható)
+- Alatta: Évi 0,5–2,1 milliárd tonna CO2 (IPCC 2022)
+- A források neve a linken: IPCC 2022

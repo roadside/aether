@@ -18,11 +18,14 @@ const SUMMIT_YEARS := 5                        # ennyi évvel hozza előbbre a c
 const METHANE_CUT := 0.30                      # a Globális Metánvállalás mértéke: −30% (10 év alatt)
 const METHANE_YEARS := 10
 const CDR_YEARS := 20                          # a kivonás ennyi év alatt fut fel (a modell korábbi szabálya)
-const SAVE_VERSION := 12                       # ha a szabályok vagy az adatok változnak, a régi mentés helyett új játék indul
+const SAVE_VERSION := 13                       # ha a szabályok vagy az adatok változnak, a régi mentés helyett új játék indul
 const WAVER_CHANCE := 0.30                     # körönként ekkora eséllyel inog meg egy csoport (játékszabály)
 ## CO2-kivonási programok: kártya -> [a fenntartható sáv alja, teteje] GtCO2/év 2050-re
 ## (Fuss és mtsai 2018, Environ. Res. Lett. 13 063002; az archívum ellenőrzött idézetei szerint).
-const CDR := {"erdo": [0.5, 3.6], "bioszen": [0.5, 2.0], "kozet": [2.0, 4.0], "levegoszures": [0.5, 5.0], "novenyi_energia": [0.5, 5.0]}
+## A talaj alsó határa és a lápok, vizes élőhelyek sávja: IPCC AR6 WG3 (2022), 12. fejezet, 12.6 táblázat
+## (talaj 0,6–9,3; lápok és part menti vizes élőhelyek 0,5–2,1). A talaj felső határa az óvatosabb Fuss 2018 („up to 5”).
+const CDR := {"erdo": [0.5, 3.6], "bioszen": [0.5, 2.0], "kozet": [2.0, 4.0], "levegoszures": [0.5, 5.0], "novenyi_energia": [0.5, 5.0],
+	"talaj": [0.6, 5.0], "lap": [0.5, 2.1]}
 
 var seed_v := 0
 var game_id := 0                 # ennek a játszmának az egyedi száma (ugyanaz a Föld-kód többször is játszható)

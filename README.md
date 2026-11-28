@@ -18,7 +18,7 @@ Valódi adat:
 - Az országcsoportok CO2-kibocsátása: Global Carbon Budget 2026, 2025-ös adat (Our World in Data).
 - A metán részesedése: Jones és mtsai 2025 (Our World in Data), 2024-es adat.
 - A billenőpontok küszöbsávjai: Armstrong McKay és mtsai 2022, Science.
-- A CO2-kivonás lehetséges mértéke: Fuss és mtsai 2018 (a sáv alsó értékével számolunk).
+- A CO2-kivonás lehetséges mértéke: Fuss és mtsai 2018 (a sáv alsó értékével számolunk). Két kivonásnál az IPCC AR6 WG3 (2022) 12. fejezetének 12.6 táblázata a forrás: a lápok és part menti vizes élőhelyek helyreállítása évi 0,5–2,1 milliárd tonna CO2; a talaj szénmegkötésének alsó határa 0,6 (az IPCC sávja 0,6–9,3), a felső határa az óvatosabb Fuss 2018 szerint 5. Hogy a talajnál a két forrás óvatosabb értékeit vesszük, az játékszabály.
 - A tengerszint 2100-ban: IPCC AR6 WG1 9.9 táblázat.
 - A kártyák kérdései, magyarázatai és forrásai (`temak/`).
 - A kártyák kulcsszámai (`adatok/kulcsszamok.json`): egy-egy mondat a megadott tanulmányból, kézzel ellenőrizve. Csak a lektorált mondat jelenik meg a játékban.
