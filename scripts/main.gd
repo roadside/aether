@@ -1569,6 +1569,8 @@ func _pc_fits(gid: String, kind: String) -> bool:
 ## A csoport szereplőjének képeslapja az adott helyzethez. Bemutatkozni csak az első körben mutatkozik be
 ## (a mondatban életkor áll, ami csak 2026–2030-ban igaz; Zoltán döntése, 2026-11-27).
 func _pc_story(g: Dictionary, key: String) -> Dictionary:
+	if str(g["id"]) != _hero_id():       # ebben a játékban csak egy gyerek ír
+		return {}
 	var st := _story(str(g["id"]))
 	if st.is_empty():
 		return {}
@@ -1577,19 +1579,30 @@ func _pc_story(g: Dictionary, key: String) -> Dictionary:
 	var line: Dictionary = Dictionary(st["sorok"]).get("bemutat" if first else key, {})
 	if line.is_empty():
 		return {}
+	var told_rows: Array = _sheet_log.get(str(g["id"]), [])
+	if not told_rows.is_empty() and str(told_rows[-1]["hu"]) == str(line["hu"]):
+		return {}                         # ugyanazt a mondatot nem írja meg kétszer egymás után
 	var out := _pc(g, str(line["en"] if L.is_en() else line["hu"]))
 	out["alairas"] = "%s, %s" % [st["nev"], L.field(g, "nev")]
 	_sheet_add(str(g["id"]), {"ev": world.year(), "hu": str(line["hu"]), "en": str(line["en"])})
 	return out
 
 
-# --- lebegő történetlapok a földgömb négy sarkánál ---------------------------------
-## Akitől már jött képeslap, annak a története papírlapként lebeg a Föld mellett (legfeljebb négy: akik legutóbb
-## írtak). Kattintásra megnyílik a gyerek eddigi története. Kitalált szereplők, lásd adatok/tortenetek.json.
+# --- a játék gyerekének története: lebegő fényképes lap a Föld mellett -------------------
+## Egy játékban egyetlen gyerek történetét ismerjük meg (Zoltán döntése, 2026-11-28): a mag sorsolja ki, így
+## betöltött játékban is ugyanaz marad. A lapjai a képeslapjai; két laptól nyilakkal lapozható.
+## Kitalált szereplők, lásd adatok/tortenetek.json.
 var _sheet_log: Dictionary = {}       # csoport -> [{"ev", "hu", "en"}]
-var _sheet_order: Array = []          # csoportok, a legutóbb író a végén
+var _sheet_page := 0                  # a kis lapon éppen látszó lap
 var _sheet_layer: Control = null
-const SHEET_AT := [Vector2(352, 150), Vector2(1128, 150), Vector2(352, 600), Vector2(1128, 600)]
+var _hero_force := ""                 # az önteszt képeihez
+const SHEET_AT := Vector2(352, 128)
+
+
+func _hero_id() -> String:
+	if _hero_force != "":
+		return _hero_force
+	return str(world.groups[world.seed_v % world.groups.size()]["id"])
 
 
 func _sheet_add(gid: String, row: Dictionary) -> void:
@@ -1599,15 +1612,43 @@ func _sheet_add(gid: String, row: Dictionary) -> void:
 	if not rows.is_empty() and str(rows[-1]["hu"]) == str(row["hu"]):
 		return
 	rows.append(row)
-	_sheet_order.erase(gid)
-	_sheet_order.append(gid)
+	_sheet_page = rows.size() - 1
 	_sheets_update()
 
 
 func _sheets_reset() -> void:
 	_sheet_log = {}
-	_sheet_order = []
+	_sheet_page = 0
 	_sheets_update()
+
+
+func _sheet_turn(step: int) -> void:
+	var rows: Array = _sheet_log.get(_hero_id(), [])
+	if rows.is_empty():
+		return
+	_sheet_page = clampi(_sheet_page + step, 0, rows.size() - 1)
+	_sheets_update()
+	if _pc_big != null:                # a nagy lap is lapoz
+		_pc_big_close()
+		_open_sheet(_hero_id())
+
+
+## Kis nyílgomb a lapozáshoz.
+func _sheet_arrow(txt: String, step: int, on: bool, fsize: int, col: Color) -> Button:
+	var b := Button.new()
+	b.text = txt
+	b.flat = true
+	b.focus_mode = Control.FOCUS_NONE
+	b.disabled = not on
+	b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	b.add_theme_font_size_override("font_size", fsize)
+	for cn in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
+		b.add_theme_color_override(cn, col)
+	b.add_theme_color_override("font_disabled_color", Color(col, 0.25))
+	for st_name in ["normal", "hover", "pressed", "disabled", "focus"]:
+		b.add_theme_stylebox_override(st_name, StyleBoxEmpty.new())
+	b.pressed.connect(_sheet_turn.bind(step))
+	return b
 
 
 func _sheets_update() -> void:
@@ -1618,71 +1659,92 @@ func _sheets_update() -> void:
 		add_child(_sheet_layer)
 	for c in _sheet_layer.get_children():
 		c.queue_free()
-	var shown: Array = _sheet_order.slice(maxi(0, _sheet_order.size() - 4))
-	shown.sort()                       # mindenki a saját helyén marad, amíg a négy között van
-	for i in shown.size():
-		var gid: String = shown[i]
-		var st := _story(gid)
-		var rows: Array = _sheet_log[gid]
-		var at: Vector2 = SHEET_AT[i]
-		var holder := Control.new()
-		holder.position = at
-		holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		_sheet_layer.add_child(holder)
-		var paper := Button.new()
-		paper.focus_mode = Control.FOCUS_NONE
-		paper.size = Vector2(120, 84)
-		paper.pivot_offset = paper.size * 0.5
-		paper.rotation = [-0.06, 0.05, 0.05, -0.06][i]
-		paper.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
-		paper.clip_contents = true
-		for st_name in ["normal", "hover", "pressed"]:
-			var sb := StyleBoxFlat.new()
-			sb.bg_color = Color("#f4efe2") if st_name != "normal" else Color("#e6e0d0")
-			sb.set_corner_radius_all(3)
-			sb.shadow_color = Color(0, 0, 0, 0.45)
-			sb.shadow_size = 8
-			sb.shadow_offset = Vector2(2, 4)
-			paper.add_theme_stylebox_override(st_name, sb)
-		var last: Dictionary = rows[-1]
-		var txt := UI.label(str(last["en"] if L.is_en() else last["hu"]), 10, Color("#4a4238"), false, true)
-		txt.position = Vector2(8, 6)
-		txt.size = Vector2(104, 72)
-		txt.clip_text = true
-		txt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		txt.max_lines_visible = 5
-		txt.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		paper.add_child(txt)
-		paper.pressed.connect(_open_sheet.bind(gid))
-		holder.add_child(paper)
-		var cap := UI.label(L.t("%s története") % str(st.get("nev", "")), 13, UI.SOFT, false, false)
-		cap.modulate.a = 0.55
-		cap.position = Vector2(0, 90)
-		cap.size = Vector2(120, 18)
-		cap.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		cap.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		holder.add_child(cap)
-		holder.modulate.a = 0.82
-		if not _test:                  # finom lebegés
-			var tw := holder.create_tween().set_loops().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-			tw.tween_property(holder, "position:y", at.y - 6.0, 2.2 + 0.3 * i)
-			tw.tween_property(holder, "position:y", at.y + 6.0, 2.2 + 0.3 * i)
+	if world == null:
+		return
+	var gid := _hero_id()
+	var rows: Array = _sheet_log.get(gid, [])
+	if rows.is_empty():
+		return
+	_sheet_page = clampi(_sheet_page, 0, rows.size() - 1)
+	var st := _story(gid)
+	var holder := Control.new()
+	holder.position = SHEET_AT
+	holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_sheet_layer.add_child(holder)
+	var tex: Texture2D = Globe.photo_of(gid)
+	var ph := 150.0 if tex != null else 84.0
+	var paper := Button.new()                       # fehér keretes kis fénykép
+	paper.focus_mode = Control.FOCUS_NONE
+	paper.size = Vector2(136, ph)
+	paper.pivot_offset = paper.size * 0.5
+	paper.rotation = -0.05
+	paper.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	paper.clip_contents = true
+	for st_name in ["normal", "hover", "pressed"]:
+		var sb := StyleBoxFlat.new()
+		sb.bg_color = Color("#f4efe2") if st_name != "normal" else Color("#e9e3d4")
+		sb.set_corner_radius_all(3)
+		sb.shadow_color = Color(0, 0, 0, 0.45)
+		sb.shadow_size = 8
+		sb.shadow_offset = Vector2(2, 4)
+		paper.add_theme_stylebox_override(st_name, sb)
+	if tex != null:
+		var pic := TextureRect.new()
+		pic.texture = tex
+		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		pic.position = Vector2(8, 8)
+		pic.size = Vector2(120, 75)
+		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		paper.add_child(pic)
+	var row: Dictionary = rows[_sheet_page]
+	var txt := UI.label(str(row["en"] if L.is_en() else row["hu"]), 10, Color("#4a4238"), false, true)
+	txt.position = Vector2(8, 88 if tex != null else 6)
+	txt.size = Vector2(120, 56 if tex != null else 72)
+	txt.clip_text = true
+	txt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	txt.max_lines_visible = 4 if tex != null else 5
+	txt.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	paper.add_child(txt)
+	paper.pressed.connect(_open_sheet.bind(gid))
+	holder.add_child(paper)
+	var cap := UI.label(L.t("%s története") % str(st.get("nev", "")), 13, UI.SOFT, false, false)
+	cap.modulate.a = 0.55
+	cap.position = Vector2(-12, ph + 8)
+	cap.size = Vector2(160, 18)
+	cap.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	cap.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	holder.add_child(cap)
+	if rows.size() >= 2:                            # két laptól lapozható előre és hátra
+		var prev := _sheet_arrow("◀", -1, _sheet_page > 0, 18, UI.SOFT)
+		prev.position = Vector2(-34, ph * 0.5 - 18)
+		prev.size = Vector2(30, 36)
+		holder.add_child(prev)
+		var next := _sheet_arrow("▶", 1, _sheet_page < rows.size() - 1, 18, UI.SOFT)
+		next.position = Vector2(142, ph * 0.5 - 18)
+		next.size = Vector2(30, 36)
+		holder.add_child(next)
+	holder.modulate.a = 0.9
+	if not _test:                  # finom lebegés
+		var tw := holder.create_tween().set_loops().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		tw.tween_property(holder, "position:y", SHEET_AT.y - 5.0, 2.4)
+		tw.tween_property(holder, "position:y", SHEET_AT.y + 5.0, 2.4)
 
 
-## A gyerek eddigi története: minden mondata, amit ebben a játékban írt, évszámmal.
+## A gyerek történetének egy lapja a fehér, fényképes nagy képeslapon: a hely fotója, az évszám és a mondat.
 func _open_sheet(gid: String) -> void:
-	if _busy or _pc_big != null or not _sheet_log.has(gid):
+	if _busy or _pc_big != null or _overlay != null or not _sheet_log.has(gid):
 		return
 	var st := _story(gid)
 	var g := world.group(gid)
-	var body := _open(L.t("%s története") % str(st.get("nev", "")), Color(str(g.get("szin", "#f4efe2"))))
-	body.add_child(UI.label("%s, %s" % [st.get("nev", ""), L.field(g, "nev")], 15, UI.MUTE))
-	for row in _sheet_log[gid]:
-		var c := UI.card(Color("#f4efe2"))
-		c.add_child(UI.label(str(int(row["ev"])), 14, UI.GOLD, true, false))
-		c.add_child(UI.label(str(row["en"] if L.is_en() else row["hu"]), 18, UI.TEXT))
-		body.add_child(UI.card_root(c))
-	_sticky(body, _go(L.t("Rendben"), _close))
+	var rows: Array = _sheet_log[gid]
+	_sheet_page = clampi(_sheet_page, 0, rows.size() - 1)
+	var row: Dictionary = rows[_sheet_page]
+	var pc := _pc(g, str(row["en"] if L.is_en() else row["hu"]))
+	pc["alairas"] = "%s, %s · %d" % [st.get("nev", ""), L.field(g, "nev"), int(row["ev"])]
+	pc["lapok"] = rows.size()
+	pc["lap"] = _sheet_page
+	_postcard_big(pc)
 
 var _pc_run := 0
 const PC_MAX := 2
@@ -1739,7 +1801,10 @@ func _plan_postcards() -> void:
 	rest.shuffle()
 	var queue: Array = []
 	var told := {}                                  # egy körben egy szereplő csak egyszer ír
-	for r in first + rest:                          # a szereplők sorát csak akkor húzzuk elő, ha tényleg sorra kerül
+	var all_rows: Array = first + rest
+	var ordered: Array = all_rows.filter(func(r0: Variant) -> bool: return typeof(r0) == TYPE_ARRAY) \
+		+ all_rows.filter(func(r0: Variant) -> bool: return typeof(r0) != TYPE_ARRAY)      # a játék gyereke kerül előre
+	for r in ordered:                               # a szereplő sorát csak akkor húzzuk elő, ha tényleg sorra kerül
 		if queue.size() >= PC_MAX:
 			break
 		if typeof(r) == TYPE_ARRAY and told.has(r[1]["id"]):
@@ -1764,11 +1829,9 @@ func _pc_intro() -> void:
 	_sheets_reset()
 	if world.round_i != 0 or world.over():
 		return
-	var n := world.groups.size()
-	for k in PC_MAX:
-		var card := _pc_story(world.groups[(world.seed_v + k * 2) % n], "bemutat")
-		if not card.is_empty():
-			_pc_queue.append(card)
+	var card := _pc_story(world.group(_hero_id()), "bemutat")      # a játék gyereke bemutatkozik
+	if not card.is_empty():
+		_pc_queue.append(card)
 
 
 func _pc(place: Dictionary, text: String) -> Dictionary:
@@ -1940,10 +2003,20 @@ func _postcard_big(pc: Dictionary) -> void:
 	x.position = Vector2(1540, 24)
 	x.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(x)
+	if int(pc.get("lapok", 0)) >= 2:                # a gyerek története lapozható
+		var lap := int(pc["lap"])
+		var prev := _sheet_arrow("◀", -1, lap > 0, 54, Color("#f4efe2"))
+		prev.position = Vector2(300, 400)
+		prev.size = Vector2(80, 100)
+		root.add_child(prev)
+		var next := _sheet_arrow("▶", 1, lap < int(pc["lapok"]) - 1, 54, Color("#f4efe2"))
+		next.position = Vector2(1220, 400)
+		next.size = Vector2(80, 100)
+		root.add_child(next)
 	root.gui_input.connect(func(ev: InputEvent) -> void:
 		if ev is InputEventMouseButton and ev.pressed:
 			_pc_big_close())
-	root.modulate.a = 0.0
+	root.modulate.a = 0.0 if not pc.has("lap") else 1.0
 	root.create_tween().tween_property(root, "modulate:a", 1.0, 0.2)
 
 
@@ -4020,6 +4093,7 @@ func _selftest() -> void:
 	globe.spin = view0[0]
 	globe.tilt = view0[1]
 	var pcard := _postcard(_pc(world.tips[0], L.t("%s: veszélyben van.") % L.field(world.tips[0], "nev")))
+	_hero_force = str(world.groups[4]["id"])
 	var pcard2 := _postcard(_pc_story(world.groups[4], "vallalt"))
 	_pc_met = {}
 	await get_tree().create_timer(0.8).timeout
@@ -4038,14 +4112,18 @@ func _selftest() -> void:
 	await _shot("7h_kepeslap_nagy.png")
 	_pc_big_close()
 	pcard2.queue_free()
-	for sgi in [0, 1, 3, 4]:                         # a lebegő történetlapok képe
-		_pc_story(world.groups[sgi], "nincs").size()
+	for skey in ["nincs", "vallalt", "csokken"]:     # a lebegő történetlap képe (három lappal)
+		_pc_story(world.groups[4], skey).size()
 	await get_tree().create_timer(0.3).timeout
 	await _shot("7h_tortenetlapok.png")
 	_open_sheet(str(world.groups[4]["id"]))
-	await get_tree().create_timer(0.3).timeout
+	await get_tree().create_timer(0.4).timeout
 	await _shot("7h_tortenet_ablak.png")
-	_close()
+	_sheet_turn(-1)
+	await get_tree().create_timer(0.3).timeout
+	await _shot("7h_tortenet_lapozva.png")
+	_pc_big_close()
+	_hero_force = ""
 	_sheets_reset()
 	var fx_spin: float = globe.spin
 	var fx_tilt: float = globe.tilt
