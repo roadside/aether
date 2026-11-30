@@ -6,6 +6,7 @@ const UI := preload("res://scripts/ui.gd")
 const L := preload("res://scripts/i18n.gd")
 const Globe := preload("res://scripts/globe.gd")
 const Intro := preload("res://scripts/intro.gd")
+const Outro := preload("res://scripts/outro.gd")
 const World := preload("res://scripts/world.gd")
 const Cards := preload("res://scripts/cards.gd")
 const Agent := preload("res://scripts/agent.gd")
@@ -467,9 +468,9 @@ func _ready() -> void:
 	get_tree().node_added.connect(_on_node_added)
 	var args := OS.get_cmdline_user_args()
 	_test = "--onteszt" in args or "--bejaras" in args
-	_dry = (_test and not ("--eles" in args)) or "--elojatek" in args or "--majom" in args or "--minijatek" in args
+	_dry = (_test and not ("--eles" in args)) or "--zaro-kepek" in args or "--elojatek" in args or "--majom" in args or "--minijatek" in args
 	L.dry = _dry
-	if _test or "--intro-kepek" in args or "--elojatek" in args or "--majom" in args or "--minijatek" in args:
+	if _test or "--intro-kepek" in args or "--zaro-kepek" in args or "--elojatek" in args or "--majom" in args or "--minijatek" in args:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)   # az ellenőrző futások ablakban mennek
 	var bg := TextureRect.new()
 	bg.texture = load("res://assets/nebula_bg.png")
@@ -556,6 +557,14 @@ func _ready() -> void:
 			if str(a).begins_with("--mp="):
 				secs = float(str(a).trim_prefix("--mp="))
 		_monkey(ms, secs)
+		return
+	if "--zaro-kepek" in args:       # a záróanimáció képei: egy gyors, gép által végigvitt játék után
+		var dir := OS.get_user_data_dir().path_join("aether_onteszt")
+		DirAccess.make_dir_recursive_absolute(dir)
+		while not world.over():
+			world.advance()
+		await _play_outro(not ("--rossz" in args), dir)
+		get_tree().quit()
 		return
 	if _test:
 		_selftest()
@@ -3128,10 +3137,30 @@ func _adv_reset() -> void:
 	btn.text = L.t("Végeredmény") if world.over() else L.t("Következő 5 év") + "  ▶"
 
 
+var _outro_game := -1
+var _outro: Control
+
+
+## Záróanimáció (scripts/outro.gd): sikerült, ha 2100-ban +2 °C alatt maradt a melegedés (játékszabály).
+func _play_outro(good: bool, shots: String = "") -> void:
+	_busy = true
+	_outro = Outro.new()
+	_outro.good = good
+	_outro.history = world.history.duplicate(true)
+	_outro.shots_dir = shots
+	add_child(_outro)
+	await _outro.finished
+	_outro = null
+	_busy = false
+
+
 func _advance() -> void:
 	if _busy or _overlay != null:
 		return
 	if world.over():
+		if _outro_game != world.game_id and not _test:      # a záróanimáció játékonként egyszer, az eredmény előtt
+			_outro_game = world.game_id
+			await _play_outro(float(world.result()["T"]) < 2.0)
 		_open_end()
 		return
 	if world.summit_due:          # előbb a klímacsúcsról kell dönteni

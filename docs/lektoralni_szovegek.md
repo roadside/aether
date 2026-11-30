@@ -1068,3 +1068,8 @@ A te döntéseid szerint átírva (nem kell újra lektorálni):
 - A CO2-kivonás ablakában az új lehetőség neve: Lápok és vizes élőhelyek helyreállítása  (a „láp” kártyával indítható)
 - Alatta: Évi 0,5–2,1 milliárd tonna CO2 (IPCC 2022)
 - A források neve a linken: IPCC 2022
+
+Záróanimáció – Zoltán szövegei (2026-11-30 20:04):
+- Ha sikerült (2100-ban +2 °C alatt): 2100... Sikerült.
+- Ha nem sikerült: 2100... Oly sokat vesztettünk...
+- Utána, amikor a számláló visszapörgött 2026-ra: Még 2026 van. Még megpróbálhatod...
