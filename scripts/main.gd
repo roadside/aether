@@ -3147,6 +3147,10 @@ func _play_outro(good: bool, shots: String = "") -> void:
 	_outro = Outro.new()
 	_outro.good = good
 	_outro.history = world.history.duplicate(true)
+	var rr := world.result()
+	var ratio := world.net_ratio(2100)
+	var warm := clampf((float(rr["T"]) - M.T_START) / 2.0, 0.0, 1.5)
+	_outro.look = {"heat": warm, "sea_rise": minf(warm, 1.0), "smog": clampf(ratio, 0.0, 1.0), "clean": clampf(1.0 - ratio, 0.0, 1.0), "regrow": clampf(-ratio / 0.25, 0.0, 1.0)}
 	_outro.shots_dir = shots
 	add_child(_outro)
 	await _outro.finished
