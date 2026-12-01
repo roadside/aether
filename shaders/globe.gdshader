@@ -28,6 +28,7 @@ uniform vec4 storm = vec4(0.0);        // forgó vihar: (hosszúság rad, széle
 uniform float night_keep = 0.12;       // az éjszakai oldalon ennyi marad a felszín fényéből
 uniform float smog = 0.0;              // 0 = nincs pára; 1 = a mai kibocsátás: barnás pára a sűrűn lakott vidékek fölött
 uniform float clean = 0.0;             // 0 = mai energia (meleg, narancsos városfény); 1 = nulla kibocsátás (tiszta, hideg fény)
+uniform float dry = 0.0;               // 0–1: csak a záróanimáció rossz jövője: kiszáradt, barna Föld (felerősített szemléltetés)
 uniform float regrow = 0.0;            // 0–1: nettó CO2-kivonás – a növényzet visszazöldül
 
 const float BAYER[16] = float[16](0.0, 8.0, 2.0, 10.0, 12.0, 4.0, 14.0, 6.0, 3.0, 11.0, 1.0, 9.0, 15.0, 7.0, 13.0, 5.0);
@@ -150,6 +151,33 @@ void fragment() {
 			float was_veg = smoothstep(0.30, 0.65, green0);
 			vec3 lush = vec3(0.20, 0.42, 0.16) * (0.75 + 0.6 * clamp(lum, 0.0, 0.8));
 			albedo = mix(albedo, lush, regrow * was_veg * 0.55);
+		}
+		// Kiszáradt Föld (dry): csak a záróanimáció rossz jövőjében. Felerősített szemléltetés, nem előrejelzés:
+		// a növényzet mindenütt megbarnul (a trópusokon foltokban fakó olajzöld marad), a hó és a jég
+		// nagy része eltűnik, a tenger tompább, szürkésebb.
+		if (dry > 0.0) {
+			float nzd = texture(cloud_map, fract(tex * vec2(9.0, 5.0) + vec2(0.37, 0.19))).r;
+			if (data.r > 0.5) {
+				float l2 = dot(albedo, vec3(0.333));
+				float shade2 = 0.62 + 0.75 * clamp(l2, 0.0, 0.8);
+				bool ice2 = l2 > 0.72 && albedo.b >= albedo.r * 0.95;
+				float alat2 = abs(lat);
+				vec3 soil = mix(vec3(0.50, 0.36, 0.20), vec3(0.74, 0.55, 0.30), nzd) * shade2;
+				if (ice2) {
+					float keep2 = smoothstep(1.22, 1.30, alat2 + (nzd - 0.5) * 0.12);
+					albedo = mix(albedo, mix(vec3(0.40, 0.34, 0.25), albedo, keep2), dry);
+				} else {
+					float tropic = (1.0 - smoothstep(0.08, 0.26, alat2)) * smoothstep(0.45, 0.75, nzd);
+					vec3 olive = vec3(0.36, 0.36, 0.17) * shade2;
+					albedo = mix(albedo, mix(soil, olive, tropic * 0.7), dry * 0.92);
+				}
+			} else {
+				float l3 = dot(albedo, vec3(0.333));
+				if (l3 > 0.6) {
+					albedo = mix(albedo, vec3(0.10, 0.24, 0.36), dry);
+				}
+				albedo = mix(albedo, vec3(l3) * vec3(0.80, 0.98, 0.92), dry * 0.45);
+			}
 		}
 		// Tengerszint-emelkedés: a veszélyeztetett ALACSONY PARTOK kiemelése. 2100-ig a tenger
 		// kb. 0,4–0,8 métert emelkedik (IPCC AR6). A mai tengerszint fölött legfeljebb 10 m-en fekvő

@@ -19,7 +19,9 @@ void vertex() {
 }
 
 float hash(vec2 p) {
-	return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453);
+	vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+	p3 += dot(p3, p3.yzx + 33.33);
+	return fract((p3.x + p3.y) * p3.z);
 }
 
 float vnoise(vec2 p) {
@@ -52,10 +54,11 @@ void fragment() {
 	}
 	c.rgb += flash * vec3(0.30, 0.33, 0.40);
 	if (mode == 4) {     // gomolygó köd, lefelé áramlik, ahogy emelkedünk
-		vec2 q = px * vec2(0.012, 0.02) + vec2(0.0, -t * 0.9);
+		vec2 q = uv * PXS * vec2(0.010, 0.016) + vec2(0.0, -t * 0.9);
 		float f = vnoise(q) * 0.5 + vnoise(q * 2.3 + 3.1) * 0.3 + vnoise(q * 5.1 + 7.7) * 0.2;
+		f = floor(f * 14.0 + hash(px) * 0.9) / 14.0;     // festett, lépcsős árnyalatok
 		c = vec4(mix(col_a, col_b, smoothstep(0.25, 0.8, f)), 1.0);
-		COLOR = vec4(c.rgb, reveal * smoothstep(-0.2, 0.5, f + reveal * 1.4 - 0.7)) ;
+		COLOR = vec4(c.rgb, reveal * smoothstep(-0.2, 0.5, f + reveal * 1.4 - 0.7));
 	} else {
 	vec2 sp = floor(SCREEN_UV * PXS);
 	float n = vnoise(vec2(sp.x * 0.03 + sp.y * 0.025, sp.y * 0.10)) * 0.62 + vnoise(sp * 0.35) * 0.23 + SCREEN_UV.y * 0.15;

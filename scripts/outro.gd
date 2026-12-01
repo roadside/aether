@@ -50,10 +50,12 @@ var _globe: Control
 var _fog: ColorRect
 var _fog_mat: ShaderMaterial
 var _teto: TextureRect
+var _felul: TextureRect
 var _top: Control
 var _star_a := 0.0
 var _year_a := 0.0
 var _year := 2026
+var _look_k := 1.0
 
 
 func _ready() -> void:
@@ -90,6 +92,15 @@ func _ready() -> void:
 	stage.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	stage.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(stage)
+	_felul = TextureRect.new()
+	_felul.texture = load("res://assets/zaro/emel_%s_felul.png" % ("j" if good else "r"))
+	_felul.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	_felul.stretch_mode = TextureRect.STRETCH_SCALE
+	_felul.size = Vector2(1600, 900)
+	_felul.pivot_offset = Vector2(800, 450)
+	_felul.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_felul.visible = false
+	add_child(_felul)
 	_fog = ColorRect.new()
 	_fog.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_fog.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -128,12 +139,38 @@ func _layer_ctl(fn: Callable) -> Control:
 
 
 func _set_look(k: float) -> void:
-	# k = 1: a játék végi (2100-as) Föld; k = 0: a mai Föld
-	_globe.heat = float(look.get("heat", 0.0)) * k
-	_globe.sea_rise = float(look.get("sea_rise", 0.0)) * k
-	_globe.smog = lerpf(1.0, float(look.get("smog", 1.0)), k)
-	_globe.clean = float(look.get("clean", 0.0)) * k
-	_globe.regrow = float(look.get("regrow", 0.0)) * k
+	# k = 1: a történet végi (2100-as) Föld; k = 0: a mai Föld.
+	# Itt a kép szemléltetés, felerősítve: a rossz jövőben kiszáradt, barna Föld, kevesebb jég, barnás levegő;
+	# a jóban üde zöld, tiszta Föld. (A mért adatból színezett Föld az eredmény ablakában látható.)
+	var heat := minf(float(look.get("heat", 0.0)), 0.3)
+	var sea := minf(float(look.get("sea_rise", 0.0)), 0.3)
+	var smog := 0.0
+	var clean := 1.0
+	var regrow := 0.8
+	if not good:
+		heat = 1.9
+		sea = 1.0
+		smog = 1.0
+		clean = 0.0
+		regrow = 0.0
+	_globe.heat = heat * k
+	_globe.sea_rise = sea * k
+	_globe.smog = lerpf(1.0, smog, k)
+	_globe.clean = clean * k
+	_globe.regrow = regrow * k
+	_globe.dry = 0.0 if good else k
+	_look_k = k
+
+
+func _apply_air() -> void:
+	var mat: ShaderMaterial = _globe.get("_mat")
+	if mat == null:
+		return
+	var air := Color(0.50, 0.74, 1.0).lerp(Color(0.50, 0.74, 1.0) if good else Color(0.86, 0.60, 0.40), _look_k)
+	mat.set_shader_parameter("atmosphere", Vector3(air.r, air.g, air.b))
+	var tint := Color.WHITE.lerp(Color.WHITE if good else Color(1.0, 0.88, 0.74), _look_k)
+	_globe.self_modulate = tint
+	(_globe.get("_rect") as CanvasItem).modulate = tint
 
 
 func total() -> float:
@@ -227,15 +264,6 @@ func _make_view(k: int) -> void:
 			ov.draw.connect((_draw_far if key == "tav" else _draw_front).bind(ov, k))
 			nodes["ov_" + key] = ov
 			root.add_child(ov)
-	if k == SCENES - 1:            # az ég folytatása fölfelé, az emelkedéshez
-		var hi := TextureRect.new()
-		hi.texture = load("res://assets/zaro/emel_%s_eg.png" % ("j" if good else "r"))
-		hi.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-		hi.stretch_mode = TextureRect.STRETCH_SCALE
-		hi.size = Vector2(1600, 900)
-		hi.position = Vector2(0, -900)
-		hi.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		(nodes["eg"] as Control).add_child(hi)
 	get_node("Stage").add_child(root)
 	_views[k] = {"root": root, "mats": mats, "nodes": nodes}
 
@@ -294,21 +322,20 @@ func _update() -> void:
 
 # --- emelkedés a mezőről a felhők fölé, a bolygóig -------------------------------------
 func _rise(tr: float) -> void:
-	var cam := _ss(tr / 6.5) * 1500.0        # ennyit emelkedett a kamera (képernyőpont)
+	# a kamera emelkedik és lefelé fordul: a parti kép felfelé kiúszik, alulról beúszik a táj felülnézetben
+	var tiltk := _ss(tr / 2.8)
 	if _views.has(SCENES - 1):
-		var nodes: Dictionary = _views[SCENES - 1]["nodes"]
-		for key in nodes.keys():
-			var f := 1.5
-			if key == "eg":
-				f = 0.6
-			elif key == "felho":
-				f = 0.78
-			elif key in ["tav", "ov_tav", "tenger"]:
-				f = 1.0
-			(nodes[key] as Control).position.y = roundf(cam * f / A) * A
+		var v: Dictionary = _views[SCENES - 1]
+		(v["root"] as Control).position.y = -roundf(tiltk * 860.0 / A) * A
+		((v["nodes"] as Dictionary)["ov_lomb"] as Control).modulate.a = 1.0 - _ss(tr / 0.7)      # az emberek már nem látszanak
 		if tr > 5.2:
-			(_views[SCENES - 1]["root"] as Control).queue_free()
+			(v["root"] as Control).queue_free()
 			_views.erase(SCENES - 1)
+	_felul.visible = tr < 5.3
+	if _felul.visible:
+		var zoom := lerpf(1.55, 1.0, _ss((tr - 1.0) / 4.0))
+		_felul.scale = Vector2(zoom, zoom)
+		_felul.position.y = roundf((1.0 - tiltk) * (900.0 + 250.0) / A) * A
 	# a felhőréteg: belemegyünk, kifehéredik, majd fölé érünk
 	var fg := _ss((tr - 3.2) / 1.5) * (1.0 - _ss((tr - 5.1) / 1.5))
 	_fog.visible = fg > 0.0
@@ -322,12 +349,13 @@ func _rise(tr: float) -> void:
 	_star_a = _ss((tr - 5.0) / 2.5)
 	# a bolygó alulról emelkedik be, és ahogy távolodunk, középre húzódik
 	if tr > 6.2 and not _globe.visible:
-		_globe.spin = -0.02
+		_globe.spin = -0.25
 	_globe.visible = tr > 6.2
 	if _globe.visible:
+		_apply_air()
 		var g := _ss((tr - 6.2) / 4.8)
 		var sz := lerpf(2500.0, 760.0, g)
-		var cy := lerpf(900.0 + 2500.0 * 0.43, 410.0, g)
+		var cy := lerpf(900.0 + 2500.0 * 0.43, 385.0, g)
 		_globe.size = Vector2(sz, sz)
 		_globe.position = Vector2(800.0 - sz / 2.0, cy - sz / 2.0)
 		_globe.modulate.a = _ss((tr - 6.2) / 1.4)
@@ -481,7 +509,7 @@ func _draw_front(ci: Control, k: int) -> void:
 			_person(ci, 259.0, _gy(259.0) + 1.5, 1.0, BLUE, HAIR, "all", 0.0, 1.0, "csuklya")
 		"r2074":      # elköltöznek a dombon át
 			for i in 3:
-				var mx := 150.0 - lt * 9.0 - i * 13.0
+				var mx := 94.0 - lt * 7.5 - i * 11.0
 				if mx > -8.0:
 					_person(ci, mx, _gy(maxf(mx, 0.0)) + 1.5, 0.65 if i == 1 else 1.0, [YEL, TEAL, BLUE][i], GREY if i == 0 else HAIR, "megy", lt * 6.0 + i * 2.0, -1.0, ["borond", "", "csomag"][i])
 		"j2100":
@@ -543,25 +571,25 @@ func _draw_top(ci: Control) -> void:
 	if _t < OPEN_LEN + 0.8:
 		_draw_open(ci, _t)
 	if _year_a > 0.0:
-		ci.draw_rect(Rect2(40, 40, 230, 96), Color(0.02, 0.027, 0.059, 0.6 * _year_a))
-		ci.draw_string(UI.font_bold, Vector2(62, 112), str(_year), HORIZONTAL_ALIGNMENT_LEFT, -1, 64, Color(UI.GOLD, _year_a))
+		ci.draw_rect(Rect2(40, 764, 230, 96), Color(0.02, 0.027, 0.059, 0.6 * _year_a))
+		ci.draw_string(UI.font_bold, Vector2(62, 836), str(_year), HORIZONTAL_ALIGNMENT_LEFT, -1, 64, Color(UI.GOLD, _year_a))
 	var t := _t - OPEN_LEN - SCENES * SCENE_LEN - RISE
 	if t < 0.0:
 		return
 	if good:
 		var a := clampf((t - 0.3) / 1.2, 0.0, 1.0) * (1.0 - clampf((t - (GOOD_END - 0.6)) / 0.6, 0.0, 1.0))
-		_text(ci, L.t("2100... Sikerült."), 860.0, 64, Color("#9fd88a"), a)
+		_text(ci, L.t("2100... Sikerült."), 838.0, 64, Color("#9fd88a"), a)
 		return
 	if t < BAD_TEXT:
 		var a := clampf((t - 0.3) / 1.2, 0.0, 1.0) * (1.0 - clampf((t - (BAD_TEXT - 0.6)) / 0.6, 0.0, 1.0))
-		_text(ci, L.t("2100... Oly sokat vesztettünk..."), 860.0, 64, UI.GOLD, a)
+		_text(ci, L.t("2100... Oly sokat vesztettünk..."), 838.0, 64, UI.GOLD, a)
 		return
 	var tr := t - BAD_TEXT
 	var p := _ss(tr / BAD_REWIND)
 	var out := 1.0 - clampf((tr - (BAD_REWIND + BAD_HOLD - 0.6)) / 0.6, 0.0, 1.0)
-	_text(ci, str(int(round(2100.0 - p * 74.0))), 828.0, 84, UI.TEXT, clampf(tr / 0.5, 0.0, 1.0) * out)
+	_text(ci, str(int(round(2100.0 - p * 74.0))), 800.0, 72, UI.TEXT, clampf(tr / 0.5, 0.0, 1.0) * out)
 	if tr > BAD_REWIND:
-		_text(ci, L.t("Még 2026 van. Még megpróbálhatod..."), 884.0, 44, Color("#9fd88a"), clampf((tr - BAD_REWIND) / 1.0, 0.0, 1.0) * out)
+		_text(ci, L.t("Még 2026 van. Még megpróbálhatod..."), 858.0, 44, Color("#9fd88a"), clampf((tr - BAD_REWIND) / 1.0, 0.0, 1.0) * out)
 
 
 # --- nyitás: évszámláló a játékos saját hőmérsékleti vonalával -----------------------------

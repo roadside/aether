@@ -68,6 +68,8 @@ var ash := 0.0                       # vulkáni fátyol célértéke (0–1); a 
 var _ash_shown := 0.0
 var clean := 0.0
 var regrow := 0.0
+## Csak a záróanimáció rossz jövője: kiszáradt, barna Föld (0–1, felerősített szemléltetés).
+var dry := 0.0
 ## A nettó kivonás léptéke: ha a világ a mai kibocsátás ennyiszeresét vonja ki évente, teljes a zöldülés.
 const REGROW_FULL := 0.25
 
@@ -239,6 +241,7 @@ func _process(delta: float) -> void:
 	_mat.set_shader_parameter("ash", _ash_shown)
 	_mat.set_shader_parameter("clean", clean)
 	_mat.set_shader_parameter("regrow", regrow)
+	_mat.set_shader_parameter("dry", dry)
 	_mat.set_shader_parameter("anomaly_mix", anomaly_mix)
 	_storm_update()
 	_fx_update()

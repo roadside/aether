@@ -146,8 +146,8 @@ def clouds(img, p):
         ccol = ramp([(0, p['cloud_dark']), (0.5, p['cloud_mid']), (1, p['cloud_light'])], np.clip(lit * 0.72 + near * 0.5 * p.get('near_amt', 1.0), 0, 1))
         ccol = ccol * (1 - p.get('top_dark', 0.0) * np.clip(1 - YY / p['horizon'], 0, 1))[..., None]
         out = over(out, ccol, c * a)
-    wisps = fbm(120, 5, p.get('seed', 3) + 9, 0.07, 2.5, tile=True)
-    wm = np.clip((wisps - 0.60) * 4, 0, 1) * (YY < p['horizon'] - 12) * p.get('wisp', 0.2) * hole
+    wisps = fbm(120, 4, p.get('seed', 3) + 9, 0.16, 2.5, tile=True)
+    wm = np.clip((wisps - 0.62) * 2.2, 0, 1) * (YY < p['horizon'] - 12) * p.get('wisp', 0.2) * hole
     return over(out, rgb(p['cloud_light']), wm)
 
 
@@ -268,10 +268,10 @@ def flood(img, p, skyref, wall=False, extra=0.0):
     base = sea(np.zeros_like(img), p, skyref)
     lump = fbm(3, 2, 53)
     if wall:
-        edge = np.exp(-((YY - line - 0.8) / 1.1) ** 2) * (lump > 0.38)
+        edge = np.exp(-((YY - wall_base()) / 1.3) ** 2) * (lump > 0.38)
     else:
         edge = np.exp(-((XX - bx - 1.2) / 1.6) ** 2) * (lump > 0.42) + np.exp(-((XX - bx - 6) / 1.2) ** 2) * (lump > 0.62) * 0.6
-        edge = edge * (YY > sea_y + 1) + np.exp(-((YY - sea_y - 0.8) / 0.9) ** 2) * (lump > 0.42) * (XX > bx)
+        edge = edge * (YY > sea_y + 1)
     base = over(base, rgb(p['foam']), np.clip(edge, 0, 1) * 0.8)
     return over(img, base, wet.astype(np.float32))
 
@@ -294,6 +294,7 @@ def terrain(img, p, dry=0.0, flowers=1.0, path=True, garden=False, fence=False):
         out = over(out, ramp(p['sand'], tex2 * 0.7 + tex * 0.3) * 0.92, pm * 0.8)
     rng = np.random.default_rng(41)
     sea_y = p['sea_y']
+    bx = shore_bx(sea_y)
     # fűszálak
     n = 5200
     xs = rng.integers(0, W, n)
@@ -310,6 +311,32 @@ def terrain(img, p, dry=0.0, flowers=1.0, path=True, garden=False, fence=False):
             xx = int(np.clip(x + (lean if j > h // 2 else 0), 0, W - 1))
             if 0 <= yy < H:
                 out[yy, xx] = out[yy, xx] * 0.3 + c * 0.7
+    # előtér: a kép alja felé hosszabb, ritkább fűszálak és csomók
+    for _ in range(9000):
+        x = int(rng.integers(0, W))
+        g = GXP[x]
+        y0 = int((g + 30 + rng.random() * (LH - g - 30)) * S)
+        if y0 >= H or XX[0, x] > bx[min(y0, H - 1), 0] - 4:
+            continue
+        near = (y0 / S - g) / 80.0
+        h = int(3 + rng.random() * (4 + near * 9))
+        lean = (rng.random() - 0.5) * 0.9
+        c = ramp(p['grass'], np.array([np.clip(0.30 + rng.random() * 0.55 - near * 0.12, 0, 1)]))[0]
+        for j in range(h):
+            yy = y0 - j
+            xx = int(np.clip(x + lean * j, 0, W - 1))
+            if yy >= 0:
+                out[yy, xx] = out[yy, xx] * 0.35 + c * 0.65
+    if p['flowers'] and flowers > 0:
+        for _ in range(int(120 * flowers)):
+            x = int(rng.integers(4, W - 4))
+            y = int((GXP[x] + 34 + rng.random() * (LH - GXP[x] - 36)) * S)
+            if y >= H - 3 or XX[0, x] > bx[y, 0] - 6:
+                continue
+            c = rgb(p['flowers'][int(rng.integers(0, len(p['flowers'])))])
+            out[y - 1:y + 2, x - 1:x + 2] = c * 0.9
+            out[y, x] = rgb('#fff2b0')
+            out[y + 2:min(H, y + 6), x] = rgb(p['grass'][1][1])
     # virágok: szár és pár szirom
     if p['flowers'] and flowers > 0:
         for _ in range(int(210 * flowers)):
@@ -437,7 +464,8 @@ def tree(img, p, part, size=1.0, x0=112.0, dead=False, seed=7, broken=False):
     ny = ndimage.sobel(hmap, axis=0) / (8.0 * S) * S
     nx = ndimage.sobel(hmap, axis=1) / (8.0 * S) * S
     lx, ly = p['light_dx'], p['light_dy']
-    shade = np.clip(0.5 - nx * lx * 0.9 - ny * ly * 0.9 + (leaf - 0.5) * 0.5 + (leaf2 - 0.5) * 0.3, 0, 1)
+    leaf3 = fbm(0.7, 1, 67)
+    shade = np.clip(0.5 - nx * lx * 0.7 - ny * ly * 0.7 + (leaf - 0.5) * 0.5 + (leaf2 - 0.5) * 0.45 + (leaf3 - 0.5) * 0.5, 0, 1)
     inner = np.clip(1 - np.hypot(XX - x0, YY - (base_y - 74 * size)) / (60 * size), 0, 1)
     shade = np.clip(shade * (0.72 + 0.28 * (1 - inner)) + 0.05, 0, 1)
     fcol = ramp(p['leaves'], shade)
@@ -446,7 +474,7 @@ def tree(img, p, part, size=1.0, x0=112.0, dead=False, seed=7, broken=False):
     dark = (fbm(1.3, 1, 65) > 0.80) & (shade < 0.45)
     fcol = np.where(dark[..., None], fcol * 0.8, fcol)
     edge = np.clip(fm - ndimage.shift(fm, (0, -lx * 1.6 * S), order=1), 0, 1)
-    fcol = fcol + rgb(p['rim'])[None, None, :] * edge[..., None] * p['rim_amt'] * 1.3
+    fcol = fcol + rgb(p['rim'])[None, None, :] * edge[..., None] * p['rim_amt'] * 0.6
     return over(img, np.clip(fcol, 0, 1), fm)
 
 
@@ -689,7 +717,7 @@ ARADAS = pal(**{**VIHAR, **dict(
     sea=[(0, '#77827e'), (0.25, '#4a5c60'), (0.6, '#33474c'), (1, '#1e3238')], foam='#b9c4c0',
     grass=[(0, '#14201a'), (0.35, '#28382a'), (0.65, '#44543a'), (0.85, '#666e48'), (1, '#8e8e62')], flowers=[])})
 HAMU = pal(
-    sun=(250, 112), sun_r=10, sun_col='#e8866a', sun_glow='#b5563a', glow=70.0, glow_amt=0.34, rays=0.0, sea_y=147,
+    sun=(250, 112), sun_r=10, sun_col='#e8866a', sun_glow='#b5563a', glow=70.0, glow_amt=0.34, rays=0.0, sea_y=144.5,
     sky=[(0, '#393841'), (0.4, '#635d5c'), (0.75, '#97836f'), (1, '#c8a880')],
     cloud_layers=[(80, 58, 40, 0.62, 0.8), (36, 100, 14, 0.80, 0.7)], under_lit=True, cloud_dark='#33313a', cloud_mid='#6e6460', cloud_light='#b89678', seed=61, near_amt=0.5, wisp=0.2,
     far_col='#6a6058', foam='#cdbfa8', shallow='#8a7a62',
@@ -833,20 +861,100 @@ def cloud_top(p):
         below = np.clip((YY - (y0 - r0 * 0.1)) / (r0 * 0.5), 0, 1)
         m = np.maximum(m, below)
         up = np.clip(hs / (r0 * 1.2), 0, 1)
-        sh = np.clip(0.18 + up * 0.55 - ndimage.sobel(hs, axis=0) / (8.0 * S) * 1.3 - ndimage.sobel(hs, axis=1) / (8.0 * S) * 0.9 * np.sign(p['sun'][0] - XX) + (n2 - 0.5) * 0.18, 0, 1)
+        sh = np.clip(0.18 + up * 0.55 - ndimage.sobel(hs, axis=0) / (8.0 * S) * 1.3 - ndimage.sobel(hs, axis=1) / (8.0 * S) * 0.9 * np.tanh((p['sun'][0] - XX) / 60.0) + (n2 - 0.5) * 0.18, 0, 1)
         sh = sh * (1 - below * 0.6)
         col = ramp([(0, p['cloud_dark']), (0.45, p['cloud_mid']), (1, p['cloud_light'])], sh)
         haze = (1 - k) * 0.6
         col = col * (1 - haze) + rgb(p['sky'][-2][1]) * haze
+        m = m * (0.35 + 0.65 * min(1.0, row / 3.0))
         img = over(img, col, m)
         alpha = np.maximum(alpha, m)
     return np.dstack([img, alpha])
 
 
+def aerial(p, bad):
+    """A part felülről, ahogy emelkedünk: mezők, erdőfoltok, utak, a ház és a fa, a tenger."""
+    cx = 232 + (fbm(90, 4, 301)[:, :1] - 0.5) * 110 + 14 * np.sin(YY / 23.0)
+    elev = (cx - XX) / 55.0 + (fbm(38, 5, 302) - 0.5) * 1.3
+    level = 0.55 if bad else 0.0
+    land = np.clip((elev - level) * 9, 0, 1)
+    depth = np.clip((level - elev) / 3.0, 0, 1)
+    seac = ramp([(0, p['shallow']), (0.12, p['sea'][1][1]), (0.5, p['sea'][2][1]), (1, p['sea'][3][1])], depth)
+    wv = np.sin(depth * 60 + (fbm(30, 3, 303) - 0.5) * 8)
+    seac = seac * (1 + (np.clip(wv - 0.8, 0, 1) * 1.2 + (fbm(5, 3, 304, 0.4, 1.2) - 0.5) * 0.25)[..., None])
+    foam = np.exp(-(depth * 60) ** 2) * (fbm(3, 2, 305) > 0.4)
+    seac = over(seac, rgb(p['foam']), foam * 0.8)
+    relief = ndimage.gaussian_filter(elev, 1.5 * S)
+    lit = np.clip(0.55 + ndimage.sobel(relief, axis=1) / (8.0 * S) * 14 + (fbm(12, 4, 306) - 0.5) * 0.35, 0, 1)
+    base = ramp(p['grass'], lit * 0.8 + 0.1)
+    # mezők: elforgatott rács, táblánként más szín, barázdákkal
+    u = (XX * 0.94 + YY * 0.34) / 24.0 + (fbm(60, 2, 307) - 0.5) * 0.8
+    v = (-XX * 0.34 + YY * 0.94) / 17.0 + (fbm(60, 2, 308) - 0.5) * 0.8
+    cid = np.floor(u) * 37.0 + np.floor(v) * 91.0
+    hv = np.abs(np.sin(cid * 12.9898) * 43758.5453) % 1.0
+    furrow = 0.5 + 0.5 * np.sin((u + v * np.where(hv > 0.5, 1.0, -1.0)) * 26.0)
+    if bad:
+        fcol = ramp([(0, '#4a3c2c'), (0.5, p['grass'][2][1]), (1, p['grass'][4][1])], hv)
+    else:
+        fcol = ramp([(0, p['grass'][1][1]), (0.35, p['grass'][3][1]), (0.6, '#c9b45a'), (0.8, p['grass'][2][1]), (1, '#8a6a44')], hv)
+    fcol = fcol * (0.86 + 0.14 * furrow[..., None]) * (0.75 + 0.5 * lit[..., None])
+    border = np.minimum(np.abs(u - np.round(u)), np.abs(v - np.round(v))) < 0.035
+    fields = np.clip((fbm(50, 3, 309) - 0.38) * 6, 0, 1)
+    landc = over(base, fcol, fields * 0.9)
+    landc = over(landc, rgb(p['shadow']) * 0.5 + rgb(p['grass'][0][1]) * 0.5, border * fields * 0.7)
+    # erdők: sötét, gömbölyded lombok
+    fm = np.clip((fbm(26, 4, 310) - 0.58) * 9, 0, 1) * (1 - fields * 0.8)
+    crown = fbm(2.2, 2, 311)
+    fc = ramp(p['dead'] if bad else p['leaves'], np.clip(0.15 + crown * 0.75 + (lit - 0.5) * 0.4, 0, 1) * (0.7 if bad else 0.85))
+    landc = over(landc, fc, fm)
+    landc = over(landc, rgb(p['shadow']), np.clip(ndimage.shift(fm, (1.5 * S, -2 * S), order=1) - fm, 0, 1) * 0.45)
+    # homokos part, utak
+    beach = np.clip(1 - (elev - level) * 5, 0, 1) * land
+    landc = over(landc, ramp(p['sand'], fbm(4, 2, 312)), beach * 0.9)
+    for (a0, amp, per, ph) in ((118, 16, 60, 0.3), (60, 10, 45, 1.7)):
+        ry = a0 + amp * np.sin(XX / per + ph) + (XX - 150) * 0.12
+        landc = over(landc, ramp(p['sand'], np.array(0.8)) * 0.95, np.clip(1 - np.abs(YY - ry) / 0.9, 0, 1) * 0.85)
+    rx = 150 + 10 * np.sin(YY / 40.0)
+    landc = over(landc, ramp(p['sand'], np.array(0.8)) * 0.95, np.clip(1 - np.abs(XX - rx) / 0.8, 0, 1) * 0.8)
+    img = over(seac, landc, land)
+    # házak (a miénk a part közelében), a nagy fa, a partfal
+    rng = np.random.default_rng(320)
+    houses = [(196, 112, 5.0, True)] + [(float(rng.uniform(30, 185)), float(rng.uniform(20, 205)), float(rng.uniform(2.6, 3.8)), False) for _ in range(9 if bad else 26)]
+    for (hx, hy, r, ours) in houses:
+        if elev[int(np.clip(hy * S, 0, H - 1)), int(np.clip(hx * S, 0, W - 1))] < level + (0.0 if ours else 0.5):
+            if not ours:
+                continue
+        img = over(img, rgb(p['shadow']), box(hx - r + 1.2, hy - r * 0.7 + 1.2, hx + r + 1.2, hy + r * 0.7 + 1.2) * 0.5)
+        half = box(hx - r, hy - r * 0.7, hx + r, hy)
+        img = over(img, rgb(p['roof'][1][1]) * (0.55 if (bad and ours) else 1.0), box(hx - r, hy - r * 0.7, hx + r, hy + r * 0.7))
+        img = over(img, rgb(p['roof'][2][1]) * (0.55 if (bad and ours) else 1.0), half * 0.8)
+        if ours and not bad:
+            img = over(img, rgb('#33559f'), box(hx, hy - r * 0.6, hx + r * 0.8, hy - 0.4))
+    tx, ty = 166.0, 110.0
+    d = np.hypot(XX - tx, YY - ty)
+    img = over(img, rgb(p['shadow']), np.clip((9.5 - np.hypot(XX - tx - 3, YY - ty - 3)) * S, 0, 1) * 0.45)
+    if bad:
+        img = over(img, rgb(p['bark'][1][1]), np.clip((1.6 - d) * S, 0, 1))
+    else:
+        img = over(img, ramp(p['leaves'], np.clip(0.75 - d / 16.0 + (crown - 0.5) * 0.6 + (XX - tx) * 0.03, 0, 1)), np.clip((8.5 + (crown - 0.5) * 4 - d) * S, 0, 1))
+        wall = np.clip(1 - np.abs(elev - 0.10) * 14, 0, 1) * (np.abs(YY - 112) < 46)
+        img = over(img, ramp(p['dike'], np.array(0.85)), wall)
+        for (wx, wy) in ((300, 40), (318, 52), (336, 36)):      # szélkerekek a szigeten
+            isl = np.clip((13 - np.hypot((XX - 318) * 0.6, YY - 44)) / 3.0, 0, 1)
+            img = over(img, base * 0.9, isl * 0.5)
+            img = over(img, rgb(p['shadow']), box(wx, wy, wx + 11, wy + 0.8) * 0.45)
+            img = over(img, rgb(p['turbine']), np.clip((1.2 - np.hypot(XX - wx, YY - wy)) * S, 0, 1))
+    # felhőárnyékok
+    img = img * (1 - np.clip((fbm(70, 3, 330) - 0.55) * 3, 0, 1) * 0.28)[..., None]
+    a = np.clip(YY / 28.0, 0, 1)        # felül lágyan tűnik elő
+    return np.dstack([np.clip(img, 0, 1), a])
+
+
 def paint_extra(out_dir, test_dir):
     for key, p in (('j', ALAP), ('r', HAMU)):
-        hs = high_sky(p)
-        to_png(np.dstack([hs, np.ones((H, W), np.float32)]), 90).save(os.path.join(out_dir, 'emel_%s_eg.png' % key))
+        ae = to_png(aerial(p, key == 'r'), 120, soft_alpha=True)
+        ae.save(os.path.join(out_dir, 'emel_%s_felul.png' % key))
+        ae.convert('RGB').save(os.path.join(test_dir, 'emel_%s_felul.png' % key))
         ct = to_png(cloud_top(p), 110, soft_alpha=True)
         ct.save(os.path.join(out_dir, 'emel_%s_teto.png' % key))
         bg = Image.new('RGBA', (W, H), (10, 16, 38, 255))
