@@ -840,36 +840,44 @@ def _mix(c0, c1, k):
 
 
 def cloud_top(p):
-    """Felhőtenger felülről: gomolyok sorai a láthatárig."""
-    img = np.zeros((H, W, 3), np.float32)
-    alpha = np.zeros((H, W), np.float32)
-    rng = np.random.default_rng(p.get('seed', 3) + 90)
+    """Felhőtenger felülről: összefüggő, puha gomolyfelszín távlatban a láthatárig (nem különálló gömbök)."""
+    from scipy.ndimage import map_coordinates
+    N = 1024
+    seed = p.get('seed', 3)
+    big = fbm(150, 3, 400 + seed, shape=(N, N), tile=True)
+    mid = fbm(46, 4, 410 + seed, shape=(N, N), tile=True)
+    fine = fbm(14, 3, 420 + seed, shape=(N, N), tile=True)
     hz = 96.0
-    for row in range(13):
-        k = (row / 12.0) ** 1.7
-        y0 = hz + 6 + k * 150
-        r0 = 5 + k * 30
-        hm = np.zeros((H, W), np.float32)
-        for _ in range(int(70 - k * 44)):
-            bx, by, r = rng.random() * 460 - 30, y0 + (rng.random() - 0.5) * r0 * 0.8, r0 * (0.45 + rng.random() * 0.9)
-            hm = np.maximum(hm, np.sqrt(np.clip(1 - ((XX - bx) ** 2 + ((YY - by) * 1.6) ** 2) / (r * r), 0, 1)) * r)
-        n = fbm(4 + k * 10, 4, 95 + row)
-        n2 = fbm(1.5 + k * 3, 2, 195 + row)
-        hm = hm + ((n - 0.5) * (2 + k * 9) + (n2 - 0.5) * (0.8 + k * 2)) * (hm > 0)
-        hs = ndimage.gaussian_filter(hm, (0.8 + k * 1.5) * S)
-        m = np.clip((hm - 0.8) * 1.2, 0, 1)
-        below = np.clip((YY - (y0 - r0 * 0.1)) / (r0 * 0.5), 0, 1)
-        m = np.maximum(m, below)
-        up = np.clip(hs / (r0 * 1.2), 0, 1)
-        sh = np.clip(0.18 + up * 0.55 - ndimage.sobel(hs, axis=0) / (8.0 * S) * 1.3 - ndimage.sobel(hs, axis=1) / (8.0 * S) * 0.9 * np.tanh((p['sun'][0] - XX) / 60.0) + (n2 - 0.5) * 0.18, 0, 1)
-        sh = sh * (1 - below * 0.6)
-        col = ramp([(0, p['cloud_dark']), (0.45, p['cloud_mid']), (1, p['cloud_light'])], sh)
-        haze = (1 - k) * 0.6
-        col = col * (1 - haze) + rgb(p['sky'][-2][1]) * haze
-        m = m * (0.35 + 0.65 * min(1.0, row / 3.0))
-        img = over(img, col, m)
-        alpha = np.maximum(alpha, m)
-    return np.dstack([img, alpha])
+    d = np.clip((YY - hz) / (LH - hz), 0.004, 1.0)
+    z = 1.0 / (d + 0.045)
+    u = (XX - 200.0) * z * 0.62 + 300.0
+    v = z * 210.0
+
+    def smp(a, blur):
+        if blur > 0:
+            a = ndimage.gaussian_filter(a, blur, mode='wrap')
+        vv = (N - 1) - np.abs(v % (2 * N - 2) - (N - 1))      # függőlegesen tükrözve (a zaj csak vízszintesen ér körbe)
+        return map_coordinates(a, [vv, u % N], order=1, mode='wrap')
+    near = np.clip((d - 0.10) / 0.35, 0, 1)
+    hb = smp(big, 0)
+    hm_ = smp(mid, 0) * near + smp(mid, 6) * (1 - near)
+    hf = smp(fine, 0) * near + 0.5 * (1 - near)
+    bl = lambda n: 1.0 - np.abs(2.0 * n - 1.0) ** 1.3       # gomolyos zaj: kerek tetők, keskeny völgyek
+    h = bl(hb) * 0.42 + bl(hm_) * 0.38 + bl(hf) * 0.20 * near + hb * 0.25
+    h = (h - h.min()) / (h.max() - h.min() + 1e-6)
+    bil = h * h * (3 - 2 * h)                      # domború gomolyok, lágy völgyek
+    hs = ndimage.gaussian_filter(bil, 1.2 * S)
+    gy = ndimage.sobel(hs, axis=0) / 8.0
+    gx_ = ndimage.sobel(hs, axis=1) / 8.0
+    side = np.tanh((p['sun'][0] - XX) / 90.0)
+    sh = 0.16 + bil * 0.70 - gy * (7.0 + 12.0 * d) * S - gx_ * side * (5.0 + 8.0 * d) * S
+    sh = ndimage.gaussian_filter(np.clip(sh, 0, 1), 0.5 * S)
+    col = ramp([(0, p['cloud_dark']), (0.42, p['cloud_mid']), (1, p['cloud_light'])], sh)
+    haze = np.exp(-d * 5.5) * 0.85
+    col = col * (1 - haze[..., None]) + rgb(p['sky'][-2][1]) * haze[..., None]
+    edge = (YY - hz - 3.0 + (smp(mid, 3) - 0.5) * 9.0) / 5.0
+    alpha = np.clip(edge, 0, 1) * (0.55 + 0.45 * np.clip(d * 6, 0, 1))
+    return np.dstack([col.astype(np.float32), alpha.astype(np.float32)])
 
 
 def aerial(p, bad):

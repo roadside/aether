@@ -148,7 +148,7 @@ func _set_look(k: float) -> void:
 	var clean := 1.0
 	var regrow := 0.8
 	if not good:
-		heat = 1.9
+		heat = 1.0      # a jég a játék saját, +2 °C körüli képe szerint fogy; a nagy jégtakarók megmaradnak
 		sea = 1.0
 		smog = 1.0
 		clean = 0.0
@@ -326,7 +326,7 @@ func _rise(tr: float) -> void:
 	var tiltk := _ss(tr / 2.8)
 	if _views.has(SCENES - 1):
 		var v: Dictionary = _views[SCENES - 1]
-		(v["root"] as Control).position.y = -roundf(tiltk * 860.0 / A) * A
+		(v["root"] as Control).position.y = -roundf(tiltk * 960.0 / A) * A
 		((v["nodes"] as Dictionary)["ov_lomb"] as Control).modulate.a = 1.0 - _ss(tr / 0.7)      # az emberek már nem látszanak
 		if tr > 5.2:
 			(v["root"] as Control).queue_free()

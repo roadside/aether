@@ -153,8 +153,8 @@ void fragment() {
 			albedo = mix(albedo, lush, regrow * was_veg * 0.55);
 		}
 		// Kiszáradt Föld (dry): csak a záróanimáció rossz jövőjében. Felerősített szemléltetés, nem előrejelzés:
-		// a növényzet mindenütt megbarnul (a trópusokon foltokban fakó olajzöld marad), a hó és a jég
-		// nagy része eltűnik, a tenger tompább, szürkésebb.
+		// a növényzet mindenütt megbarnul (a trópusokon foltokban fakó olajzöld marad), a tenger tompább,
+		// szürkésebb. A jeget nem bántja: Grönland és az Antarktisz jégtakarója 2100-ig megmarad (lásd heat).
 		if (dry > 0.0) {
 			float nzd = texture(cloud_map, fract(tex * vec2(9.0, 5.0) + vec2(0.37, 0.19))).r;
 			if (data.r > 0.5) {
@@ -163,10 +163,7 @@ void fragment() {
 				bool ice2 = l2 > 0.72 && albedo.b >= albedo.r * 0.95;
 				float alat2 = abs(lat);
 				vec3 soil = mix(vec3(0.50, 0.36, 0.20), vec3(0.74, 0.55, 0.30), nzd) * shade2;
-				if (ice2) {
-					float keep2 = smoothstep(1.22, 1.30, alat2 + (nzd - 0.5) * 0.12);
-					albedo = mix(albedo, mix(vec3(0.40, 0.34, 0.25), albedo, keep2), dry);
-				} else {
+				if (!ice2) {
 					float tropic = (1.0 - smoothstep(0.08, 0.26, alat2)) * smoothstep(0.45, 0.75, nzd);
 					vec3 olive = vec3(0.36, 0.36, 0.17) * shade2;
 					albedo = mix(albedo, mix(soil, olive, tropic * 0.7), dry * 0.92);
