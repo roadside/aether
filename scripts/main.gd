@@ -1710,6 +1710,7 @@ func _sheets_update() -> void:
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.position = Vector2(8, 8)
 		pic.size = Vector2(120, 75)
+		Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		paper.add_child(pic)
 	var row: Dictionary = rows[_sheet_page]
@@ -1919,6 +1920,7 @@ func _postcard(pc: Dictionary) -> Control:
 		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.custom_minimum_size = Vector2(320, 200)
+		Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		v.add_child(pic)
 	var lab := UI.label(str(pc["szoveg"]), 17, Color("#2a2520"), true)
@@ -2000,6 +2002,7 @@ func _postcard_big(pc: Dictionary) -> void:
 		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.custom_minimum_size = Vector2(760, 475)
+		Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		v.add_child(pic)
 	var lab := UI.label(str(pc["szoveg"]), 26, Color("#2a2520"), true)
