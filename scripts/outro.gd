@@ -454,7 +454,7 @@ func _draw_far(ci: Control, k: int) -> void:
 		n = 1
 	elif nm in ["j2058", "j2074", "j2100"]:
 		n = 3
-	var blade := Color("#aab4c2") if nm in ["j2041"] else (Color("#d6dde4") if nm == "j2074" else (Color("#fbe6cf") if nm == "j2100" else Color("#f6fafc")))
+	var blade := Color("#aab4c2") if nm in ["j2041"] else (Color("#d6dde4") if nm == "j2074" else (Color("#fbe6cf") if nm == "j2100" else (Color("#7f95ae") if nm == "j2058" else Color("#f6fafc"))))
 	var speed := 5.5 if nm == "j2041" else (3.4 if nm == "j2074" else 1.5)
 	for i in n:
 		var hub: Vector2 = HUBS[i]

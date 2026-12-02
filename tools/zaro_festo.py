@@ -232,7 +232,7 @@ def sea(img, p, skyref, x_from=0.0):
     glit = (fbm(2.6, 2, 23, 0.35, 1.3) > 0.62 - path * 0.32).astype(np.float32)
     base = base + rgb(p['sun_glow'])[None, None, :] * (path * 0.30 + path * glit * 0.55)[..., None] * p.get('path_amt', 1.0)
     # közeli víz a partnál: áttetsző, a homok átsejlik
-    shallow = np.clip(1 - (GY - sea_y) / 9.0, 0, 1) * (YY >= sea_y) * (GY > sea_y)
+    shallow = np.clip(1 - (GY - sea_y) / 9.0, 0, 1) * (YY >= sea_y) * (GY > sea_y) * np.clip(1 - (YY - sea_y) / 16.0, 0, 1)
     base = over(base, rgb(p['shallow']), shallow * 0.35)
     m = (YY >= hz).astype(np.float32) * (XX >= x_from)
     return over(img, np.clip(base, 0, 1), m)
@@ -255,7 +255,7 @@ def wall_base():
     return 166.0 + (XX - 290.0) / 0.9
 
 
-def flood(img, p, skyref, wall=False, extra=0.0):
+def flood(img, p, skyref, wall=False, extra=0.0, above=None):
     """A szárazföldre kiöntött, illetve a part előtti víz: ahol a talaj a vízszint alatt van."""
     sea_y = p['sea_y'] - extra
     if wall:
@@ -273,6 +273,19 @@ def flood(img, p, skyref, wall=False, extra=0.0):
         edge = np.exp(-((XX - bx - 1.2) / 1.6) ** 2) * (lump > 0.42) + np.exp(-((XX - bx - 6) / 1.2) ** 2) * (lump > 0.62) * 0.6
         edge = edge * (YY > sea_y + 1)
     base = over(base, rgb(p['foam']), np.clip(edge, 0, 1) * 0.8)
+    if above is not None and not wall:
+        # ami a vízben áll (ház, fatörzs, szikla): hullámos tükörkép és világos vízvonal a tövénél
+        dy = np.clip(YY - sea_y, 0, None)
+        wob = np.round(np.sin(YY * 1.9) * (0.4 + dy * 0.10) * S).astype(int)
+        sy_ = np.clip(np.round((2 * sea_y - YY) * S).astype(int), 0, H - 1)
+        sx_ = np.clip(PX + wob, 0, W - 1)
+        ra = above[sy_, sx_, 3] * (YY > sea_y) * np.exp(-dy / 16.0) * 0.55
+        rc = above[sy_, sx_, :3] * 0.62
+        base = over(base, rc, ra)
+        row = int(round(sea_y * S))
+        stand = above[max(0, row - 2 * S):row, :, 3].max(axis=0) > 0.5
+        wl = stand[None, :] * np.exp(-((YY - sea_y - 0.6) / 0.7) ** 2) * (fbm(3, 2, 57) > 0.3)
+        base = over(base, rgb(p['foam']), np.clip(wl, 0, 1) * 0.55)
     return over(img, base, wet.astype(np.float32))
 
 
@@ -672,6 +685,7 @@ NAPPAL = pal(
     dike=[(0, '#5a6274'), (0.6, '#a3a9b3'), (1, '#e6e6e0')], stone='#7b7682',
 )
 REGGEL = pal(**{**NAPPAL, **dict(
+    turbine='#7f95ae',      # a nap mellett ellenfényben: sötétebb, hogy látsszon
     sun=(332, 66), sun_r=10, sun_col='#fff6d6', sun_glow='#ffe6a0', glow=60.0, glow_amt=0.45, rays=0.05,
     sky=[(0, '#3f86cc'), (0.4, '#78b4e2'), (0.75, '#bcdcea'), (1, '#f7eec6')], seed=14,
     cloud_layers=[(58, 44, 26, 0.84, 0.95), (28, 104, 10, 0.92, 0.6)],
@@ -758,7 +772,8 @@ def scene(name):
         return im
     L['taj'] = taj
     dk = c.get('dike')
-    L['ar'] = lambda im: flood(im, p, skyref, wall=bool(dk))
+    tajref = layer_of(taj) if not dk else None
+    L['ar'] = lambda im: flood(im, p, skyref, wall=bool(dk), above=tajref)
     if dk:
         L['elol'] = lambda im: dike(im, p, splash=c.get('splash', 0.0))
     if c.get('tree', 0) > 0 and not c.get('dead', False):
