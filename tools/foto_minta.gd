@@ -49,6 +49,7 @@ func _pixel(src: Image, px: int, levels: float) -> Image:
 		for x in sw:
 			var c := _grade(small.get_pixel(x, y), 1.0)
 			var d: float = float(BAYER[(y % 4) * 4 + x % 4]) / 16.0 + 1.0 / 32.0
+			d = lerpf(d, 0.5, smoothstep(0.5, 0.85, (c.r + c.g + c.b) / 3.0) * 0.8)      # világos felületen gyengébb pontozás
 			var q := Color(floor(c.r * levels + d) / levels, floor(c.g * levels + d) / levels, floor(c.b * levels + d) / levels)
 			out.fill_rect(Rect2i(x * px, y * px, px, px), q)
 	return out
