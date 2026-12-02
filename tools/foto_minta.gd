@@ -2,6 +2,7 @@ extends SceneTree
 ## Stílusminta a valódi fotókhoz (ablak nélkül fut): ugyanaz a kép háromféleképpen egymás mellett.
 ##   A eredeti; B enyhe (színhangolás, finom szemcse); C festett-pixeles (3 képpont = 1 játékpixel,
 ##   kevés színszint, rendezett pontozás, mint a Földön és a záróképeken).
+##   D finomabb festett-pixeles (2 képpont = 1 játékpixel, több színszint): megmaradnak az apró részletek.
 ## A fotók fájljai nem változnak. Használat:
 ##   godot --headless --path . -s tools/foto_minta.gd -- KI.png foto1.jpg [foto2.jpg ...]
 
@@ -60,7 +61,7 @@ func _init() -> void:
 		quit(1)
 		return
 	var n := args.size() - 1
-	var sheet := Image.create(3 * W + 4 * GAP, n * (H + GAP) + GAP, false, Image.FORMAT_RGB8)
+	var sheet := Image.create(4 * W + 5 * GAP, n * (H + GAP) + GAP, false, Image.FORMAT_RGB8)
 	sheet.fill(Color("#0a0e1c"))
 	for i in n:
 		var im := Image.load_from_file(args[i + 1])
@@ -68,8 +69,8 @@ func _init() -> void:
 			print("Nem olvasható: ", args[i + 1])
 			continue
 		var a := _fit(im)
-		var parts := [a, _soft(a), _pixel(a, 3, 15.0)]
-		for j in 3:
+		var parts := [a, _soft(a), _pixel(a, 3, 15.0), _pixel(a, 2, 24.0)]
+		for j in 4:
 			sheet.blit_rect(parts[j], Rect2i(0, 0, W, H), Vector2i(GAP + j * (W + GAP), GAP + i * (H + GAP)))
 	sheet.save_png(args[0])
 	print("kész ", args[0])
