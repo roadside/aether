@@ -1940,6 +1940,11 @@ func _postcard(pc: Dictionary) -> Control:
 	var h: float = 22.0 + text_h + (208.0 if tex != null else 0.0) + (28.0 if str(pc.get("alairas", "")) != "" else 0.0)
 	var left := at.x > 800.0                       # a lap a hely túloldalára kerül, hogy ne takarja
 	var pos := Vector2(clampf(at.x - w - 46.0 if left else at.x + 46.0, 344.0, 1256.0 - w), clampf(at.y - h * 0.5, 112.0, 700.0 - h))
+	if pos.x < 504.0 and pos.y < 296.0:            # ne takarja a bal felső kis történetlapot
+		if 700.0 - h >= 296.0:
+			pos.y = 296.0
+		else:
+			pos.x = 504.0
 	var line := Line2D.new()                        # vékony vonal köti a helyhez
 	line.width = 2.0
 	line.default_color = Color("#f4efe2")
