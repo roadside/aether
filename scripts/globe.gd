@@ -340,9 +340,10 @@ static func photo_of(key: String) -> Texture2D:
 
 ## A fotó megjelenítése a játék festett-pixeles stílusában (shaders/foto.gdshader). A fájl nem változik:
 ## a fotó valódi marad, csak a megjelenítése igazodik a Földhöz és a záróképekhez (Zoltán döntése, 2026-12-02).
-static func photo_look(pic: CanvasItem) -> void:
+static func photo_look(pic: CanvasItem, px := 2.0) -> void:
 	var m := ShaderMaterial.new()
 	m.shader = load("res://shaders/foto.gdshader")
+	m.set_shader_parameter("px", px)       # kis képen 1: különben a játékpixel a laphoz képest túl nagy
 	pic.material = m
 	pic.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 

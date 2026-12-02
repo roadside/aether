@@ -1710,7 +1710,7 @@ func _sheets_update() -> void:
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.position = Vector2(8, 8)
 		pic.size = Vector2(120, 75)
-		Globe.photo_look(pic)
+		Globe.photo_look(pic, 1.0)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		paper.add_child(pic)
 	var row: Dictionary = rows[_sheet_page]
