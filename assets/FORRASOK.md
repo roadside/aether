@@ -35,7 +35,7 @@
 
 # Fényképek a földgömb pontjaihoz (`kepek/`)
 
-Valódi felvételek a Wikimedia Commonsról, 1024 képpont szélesre kicsinyítve. Egy kivétellel közkincsek
+Valódi felvételek a Wikimedia Commonsról, 1280 képpont szélesre kicsinyítve. Egy kivétellel közkincsek
 (public domain: NASA, USGS, NOAA; letöltve 2026-11-27-én); a kivétel az `afrika.jpg` (CC BY 2.0, a szerző
 feltüntetése kötelező; letöltve 2026-12-02-án). A képeket Zoltán hagyta jóvá. A leírások a Commons-oldalak adataiból származnak.
 
@@ -54,5 +54,5 @@ feltüntetése kötelező; letöltve 2026-12-02-án). A képeket Zoltán hagyta 
 - `kepek/usa.jpg`: Az Egyesült Államok északkeleti partvidéke éjjel, 2018. jan. 1. (ISS). Készítette: NASA. https://commons.wikimedia.org/wiki/File:ISS-54_Northeastern_United_States_at_night.jpg
 - `kepek/kina.jpg`: Peking éjjel, 2016. márc. 20. (ISS). Készítette: NASA, Tim Kopra. https://commons.wikimedia.org/wiki/File:ISS-47_Beijing,_China_at_night.jpg
 - `kepek/india.jpg`: Delhi éjjel, 2016. márc. 16. (ISS). Készítette: NASA, Tim Kopra. https://commons.wikimedia.org/wiki/File:ISS-47_Delhi,_India_at_night.jpg
-- `kepek/afrika.jpg`: Halászcsónakok Elmina partján, Ghána; kilátás a São Jorge da Mina erődből, 2005. febr. 6. Készítette: Stig Nygaard. Engedély: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); a képet a játék méretre vágva és festett-pixeles megjelenítéssel mutatja. https://commons.wikimedia.org/wiki/File:St_Georges_1.jpg (2026-12-02-ig itt a Szahara ISS-fotója állt: NASA, Terry Virts, File:ISS-42_Africa_desert_of_Libya_and_Chad.jpg.)
+- `kepek/afrika.jpg`: Halászcsónakok Elmina partján, Ghána; kilátás a São Jorge da Mina erődből, 2005. febr. 6. Készítette: Stig Nygaard. Engedély: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); a fájl az eredeti kicsinyítése (1280×910), a játék megjelenítéskor a keretre vágja és festett-pixeles stílusban mutatja. https://commons.wikimedia.org/wiki/File:St_Georges_1.jpg (2026-12-02-ig itt a Szahara ISS-fotója állt: NASA, Terry Virts, File:ISS-42_Africa_desert_of_Libya_and_Chad.jpg.)
 - `kepek/olaj.jpg`: A Perzsa-öböl éjszakai városfényei, 2020. aug. 31. (ISS). Készítette: NASA. https://commons.wikimedia.org/wiki/File:ISS-63_Persian_Gulf_at_night.jpg
