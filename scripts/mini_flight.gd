@@ -124,6 +124,17 @@ func _start_flight() -> void:
 			_patches.append([lv2, x + w * 0.3, minf(x + w * 1.2, X1)])
 		x += w + rng.randf_range(120.0, 260.0)
 		k += 1
+	for tries in 30:           # eggyel több párás réteg repülésenként (Zoltán kérése, 2026-12-03), olyan helyen, ahol még nincs
+		var w2 := rng.randf_range(170.0, 300.0)
+		var x2 := rng.randf_range(300.0, X1 - w2)
+		var l2 := rng.randi_range(0, LEVELS - 1)
+		var free := true
+		for p in _patches:
+			if absi(int(p[0]) - l2) <= 1 and x2 < float(p[2]) + 60.0 and x2 + w2 > float(p[1]) - 60.0:
+				free = false
+		if free:
+			_patches.append([l2, x2, x2 + w2])
+			break
 	for p in _patches:
 		if int(p[0]) == START_LEVEL:
 			baseline += float(p[2]) - float(p[1])
