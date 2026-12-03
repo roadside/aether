@@ -778,6 +778,32 @@ func _pulse(gid: String, on: bool, color: Color = Color.WHITE) -> void:
 	tw.tween_property(p, "modulate:a", 1.0, 0.7)
 
 
+## A „világító” csoport, akire most kattintani érdemes: türkiz keret és fény, ami lüktet, hogy észre lehessen venni
+## (Zoltán kérése, 2026-12-03). Külön réteg, hogy a baj és a bizonytalanság lüktetése mellett is megmaradjon.
+func _call_pulse(gid: String, on: bool) -> void:
+	var entry: Dictionary = _group_cards[gid]
+	var old: Variant = entry.get("hivo")
+	if old != null and is_instance_valid(old):
+		if on:
+			return
+		(old as Panel).queue_free()
+	entry["hivo"] = null
+	if not on:
+		return
+	var p := Panel.new()
+	p.set_anchors_preset(Control.PRESET_FULL_RECT)
+	p.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var sb := _flat(Color(UI.CYAN, 0.16), UI.CYAN, 5)
+	sb.shadow_color = Color(UI.CYAN, 0.55)
+	sb.shadow_size = 14
+	p.add_theme_stylebox_override("panel", sb)
+	(entry["gomb"] as Button).add_child(p)
+	entry["hivo"] = p
+	var tw := p.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
+	tw.tween_property(p, "modulate:a", 0.08, 0.55)
+	tw.tween_property(p, "modulate:a", 1.0, 0.55)
+
+
 ## A csoport tájképe most: baj idején a bajt mutatja, cél után szélkerekeket, nulla kibocsátás után madarakat is.
 func _land_tex(g: Dictionary) -> Texture2D:
 	if str(g.get("baj", "")) != "":
@@ -1451,6 +1477,7 @@ func _mark_next() -> void:
 		var gb: Button = _group_cards[gid]["gomb"]
 		var col := Color(str(world.group(gid)["szin"]))
 		gb.add_theme_stylebox_override("normal", _flat(Color(0.04, 0.06, 0.12, 0.88), UI.CYAN if gid == hot else Color(col, 0.55), 3 if gid == hot else 2))
+		_call_pulse(gid, gid == hot)
 		if _group_cards[gid].get("lukt") != null and is_instance_valid(_group_cards[gid]["lukt"]):
 			gb.move_child(_group_cards[gid]["lukt"], -1)
 
