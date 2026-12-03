@@ -1088,3 +1088,8 @@ Az első megnyitáskor megjelenő kis ablak:
 ## Változás (2026-12-03, 19:22) – Zoltán szövege
 
 - „Van kártyád! Kattints a világító csoportra.” helyett: Van egy kártyád! Kattints a villogó országra.
+
+## Változás (2026-12-03, 20:20) – Antarktisz-kártya, Zoltán jóváhagyta
+
+- Miért jó?: Az Antarktisz keleti felén a jég stabilabb, ezért kevésbé fenyegeti a tengerszintet. Ha értjük, hogyan olvad a jég, jobban megbecsülhető, mennyit emelkedik a tenger.
+- Mi a gond vele?: Az Antarktisz nyugati fele különösen érzékeny a melegedésre. Ha ott sok jég elolvad, a tenger hosszú távon sokat emelkedhet, és ez az embereket is veszélyezteti.
