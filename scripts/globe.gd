@@ -338,16 +338,6 @@ static func photo_of(key: String) -> Texture2D:
 	return null
 
 
-## A fotó megjelenítése a játék festett-pixeles stílusában (shaders/foto.gdshader). A fájl nem változik:
-## a fotó valódi marad, csak a megjelenítése igazodik a Földhöz és a záróképekhez (Zoltán döntése, 2026-12-02).
-static func photo_look(pic: CanvasItem, px := 2.0) -> void:
-	var m := ShaderMaterial.new()
-	m.shader = load("res://shaders/foto.gdshader")
-	m.set_shader_parameter("px", px)       # kis képen 1: különben a játékpixel a laphoz képest túl nagy
-	pic.material = m
-	pic.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
-
-
 ## Rámutatáskor a név mellé a hely valódi fényképe is megjelenik (ha van hozzá kép).
 func _make_custom_tooltip(for_text: String) -> Object:
 	var s := _station_at(get_local_mouse_position())
@@ -361,7 +351,6 @@ func _make_custom_tooltip(for_text: String) -> Object:
 	pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	pic.custom_minimum_size = Vector2(420, 260)
-	photo_look(pic)
 	box.add_child(pic)
 	var lab := Label.new()
 	lab.text = for_text

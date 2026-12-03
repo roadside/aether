@@ -1969,7 +1969,6 @@ func _postcard(pc: Dictionary) -> Control:
 		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.custom_minimum_size = Vector2(320, 200)
-		Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		v.add_child(pic)
 	var lab := UI.label(str(pc["szoveg"]), 17, Color("#2a2520"), true)
@@ -2056,8 +2055,6 @@ func _postcard_big(pc: Dictionary) -> void:
 		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.custom_minimum_size = Vector2(760, 475)
-		if not pc.has("lapok"):        # a gyerek történetén az eredeti fotó látszik (Zoltán kérése, 2026-12-03)
-			Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		v.add_child(pic)
 	var lab := UI.label(str(pc["szoveg"]), 26, Color("#2a2520"), true)
