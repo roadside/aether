@@ -1094,7 +1094,7 @@ Az első megnyitáskor megjelenő kis ablak:
 - Miért jó?: Az Antarktisz keleti felén a jég stabilabb, ezért kevésbé fenyegeti a tengerszintet. Ha értjük, hogyan olvad a jég, jobban megbecsülhető, mennyit emelkedik a tenger.
 - Mi a gond vele?: Az Antarktisz nyugati fele különösen érzékeny a melegedésre. Ha ott sok jég elolvad, a tenger hosszú távon sokat emelkedhet, és ez az embereket is veszélyezteti.
 
-## Antarktisz-kártya: számos mondat (2026-12-03) – még nem lektorált
+## Antarktisz-kártya: számos mondat (2026-12-03) – Zoltán jóváhagyta (20:21)
 
 A kártya kérdése: „Mennyi jeget veszít az Antarktisz?” Eddig nem volt benne szám. Javaslat a „Mennyire bizonyított?” részbe (forrás: Otosaka és mtsai 2023, IMBIE, https://doi.org/10.5194/essd-15-1597-2023):
 

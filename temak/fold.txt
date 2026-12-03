@@ -69,15 +69,16 @@ Röviden: A déli jégtakaró a legnagyobb jégtömeg a Földön. Ha nagy része
 Ha kikutatod:
 Mire jó?: Az Antarktisz keleti felén a jég stabilabb, ezért kevésbé fenyegeti a tengerszintet. Ha értjük, hogyan olvad a jég, jobban megbecsülhető, mennyit emelkedik a tenger.
 Mi a gond vele?: Az Antarktisz nyugati fele különösen érzékeny a melegedésre. Ha ott sok jég elolvad, a tenger hosszú távon sokat emelkedhet, és ez az embereket is veszélyezteti.
-Mennyire bizonyított?: A tudományos kutatások bizonyítják, hogy a nyugat-antarktiszi rész sérülékeny, a keleti rész pedig stabilabb, bár a jövőbeli hatások pontosan nem határozhatók meg.
+Mennyire bizonyított?: Műholdas mérések szerint az Antarktisz 1992 és 2020 között kb. 2700 milliárd tonna jeget veszített. Ez kb. 7 milliméterrel emelte a tengert. A veszteség nagy része a nyugati feléről jön, a keleti fele nagyjából egyensúlyban van.
 Kérdés angolul: How much ice is Antarctica losing?
 Röviden angolul: The southern ice sheet is the largest mass of ice on Earth. If much of it melted, the sea would rise by metres.
 Ha kikutatod angolul:
 Mire jó? angolul: The ice in the eastern half of Antarctica is more stable, so it is less of a threat to sea level. If we understand how the ice melts, we can better estimate how much the sea will rise.
 Mi a gond vele? angolul: The western half of Antarctica is especially sensitive to warming. If a lot of ice melts there, the sea can rise a great deal in the long run, and that puts people at risk too.
-Mennyire bizonyított? angolul: Scientific studies show that the West Antarctic part is vulnerable and the East Antarctic part is more stable, though future effects cannot be precisely determined.
+Mennyire bizonyított? angolul: Satellite measurements show that Antarctica lost about 2,700 billion tonnes of ice between 1992 and 2020. This raised the sea by about 7 millimetres. Most of the loss comes from the western half; the eastern half is roughly in balance.
 Forrás: Wikipédia: Antarctic ice sheet (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Antarctic_ice_sheet
 Forrás: Mass balance of the Antarctic ice sheet (2006) – https://doi.org/10.1098/rsta.2006.1792
+Forrás: Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 (2023) – https://doi.org/10.5194/essd-15-1597-2023
 Forrás: Mass Balances of the Antarctic and Greenland Ice Sheets Monitored from Space (2023) – https://doi.org/10.1007/s10712-023-09795-8
 Forrás: Review Surface Mass Balance of the Antarctic Ice Sheet and its link with surface temperature change in model simulations and reconstructions by Q. Delaiden et al. (2019) – https://doi.org/10.5194/tc-2019-111-rc1
 Lektorálva: igen
