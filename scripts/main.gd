@@ -289,7 +289,7 @@ func _tutor_text() -> String:
 		return "Elfogytak a lépéseid. Kattints: Következő 5 év."
 	if world.hand.is_empty():
 		return "Kezdd kutatással! Kattints a Kutatás gombra."
-	if world.groups.any(func(g: Dictionary) -> bool: return world.can_convince(g)):
+	if world.groups.any(func(g: Dictionary) -> bool: return _can_now(g)):
 		return "Van kártyád! Kattints a világító csoportra."
 	return "Kutass tovább, amíg van lépésed!"
 
@@ -1418,6 +1418,22 @@ func _refresh() -> void:
 	_save()
 
 
+## Meggyőzhető-e most a csoport úgy, ahogy az ablakában kérni is lehet? Az első körben még nincs metánkérés,
+## ezért ott egy metánkártya csak annál számít, akinek a témája szerint is szól (különben rossz csoport világítana).
+func _can_now(g: Dictionary) -> bool:
+	if _ramp(2):
+		return world.can_convince(g)
+	if world.steps <= 0 or world.over():
+		return false
+	var n: int = world.usable(g).size()
+	if g.get("inog", false) and n > 0:
+		return true
+	for t in world.targets_for(g):
+		if n >= world.cards_needed(g, t):
+			return true
+	return false
+
+
 ## Mi a következő lépés? Ha nincs lépésed: telik az idő. Ha van meggyőzhető csoport: az ő kártyája lüktet. Különben kutatás.
 func _mark_next() -> void:
 	var next := "kutatas"
@@ -1440,8 +1456,12 @@ func _mark_next() -> void:
 			if g.get("inog", false) and not world.usable(g).is_empty():
 				hot = g["id"]
 				break
+		var last: String = str(world.hand[-1]) if not world.hand.is_empty() else ""
+		for g in world.groups:       # elsőként az, akinek a legutóbb kikutatott kártyád szól
+			if hot == "" and _can_now(g) and last in world.usable(g):
+				hot = g["id"]
 		for g in world.groups:
-			if hot == "" and world.can_convince(g):
+			if hot == "" and _can_now(g):
 				hot = g["id"]
 		if hot != "":
 			next = ""
@@ -1740,7 +1760,6 @@ func _sheets_update() -> void:
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.position = Vector2(8, 8)
 		pic.size = Vector2(120, 75)
-		Globe.photo_look(pic, 1.0)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		paper.add_child(pic)
 	var row: Dictionary = rows[_sheet_page]
@@ -2037,7 +2056,8 @@ func _postcard_big(pc: Dictionary) -> void:
 		pic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		pic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		pic.custom_minimum_size = Vector2(760, 475)
-		Globe.photo_look(pic)
+		if not pc.has("lapok"):        # a gyerek történetén az eredeti fotó látszik (Zoltán kérése, 2026-12-03)
+			Globe.photo_look(pic)
 		pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		v.add_child(pic)
 	var lab := UI.label(str(pc["szoveg"]), 26, Color("#2a2520"), true)
@@ -2632,6 +2652,9 @@ func _open_card(id: String, fresh: bool = false) -> void:
 		if th in g["felelmek"]:
 			chips.add_child(_chip(L.field(g, "nev"), Color(str(g["szin"]))))
 	body.add_child(chips)
+	var short := Cards.text(id, "Röviden", en)     # a kérdésre adott rövid válasz: enélkül a kártya nem felel a saját kérdésére (Zoltán, 2026-12-03)
+	if short != "":
+		body.add_child(UI.label(short, 18, UI.TEXT))
 	var kn := Cards.key_number(id)
 	if not kn.is_empty():
 		var kc := UI.card(UI.GOLD)
