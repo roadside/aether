@@ -258,6 +258,7 @@ func _ramp(from_round: int) -> bool:
 	return _ramp_game != world.game_id or world.round_i >= from_round or world.over()
 
 var _tutor_force := false
+var _guide_once := false
 
 func _tutor_on() -> bool:
 	if world == null or world.over() or world.round_i != 0:
@@ -584,9 +585,11 @@ func _ready() -> void:
 	_refresh()
 	_plan_moments()
 	get_tree().create_timer(12.0).timeout.connect(_start_music)
-	if not bool(L.get_setting("uj_sugo_latta", false)):
-		_open_help()
-		L.set_setting("uj_sugo_latta", true)
+	if not bool(L.get_setting("bemutato_felajanlva", false)):      # első megnyitáskor a játék felajánlja a bemutatót
+		_offer_guide()
+		if not _dry:
+			L.set_setting("bemutato_felajanlva", true)
+			L.set_setting("uj_sugo_latta", true)
 	elif not world.news.is_empty():
 		pass
 
@@ -3189,6 +3192,9 @@ func _advance() -> void:
 	if _tutor_on():              # az első kör végén a vezetés véget ér
 		if not _dry:
 			L.set_setting("tanulo_kesz", true)
+		if _guide_once:          # a felajánlott bemutató egyszeri: a következő új játék már nem vezetett
+			_guide_once = false
+			_tutor_force = false
 	world.advance()
 	_plan_postcards()
 	_offers = {}
@@ -3792,6 +3798,25 @@ func _open_help() -> void:
 	body.add_child(hb)
 
 
+## Első megnyitáskor: a játék magától felajánlja a bemutatót (Zoltán kérése, 2026-12-03). A bemutató az első kör
+## vezetése könnyű fokozaton; ugyanaz, mint az Új játék ablak jelölőnégyzete.
+func _offer_guide() -> void:
+	var body := _open(L.t("Bemutató"), UI.CYAN)
+	body.add_child(UI.label(L.t("Először játszol? A bemutató lépésről lépésre végigvezet az első körön."), 20, UI.TEXT))
+	var gap := Control.new()
+	gap.custom_minimum_size = Vector2(0, 14)
+	body.add_child(gap)
+	var hb := UI.hbox(12)
+	hb.add_child(_go(L.t("Kérem a bemutatót"), func() -> void:
+		if not _dry:
+			L.set_setting("tanulo_kesz", false)
+		_tutor_force = true
+		_guide_once = true
+		_new_game(-1, 5, 0)))
+	hb.add_child(_go(L.t("Most nem"), _close, false))
+	body.add_child(hb)
+
+
 # --- önteszt: végigjátszik pár kört, és minden ablakról képet ment --------------
 func _shot(name: String) -> void:
 	var dir := OS.get_user_data_dir().path_join("aether_onteszt")
@@ -4087,6 +4112,8 @@ func _selftest() -> void:
 	_level_force = -1
 	_refresh()
 	await get_tree().create_timer(1.6).timeout
+	_offer_guide()
+	await _shot("2a_bemutato_ajanlat.png")
 	_open_help()
 	await _shot("2_sugo.png")
 	_open_research()

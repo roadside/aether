@@ -1073,3 +1073,10 @@ Záróanimáció – Zoltán szövegei (2026-11-30 20:04):
 - Ha sikerült (2100-ban +2 °C alatt): 2100... Sikerült.
 - Ha nem sikerült: 2100... Oly sokat vesztettünk...
 - Utána, amikor a számláló visszapörgött 2026-ra: Még 2026 van. Még megpróbálhatod...
+
+## Bemutató felajánlása első megnyitáskor (2026-12-03) – még nem lektorált
+
+Az első megnyitáskor megjelenő kis ablak:
+- Cím: Bemutató
+- Szöveg: Először játszol? A bemutató lépésről lépésre végigvezet az első körön.
+- Gombok: Kérem a bemutatót / Most nem
