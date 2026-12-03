@@ -2456,7 +2456,7 @@ func _open_research(theme: String = "") -> void:
 	if theme != "":
 		_research_theme(theme)
 		return
-	var body := _open(L.t("Miről kutatsz?"))
+	var body := _open(L.t("Mit kutatsz ki?"))
 	_tutor_update("temak")
 	body.add_child(UI.label(L.t("Válassz témakört! Három valódi kérdést kapsz, egyet kutathatsz ki: ebből lesz a bizonyíték-kártyád."), 17, UI.SOFT))
 	var grid := GridContainer.new()

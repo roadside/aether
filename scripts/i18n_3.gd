@@ -68,7 +68,7 @@ const EN := {
 	"Megállapodtatok!": "You have a deal!",
 	"Melyik kérdést kutatod ki? Egy lépésbe kerül.": "Which question will you research? It costs one move.",
 	"Metán: −30% tíz év alatt": "Methane: −30% within ten years",
-	"Miről kutatsz?": "What will you research?",
+	"Mit kutatsz ki?": "What will you research?",
 	"Mit kérsz tőlük?": "What do you ask of them?",
 	"Most könnyebb meggyőzni": "Easier to convince right now",
 	"Már fut.": "Already running.",

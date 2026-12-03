@@ -1080,3 +1080,7 @@ Az első megnyitáskor megjelenő kis ablak:
 - Cím: Bemutató
 - Szöveg: Először játszol? A bemutató lépésről lépésre végigvezet az első körön.
 - Gombok: Kérem a bemutatót / Most nem
+
+## Változás (2026-12-03, 18:54) – Zoltán szövege
+
+- A kutatás ablakának címe: „Miről kutatsz?” helyett „Mit kutatsz ki?”
