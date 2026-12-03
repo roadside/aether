@@ -92,18 +92,18 @@ Wikipédia angolul: hydrofluorocarbon
 
 === n2o_ipar ===
 Korszak: II. (Mérséklés)
-Kérdés: Mennyi kéjgáz szűrhető ki a vegyi gyárakban?
+Kérdés: Mennyi dinitrogén-oxid szűrhető ki a vegyi gyárakban?
 Röviden: A salétromsav és a nejlon alapanyagának gyártása dinitrogén-oxidot (kéjgázt) enged ki, ami erősen melegít.
 Ha kikutatod:
-Mire jó?: A kéjgáz üvegházhatású gáz, amely melegíti a Földet, ezért fontos, hogy a kibocsátását csökkentsék a klímaváltozás mérséklése érdekében.
-Mi a gond vele?: A kéjgáz káros a klímára, mert hozzájárul a globális felmelegedéshez, és a környezetre is hat, mert a légkörben marad és a talajba juthat.
-Mennyire bizonyított?: A források szerint a kéjgáz kibocsátása valóban hozzájárul a globális felmelegedéshez, de arról nem szólnak részletesen, hogy pontosan mennyit lehet kiszűrni a gyárakból.
-Kérdés angolul: How much laughing gas can chemical plants filter out?
+Mire jó?: A gyárakból a dinitrogén-oxid egyetlen helyen, a kéményen át távozik, ezért könnyebb befogni, mint a szántóföldekről.
+Mi a gond vele?: A mai szűrők 400 °C fölött működnek, ezért drágák, és sok gyár nem használja őket.
+Mennyire bizonyított?: Egy 2026-os kísérletben egy újfajta katalizátorral 150 °C-on a dinitrogén-oxid 99,99%-át bontották el. A kutatók szerint ez egy kínai nejlonalapanyag-gyárban 62%-kal csökkentené a szűrés költségét.
+Kérdés angolul: How much nitrous oxide can chemical plants filter out?
 Röviden angolul: Making nitric acid and a raw material for nylon releases nitrous oxide (laughing gas), which warms strongly.
 Ha kikutatod angolul:
-Mire jó? angolul: Laughing gas is a greenhouse gas that warms the Earth, so it is important to reduce its emissions to mitigate climate change.
-Mi a gond vele? angolul: Laughing gas is harmful to the climate because it contributes to global warming, and it also affects the environment because it stays in the atmosphere and can enter the soil.
-Mennyire bizonyított? angolul: According to the sources, laughing gas emissions do contribute to global warming, though they do not state in detail exactly how much can be filtered out in plants.
+Mire jó? angolul: In factories, nitrous oxide leaves at a single point, through the chimney, so it is easier to capture than from farm fields.
+Mi a gond vele? angolul: Today's filters work above 400 °C, so they are expensive, and many plants do not use them.
+Mennyire bizonyított? angolul: In a 2026 experiment, a new kind of catalyst broke down 99.99% of the nitrous oxide at 150 °C. The researchers say this would cut the cost of filtering by 62% at a Chinese plant making nylon feedstock.
 Forrás: Wikipédia: Dinitrogén-oxid (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Dinitrog%C3%A9n-oxid
 Forrás: Novel biotechnologies for nitrous oxide abatement (2018) – https://doi.org/10.35376/10324/28662
 Forrás: Cost-effective abatement of industrial sources of nitrous oxide with methane for urgent climate mitigation (2026) – https://doi.org/10.1038/s41467-026-75982-x
@@ -253,19 +253,20 @@ Korszak: III. (Átalakulás)
 Kérdés: Gyártható-e műtrágya kibocsátás nélkül?
 Röviden: Az ammóniát ma földgázból gyártják. Tiszta hidrogénnel kibocsátás nélkül is lehetne.
 Ha kikutatod:
-Mire jó?: Az ammónia fontos alapanyag, és a klímaváltozás elleni küzdelem szempontjából lényeges megérteni a környezeti hatásait és a tisztább előállítási lehetőségeit.
-Mi a gond vele?: Az ammónia kibocsátása káros lehet a környezetre, különösen a levegő és a talaj szennyezésén keresztül, a klímaváltozás elleni küzdelemben pedig a hagyományos gyártás kibocsátása jelent gondot.
-Mennyire bizonyított?: A források alapján az ammónia gyártása és kibocsátása fontos környezeti tényező, de a pontos hatások és a széles körű megoldások még további vizsgálatra szorulnak.
+Mire jó?: Igen. Ha a hidrogént földgáz helyett vízből bontják szét szél- vagy napárammal, az ammóniagyártás szinte kibocsátás nélküli lehet. A műtrágya fontos, mert nélküle jóval kevesebb élelmiszer teremne a világon.
+Mi a gond vele?: Ehhez rengeteg tiszta áram kell, és ma még drágább, mint a földgázból gyártott ammónia.
+Mennyire bizonyított?: Az ammóniagyártás ma a világ CO2-kibocsátásának kb. 1–2%-át adja. Vízbontással is lehet hidrogént gyártani hozzá: Izland már 2002-ben 2000 tonna hidrogént állított elő így vízerőművi árammal, főleg műtrágyához.
 Kérdés angolul: Can fertiliser be made without emissions?
 Röviden angolul: Ammonia is made from natural gas today. With clean hydrogen it could be made without emissions.
 Ha kikutatod angolul:
-Mire jó? angolul: Ammonia is an important feedstock, and from the perspective of fighting climate change it is essential to understand its environmental impacts and cleaner production options.
-Mi a gond vele? angolul: Ammonia emissions can harm the environment, especially through air and soil pollution, and in fighting climate change emissions from conventional production pose a problem.
-Mennyire bizonyított? angolul: According to the sources, ammonia production and emissions are an important environmental factor, though exact impacts and widespread solutions need further study.
+Mire jó? angolul: Yes. If the hydrogen is split from water with wind or solar power instead of being made from natural gas, ammonia production can be almost emission-free. Fertiliser matters because without it the world would grow far less food.
+Mi a gond vele? angolul: This takes a huge amount of clean electricity, and today it is still more expensive than ammonia made from natural gas.
+Mennyire bizonyított? angolul: Ammonia production today causes about 1–2% of the world's CO2 emissions. The hydrogen for it can also be made by splitting water: as early as 2002 Iceland produced 2,000 tonnes of hydrogen this way with hydropower, mainly for fertiliser.
 Forrás: Wikipédia: Ammónia (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Amm%C3%B3nia
 Forrás: Green ammonia as a spatial energy vector: a review (2021) – https://doi.org/10.1039/d1se00345c
 Forrás: A Review of the Latest Trends in the Use of Green Ammonia as an Energy Carrier in Maritime Industry (2022) – https://doi.org/10.3390/en15041453
 Forrás: Sustainable pathways to ammonia: a comprehensive review of green production approaches (2024) – https://doi.org/10.1093/ce/zkae002
+Forrás: Wikipédia: Ammonia production (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Ammonia_production
 Lektorálva: igen
 --- technikai ---
 Keresés: green ammonia production emissions|electrochemical ammonia synthesis decarbonization|renewable ammonia life cycle assessment
@@ -358,19 +359,21 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi melegedést előzött meg az ózonréteg védelme?
 Röviden: A régi hűtőgázok az ózont bontották, és a Földet is melegítették. A betiltásuk mindkettőn segített.
 Ha kikutatod:
-Mire jó?: Az ózonréteg védelme megakadályozza, hogy a napsugárzás káros hatásait a Földön érezze az emberiség, így csökkenti a bőrbetegségek és más UV-sugárzásból származó veszélyek kockázatát.
+Mire jó?: A betiltott gázok bontották az ózont, és erősen melegítettek is. A tilalom kétszeresen is segített: megvédte az ózonréteget, és lassította a melegedést.
 Mi a gond vele?: A CFC-k csökkentése nem volt minden szempontból zökkenőmentes, mert egyes gazdasági és technológiai tényezők befolyásolták az átállást.
-Mennyire bizonyított?: A tudományos bizonyítékok alapján az ózonréteg védelme hatékony volt, és jelentős előnyt hozott az ózonréteg és az UV-sugárzás elleni védelemben.
+Mennyire bizonyított?: Egy 2021-es modellszámítás szerint a montreali egyezmény nélkül a növények az erős napsugárzás miatt sokkal kevesebb szenet kötöttek volna meg. Emiatt a század végére 0,5–1 fokkal melegebb lehetne a Föld. Egy 2007-es vizsgálat szerint az egyezmény már nagyobb klímavédelmet hozott, mint a kiotói egyezmény első szakaszának célja.
 Kérdés angolul: How much warming did protecting the ozone layer prevent?
 Röviden angolul: Old refrigerant gases destroyed ozone and also warmed the Earth. Banning them helped both.
 Ha kikutatod angolul:
-Mire jó? angolul: Protecting the ozone layer prevents humanity from experiencing harmful effects of solar radiation on Earth, thus reducing the risk of skin diseases and other hazards from UV radiation.
+Mire jó? angolul: The banned gases destroyed ozone and were also strong warming gases. The ban helped twice over: it protected the ozone layer and slowed warming.
 Mi a gond vele? angolul: Reducing CFCs was not smooth in every respect because certain economic and technological factors influenced the transition.
-Mennyire bizonyított? angolul: Based on scientific evidence, protecting the ozone layer was effective and brought significant benefits in protecting the ozone layer and guarding against UV radiation.
+Mennyire bizonyított? angolul: A 2021 model study found that without the Montreal Protocol, plants would have stored far less carbon because of the strong sunlight. As a result, Earth could be 0.5–1 degree warmer by the end of the century. A 2007 study found that the protocol had already protected the climate more than the target of the first Kyoto period.
 Forrás: Wikipédia: Montréali jegyzőkönyv (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Montr%C3%A9ali_jegyz%C5%91k%C3%B6nyv
 Forrás: Quantifying the ozone and ultraviolet benefits already achieved by the Montreal Protocol (2015) – https://doi.org/10.1038/ncomms8233
 Forrás: Montreal Protocol's impact on the ozone layer and climate (2023) – https://doi.org/10.5194/acp-23-5135-2023
 Forrás: Ensuring the climate benefits of the Montreal Protocol: Global governance architecture for cooling efficiency and alternative refrigerants (2021) – https://doi.org/10.1016/j.erss.2021.102068
+Forrás: The Montreal Protocol protects the terrestrial carbon sink (2021) – https://doi.org/10.1038/s41586-021-03737-3
+Forrás: The importance of the Montreal Protocol in protecting climate (2007) – https://doi.org/10.1073/pnas.0610328104
 Lektorálva: igen
 --- technikai ---
 Keresés: Montreal Protocol avoided global warming|ozone layer recovery climate benefit|CFC phase-out avoided climate change

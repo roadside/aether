@@ -41,19 +41,18 @@ Korszak: I. (Felismerés)
 Kérdés: Milyen gyorsan olvad Grönland jege?
 Röviden: Grönland jégtakarója évről évre veszít a tömegéből, és ez emeli a tengert.
 Ha kikutatod:
-Mire jó?: A jégveszteség növeli a tengerszintet, ami veszélyezteti a tengerparti városokat.
-Mi a gond vele?: A jégveszteség meghaladja a hófelhalmozódást, így a jégtakaró tömege tovább csökken.
-Mennyire bizonyított?: A tudományos adatok alapján jól bizonyított, hogy Grönland jégtakarója gyorsabban veszít tömeget, mint korábban.
+Mire jó?: Ha tudjuk, mennyi jeget veszít Grönland, a part menti városok kiszámolhatják, milyen magas gát kell nekik.
+Mi a gond vele?: Az olvadás évről évre nagyon ingadozik, ezért nehéz előre megmondani. 2017-ben 86 milliárd tonna jég veszett el, 2019-ben 444 milliárd tonna, ötször annyi.
+Mennyire bizonyított?: Műholdas mérések szerint Grönland 1992 és 2020 között évente átlagosan 169 milliárd tonna jeget veszített. A két nagy jégtakaró, Grönland és az Antarktisz együtt 21 milliméterrel emelte a tengerszintet.
 Kérdés angolul: How fast is Greenland's ice melting?
 Röviden angolul: Greenland's ice sheet loses mass year after year, raising the sea.
 Ha kikutatod angolul:
-Mire jó? angolul: Ice loss raises sea level, which threatens coastal cities.
-Mi a gond vele? angolul: Ice loss exceeds snowfall accumulation, so the ice sheet's mass decreases further.
-Mennyire bizonyított? angolul: Based on scientific data, it is well proven that Greenland's ice sheet is losing mass faster than before.
+Mire jó? angolul: If we know how much ice Greenland is losing, coastal cities can work out how high a dyke they need.
+Mi a gond vele? angolul: The melting swings a lot from year to year, so it is hard to predict. In 2017, 86 billion tonnes of ice were lost; in 2019, 444 billion tonnes, five times as much.
+Mennyire bizonyított? angolul: Satellite measurements show that Greenland lost 169 billion tonnes of ice a year on average between 1992 and 2020. The two great ice sheets, Greenland and Antarctica, together raised sea level by 21 millimetres.
 Forrás: Wikipédia: Greenland ice sheet (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Greenland_ice_sheet
 Forrás: Greenland ice sheet mass balance: a review (2015) – https://doi.org/10.1088/0034-4885/78/4/046801
-Forrás: Review: Remapping of Greenland ice sheet surface mass balance anomalies ... (2019) – https://doi.org/10.5194/tc-2019-188-rc1
-Forrás: Review of “GrSMBMIP: Intercomparison of the modelled 1980-2012 surface mass balance over the Greenland Ice sheet (2020) – https://doi.org/10.5194/tc-2019-321-rc1
+Forrás: Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 (2023) – https://doi.org/10.5194/essd-15-1597-2023
 Lektorálva: igen
 --- technikai ---
 Keresés: Greenland ice sheet mass loss rate|Greenland ice sheet mass balance|Greenland surface melt runoff
@@ -94,19 +93,18 @@ Korszak: I. (Felismerés)
 Kérdés: Mennyit olvadnak a hegyi gleccserek?
 Röviden: Az Alpok és a Himalája gleccserei nyáron sok folyó vizét adják.
 Ha kikutatod:
-Mire jó?: A gleccserolvadás megértése segít előrejelezni a vízforrások változását, amely az emberekre és az élővilágra is hatással van, különösen a hegyvidéki térségekben.
-Mi a gond vele?: A gleccserolvadás hozzájárul a tengerszint-emelkedéshez is, ami az alacsonyabban fekvő területeket veszélyezteti, a megadott források azonban nem tartalmaznak pontos számokat.
-Mennyire bizonyított?: A tudományos bizonyítékok szerint a gleccserolvadás jelentős, de a pontos mérték és a jövőbeli folyamatok részletei még nem teljesen ismertek.
+Mire jó?: Ha tudjuk, milyen gyorsan fogynak a gleccserek, a hegyek lábánál fekvő falvak és városok időben felkészülhetnek arra, hogy nyáron kevesebb víz érkezik a folyókba.
+Mi a gond vele?: A gleccserek olvadása emeli a tengerszintet, és a folyamat egyre gyorsul. Ahol a gleccser eltűnik, ott a folyók nyári vízhozama is megcsappanhat.
+Mennyire bizonyított?: Műholdas mérések szerint 2000 és 2019 között a világ gleccserei évente 267 milliárd tonna jeget veszítettek. Ez a tengerszint-emelkedés kb. 21%-a, és az olvadás évtizedről évtizedre gyorsul.
 Kérdés angolul: How much are mountain glaciers melting?
 Röviden angolul: Glaciers in the Alps and the Himalayas feed many rivers in summer.
 Ha kikutatod angolul:
-Mire jó? angolul: Understanding glacier melt helps predict changes in water resources, which affect people and wildlife, especially in mountainous regions.
-Mi a gond vele? angolul: Glacier melt also contributes to sea level rise, threatening low-lying areas, though the provided sources do not give exact figures.
-Mennyire bizonyított? angolul: According to scientific evidence, glacier melt is significant, though the exact extent and details of future trends are not yet completely known.
+Mire jó? angolul: If we know how fast glaciers are shrinking, villages and towns at the foot of the mountains can prepare in time for less water reaching the rivers in summer.
+Mi a gond vele? angolul: Melting glaciers raise sea level, and the process is speeding up. Where a glacier disappears, the rivers' summer flow can also dwindle.
+Mennyire bizonyított? angolul: Satellite measurements show that between 2000 and 2019 the world's glaciers lost 267 billion tonnes of ice a year. That is about 21% of sea-level rise, and the melting speeds up decade by decade.
 Forrás: Wikipédia: Visszahúzódó gleccserek (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Visszah%C3%BAz%C3%B3d%C3%B3_gleccserek
-Forrás: Review of Roe et al., Attribution of industrial-era glacier mass loss (2020) – https://doi.org/10.5194/tc-2020-265-rc1
-Forrás: Review of Significant mass loss in the accumulation area of the Adamello glacier indicated by the chronology of a 46 m ice core (2020) – https://doi.org/10.5194/tc-2020-334-rc1
 Forrás: Where glaciers meet water: Subaqueous melt and its relevance to glaciers in various settings (2016) – https://doi.org/10.1002/2015rg000494
+Forrás: Accelerated global glacier mass loss in the early twenty-first century (2021) – https://doi.org/10.1038/s41586-021-03436-z
 Lektorálva: igen
 --- technikai ---
 Keresés: global glacier mass loss|glacier mass change worldwide|mountain glacier retreat projections
@@ -172,19 +170,19 @@ Korszak: I. (Felismerés)
 Kérdés: Hevesebbek lesznek-e a nagy esők?
 Röviden: A meleg levegő több vizet tart, ezért a felhőszakadások erősebbek lehetnek.
 Ha kikutatod:
-Mire jó?: Ez a tudás segít megérteni, milyen hatással lehet a szélsőséges csapadék a növényekre és a termésre, valamint milyen alkalmazkodási tervezésre van szükség a mezőgazdaságban.
-Mi a gond vele?: A megadott források nem emelik ki a legnagyobb veszélyt, de mind a szárazság, mind a heves eső károsíthatja a növényeket.
-Mennyire bizonyított?: A tudomány szerint a klímaváltozás növeli a heves esőzések és a szárazságok valószínűségét, de pontos számok még nem ismertek.
+Mire jó?: Igen. Ha tudjuk, mennyivel erősebb esők jönnek, nagyobb csatornát, záportározót és erősebb gátat lehet építeni a városokban.
+Mi a gond vele?: A heves eső hirtelen árvizet okoz, és lemossa a termőtalajt. Hogy egy-egy vidéken mennyivel nőhet, az helyenként nagyon eltérhet.
+Mennyire bizonyított?: Az IPCC szerint minden fok melegedéssel kb. 7%-kal erősebbek lesznek a legnagyobb napi esők. Egy vizsgálat szerint már ma a szárazföldi nagy esők kb. 18%-a a melegedésnek tudható be; 2 fok melegedésnél ez kb. 40% lenne.
 Kérdés angolul: Will heavy rain get heavier?
 Röviden angolul: Warm air holds more water, so downpours can be stronger.
 Ha kikutatod angolul:
-Mire jó? angolul: This knowledge helps us understand how extreme rainfall can affect plants and crops, and what adaptation planning is needed in agriculture.
-Mi a gond vele? angolul: The provided sources do not highlight the greatest danger, though both drought and heavy rain can harm plants.
-Mennyire bizonyított? angolul: According to science, climate change increases the likelihood of heavy rain and droughts, though exact figures are not yet known.
+Mire jó? angolul: Yes. If we know how much heavier the rains will be, cities can build bigger drains, storm-water basins and stronger dykes.
+Mi a gond vele? angolul: Heavy rain causes flash floods and washes away topsoil. How much it may increase in a given region can vary a lot from place to place.
+Mennyire bizonyított? angolul: According to the IPCC, the heaviest daily rains get about 7% stronger with every degree of warming. One study found that about 18% of heavy rains over land can already be put down to warming; at 2 degrees of warming this would be about 40%.
 Forrás: Wikipédia: Extreme weather (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Extreme_weather
-Forrás: Temperature and Precipitation Extremes over the Iberian Peninsula under Climate Change Scenarios: A Review (2021) – https://doi.org/10.3390/cli9090139
 Forrás: Precipitation Extremes Under Climate Change (2015) – https://doi.org/10.1007/s40641-015-0009-3
-Forrás: Impacts of extreme precipitation and seasonal changes in precipitation on plants (2014) – https://doi.org/10.5194/bg-11-3083-2014
+Forrás: IPCC AR6 WG1: Summary for Policymakers (2021) – https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/
+Forrás: Anthropogenic contribution to global occurrence of heavy-precipitation and high-temperature extremes (2015) – https://doi.org/10.1038/nclimate2617
 Lektorálva: igen
 --- technikai ---
 Keresés: extreme precipitation intensification per degree warming|heavy rainfall scaling with temperature|observed increase extreme precipitation
@@ -280,19 +278,21 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi szenet ment meg a lápok újra elárasztása?
 Röviden: A kiszárított láp szenet enged ki. Ha újra vizes lesz, megint tárolja.
 Ha kikutatod:
-Mire jó?: A visszanedvesítés segíthet a klímaváltozás ellen, mert a lápok csökkenthetik a szénkibocsátást, és a természetes életközösségek visszaállíthatók.
-Mi a gond vele?: A visszanedvesítés nem biztos, hogy teljesen visszaállítja a lápokat, mert a talaj és a növényzet helyreállása évekig tarthat, és nem mindig éri el a korábbi állapotot.
-Mennyire bizonyított?: A tudomány szerint a visszanedvesítés segíthet a klímaváltozás ellen, de a pontos hatások és a helyreállítás időtartama még nem teljesen ismert.
+Mire jó?: A kiszárított lápok évente kb. 1,9 milliárd tonna CO2-nek megfelelő üvegházgázt engednek ki. Ha újra vizet kapnak, ez a CO2-kibocsátás szinte teljesen megszűnik.
+Mi a gond vele?: Az újra elárasztott lápok metánt szabadítanak fel, amely rövid távon erősen melegít, de hamar lebomlik a légkörben – míg a szén-dioxid jóval hosszabb ideig marad ott.
+Mennyire bizonyított?: Egy világméretű modellszámítás szerint a metán nem rontja le a visszanedvesítés hasznát. Minél később árasztják el újra a lápokat, annál többet melegítenek hosszú távon.
 Kérdés angolul: How much carbon does rewetting peatlands save?
 Röviden angolul: A drained peatland releases carbon. Made wet again, it stores carbon once more.
 Ha kikutatod angolul:
-Mire jó? angolul: Rewetting can help against climate change because peatlands can reduce carbon emissions and natural ecological communities can be restored.
-Mi a gond vele? angolul: Rewetting is not certain to fully restore peatlands because recovery of the soil and vegetation can take years and does not always reach the previous state.
-Mennyire bizonyított? angolul: According to science, rewetting can help against climate change, though exact effects and the duration of restoration are not yet fully known.
+Mire jó? angolul: Drained peatlands release greenhouse gases equal to about 1.9 billion tonnes of CO2 a year. If they get water again, these CO2 emissions stop almost completely.
+Mi a gond vele? angolul: Rewetted peatlands release methane, which warms strongly in the short term but breaks down quickly in the atmosphere, while carbon dioxide stays there far longer.
+Mennyire bizonyított? angolul: A global model study found that the methane does not cancel out the benefit of rewetting. The later peatlands are rewetted, the more they warm the planet in the long run.
 Forrás: Wikipédia: Láp (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/L%C3%A1p
 Forrás: The Response of Microbial Communities to Peatland Drainage and Rewetting. A Review (2020) – https://doi.org/10.3389/fmicb.2020.582812
 Forrás: From Drainage to Rewetting—Soil Transformations in European Agricultural Peatlands: A Review (2026) – https://doi.org/10.3390/agronomy16050586
 Forrás: Global guidelines for peatland rewetting and restoration (2021) – https://doi.org/10.69556/strp.tr11.21.eng
+Forrás: Prompt rewetting of drained peatlands reduces climate warming despite methane emissions (2020) – https://doi.org/10.1038/s41467-020-15499-z
+Forrás: The underappreciated potential of peatlands in global climate change mitigation strategies (2018) – https://doi.org/10.1038/s41467-018-03406-6
 Lektorálva: igen
 --- technikai ---
 Keresés: peatland rewetting greenhouse gas emissions reduction|peatland restoration carbon|drained peatland emissions

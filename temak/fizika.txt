@@ -41,19 +41,20 @@ Korszak: I. (Felismerés)
 Kérdés: Mennyit melegszik a Föld, ha kétszer annyi lesz a CO2?
 Röviden: Ez a klímaérzékenység: ebből látszik, mekkora melegedés vár ránk.
 Ha kikutatod:
-Mire jó?: Ez segít megérteni, hogy mennyire változhat a világ hőmérséklete a jövőben, ha több CO2 van a levegőben.
-Mi a gond vele?: A pontos melegedés nem ismert, mert a klímaváltozás hatásai összetettek és bizonytalanok lehetnek.
-Mennyire bizonyított?: A tudományos ismeretek alapján a melegedés mértéke valószínűleg 1,5–4,5 °C között van, de a pontos érték még pontosításra szorul.
+Mire jó?: Ebből látszik, mekkora melegedés vár ránk, ha nem csökkentjük a kibocsátást, és mennyit nyerünk, ha igen.
+Mi a gond vele?: A felhők viselkedése teszi a legbizonytalanabbá ezt a számot. Ezért adnak meg a kutatók tartományt, nem egyetlen számot.
+Mennyire bizonyított?: A 2021-es IPCC-jelentés szerint a legjobb becslés 3 fok, a valószínű tartomány 2,5–4 fok. Ez szűkebb, mint a 2013-as jelentés 1,5–4,5 foka, mert a mai mérések, a múlt éghajlata és a modellek ugyanarra jutnak.
 Kérdés angolul: How much does Earth warm if CO2 doubles?
 Röviden angolul: This is climate sensitivity: it tells us how much warming lies ahead.
 Ha kikutatod angolul:
-Mire jó? angolul: This helps us understand how much the world's temperature could change in the future if there is more CO2 in the air.
-Mi a gond vele? angolul: The exact warming is not known because the effects of climate change are complex and can be uncertain.
-Mennyire bizonyított? angolul: Based on scientific knowledge, the amount of warming is likely between 1.5–4.5 °C, though the exact value still needs refinement.
+Mire jó? angolul: It shows how much warming awaits us if we do not cut emissions, and how much we gain if we do.
+Mi a gond vele? angolul: The behaviour of clouds makes this number the most uncertain. That is why researchers give a range rather than a single number.
+Mennyire bizonyított? angolul: According to the 2021 IPCC report, the best estimate is 3 degrees and the likely range is 2.5–4 degrees. This is narrower than the 1.5–4.5 degrees of the 2013 report, because today's measurements, past climates and the models all point the same way.
 Forrás: Wikipédia: Climate sensitivity (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Climate_sensitivity
 Forrás: How hot will the greenhouse world be? —A brief review of equilibrium climate sensitivity (2016) – https://doi.org/10.1360/n972015-01333
-Forrás: Review of “Equilibrium state and sensitivity of the simulated middle-to-late Eocene climate” (2018) – https://doi.org/10.5194/cp-2018-43-rc1
 Forrás: Prospects for narrowing bounds on Earth's equilibrium climate sensitivity (2016) – https://doi.org/10.1002/2016ef000376
+Forrás: IPCC AR6 WG1: Summary for Policymakers (2021) – https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/
+Forrás: An Assessment of Earth's Climate Sensitivity Using Multiple Lines of Evidence (2020) – https://doi.org/10.1029/2019RG000678
 Lektorálva: igen
 --- technikai ---
 Keresés: equilibrium climate sensitivity assessment multiple lines of evidence|equilibrium climate sensitivity estimate paleoclimate|effective climate sensitivity observational constraint
@@ -119,19 +120,21 @@ Korszak: I. (Felismerés)
 Kérdés: A melegedés hőjének mekkora részét nyeli el az óceán?
 Röviden: A többlethő a tengerbe, a jégbe, a talajba és a levegőbe kerül. A tengerben évszázadokig megmarad.
 Ha kikutatod:
-Mire jó?: Az óceán nagyon sok energiát tud elnyelni, ezért segít megérteni, hogy a klímaváltozás mennyi hőt halmoz fel a Földön.
-Mi a gond vele?: Nem minden hőt tud elnyelni a felszíni réteg, egy része mélyebbre jut, ami nehezen mérhető és eltérő módon tárolódik.
-Mennyire bizonyított?: A tudomány rendkívül biztos abban, hogy az óceánok nyelik el a globális melegedés okozta többlethő több mint 90 százalékát, de a pontos számokat még finomítják.
+Mire jó?: Az óceán hatalmas hőtároló: nélküle a levegő sokkal gyorsabban melegedne.
+Mi a gond vele?: Az elnyelt hő évszázadokig a tengerben marad. A melegebb víz kitágul és emeli a tengerszintet, és tengeri hőhullámokat okoz.
+Mennyire bizonyított?: Mérések szerint 1971 és 2018 között a melegedés többlethőjének kb. 90%-át az óceán nyelte el, a szárazföld 5–6%-át, a jég olvadása 3–4%-át, a levegő csak 1%-át.
 Kérdés angolul: What share of the extra heat does the ocean absorb?
 Röviden angolul: The extra heat goes into the sea, ice, land and air. In the sea it stays for centuries.
 Ha kikutatod angolul:
-Mire jó? angolul: The ocean can absorb a great deal of energy, so it helps us understand how much heat climate change accumulates on Earth.
-Mi a gond vele? angolul: Not all heat can be absorbed by the surface layer; some reaches deeper, which is hard to measure and is stored differently.
-Mennyire bizonyított? angolul: Science is very certain that oceans absorb more than 90 percent of the extra heat caused by global warming, though exact figures are still being refined.
+Mire jó? angolul: The ocean is a huge heat store: without it the air would warm much faster.
+Mi a gond vele? angolul: The absorbed heat stays in the sea for centuries. Warmer water expands and raises sea level, and it causes marine heatwaves.
+Mennyire bizonyított? angolul: Measurements show that between 1971 and 2018 the ocean absorbed about 90% of the extra heat from warming, the land 5–6%, melting ice 3–4% and the air only 1%.
 Forrás: Wikipédia: Ocean heat content (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Ocean_heat_content
 Forrás: A review of global ocean temperature observations: Implications for ocean heat content estimates and climate change (2013) – https://doi.org/10.1002/rog.20022
 Forrás: Changes in Ocean Heat, Carbon Content, and Ventilation: A Review of the First Decade of GO-SHIP Global Repeat Hydrography (2015) – https://doi.org/10.1146/annurev-marine-052915-100829
 Forrás: Measuring Global Ocean Heat Content to Estimate the Earth Energy Imbalance (2019) – https://doi.org/10.3389/fmars.2019.00432
+Forrás: Heat stored in the Earth system: where does the energy go? (2020) – https://doi.org/10.5194/essd-12-2013-2020
+Forrás: IPCC AR6 WG1: Summary for Policymakers (2021) – https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/
 Lektorálva: igen
 --- technikai ---
 Keresés: ocean heat content increase observations|ocean warming heat uptake|Earth energy imbalance ocean heat
@@ -173,19 +176,19 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyi áramot spórol a LED-lámpa?
 Röviden: A LED (világító dióda) ugyanannyi fényt kevesebb árammal ad, mint a régi izzó.
 Ha kikutatod:
-Mire jó?: A LED-lámpa kevesebb energiát fogyaszt, így segít a klímaváltozás ellen, és hosszabb ideig működik, így ritkábban kell cserélni.
-Mi a gond vele?: A megadott források nem adnak pontos megtakarítási értéket erre a kérdésre.
-Mennyire bizonyított?: A tudományos források szerint a LED-lámpák energiahatékonyak, de pontosan mennyit spórolnak, az a forrásokban nem részletezett.
+Mire jó?: A LED-lámpa kevesebb energiát fogyaszt, így segít a klímaváltozás ellen, és hosszabb ideig működik, ezért ritkábban kell cserélni.
+Mi a gond vele?: A LED gyártásához ritka anyagok és elektronika kell. Az olcsó LED-ek egy része hamarabb tönkremegy, mint azt ígérik.
+Mennyire bizonyított?: A régi izzó egy watt áramból 10–17 egységnyi (lumen) fényt állított elő, a legjobb mai LED-lámpák több mint 200-at. Ugyanannyi fényhez így sokkal kevesebb áram kell.
 Kérdés angolul: How much electricity does an LED lamp save?
 Röviden angolul: An LED (light-emitting diode) gives the same light with less electricity than an old bulb.
 Ha kikutatod angolul:
 Mire jó? angolul: An LED lamp consumes less energy, so it helps against climate change, and it lasts longer, so it needs to be replaced less often.
-Mi a gond vele? angolul: The provided sources do not give an exact savings value for this question.
-Mennyire bizonyított? angolul: According to scientific sources, LED lamps are energy-efficient, though exact savings are not detailed in the sources.
-Forrás: Wikipédia: Közlekedési lámpa (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/K%C3%B6zleked%C3%A9si_l%C3%A1mpa
+Mi a gond vele? angolul: Making LEDs takes rare materials and electronics. Some cheap LEDs fail sooner than promised.
+Mennyire bizonyított? angolul: An old light bulb produced 10–17 units (lumens) of light from one watt of electricity; the best LED lamps today produce more than 200. So the same amount of light needs far less electricity.
 Forrás: Advances in the LED Materials and Architectures for Energy-Saving Solid-State Lighting Toward “Lighting Revolution” (2012) – https://doi.org/10.1109/jphot.2012.2191276
 Forrás: Metallic nanostructures for efficient LED lighting (2016) – https://doi.org/10.1038/lsa.2016.80
 Forrás: Review of high efficiency integrated LED lighting (2017) – https://doi.org/10.1109/peds.2017.8289181
+Forrás: Wikipédia: LED lamp (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/LED_lamp
 Lektorálva: igen
 --- technikai ---
 Keresés: LED lighting energy savings|solid-state lighting energy efficiency|LED retrofit electricity savings
@@ -227,19 +230,19 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyi CO2-vel jár az atomerőművi áram?
 Röviden: Az atomerőmű nem éget semmit, de az építésnek és az üzemanyagnak is van kibocsátása.
 Ha kikutatod:
-Mire jó?: A kis CO2-kibocsátás miatt az atomerőművek fontos alternatívát jelenthetnek a klímaváltozás elleni küzdelemben, mivel kevesebb CO2-kibocsátással járnak, mint a fosszilis tüzelésű erőművek.
-Mi a gond vele?: A CO2-kibocsátás mellett az atomerőműveknek lehetnek más kockázatai is, például a balesetek vagy a radioaktív hulladék kezelése, amelyekről a megadott források nem szólnak részletesen.
-Mennyire bizonyított?: A tudományos források szerint az atomerőművi áram CO2-kibocsátása bizonyítottan alacsony, de a pontos értéke függ a technológiától és a körülményektől.
+Mire jó?: Az atomerőmű éjjel-nappal, szélcsendben is termel, és közben alig jár szén-dioxid-kibocsátással.
+Mi a gond vele?: Bár ritkán, de előfordulhatnak súlyos balesetek, a kiégett fűtőanyag pedig évezredekig radioaktív marad, így hosszú távú, biztonságos tárolást igényel. Ráadásul egy új atomerőmű felépítése is hosszú éveket vesz igénybe.
+Mennyire bizonyított?: 27 tanulmány 99 becslését összevetve az atomerőművi áram teljes életciklusa alatt (bányászattól a bontásig) kb. 12 gramm CO2 jut egy kilowattórára. A szénerőműnél ez kb. 1000 gramm.
 Kérdés angolul: How much CO2 comes with nuclear electricity?
 Röviden angolul: A nuclear plant burns nothing, but building it and its fuel cause some emissions.
 Ha kikutatod angolul:
-Mire jó? angolul: Because of low CO2 emissions, nuclear power plants can be an important alternative in fighting climate change, as they involve lower CO2 emissions than fossil-fueled power plants.
-Mi a gond vele? angolul: Alongside CO2 emissions, nuclear power plants can have other risks, such as accidents or radioactive waste management, which the provided sources do not address in detail.
-Mennyire bizonyított? angolul: According to scientific sources, CO2 emissions from nuclear electricity are proven to be low, though the exact value depends on the technology and conditions.
+Mire jó? angolul: A nuclear plant produces power day and night, even when there is no wind, with hardly any carbon dioxide emissions.
+Mi a gond vele? angolul: Serious accidents are rare but can happen, and spent fuel stays radioactive for thousands of years, so it needs safe long-term storage. Building a new nuclear plant also takes many years.
+Mennyire bizonyított? angolul: Comparing 99 estimates from 27 studies, nuclear electricity causes about 12 grams of CO2 per kilowatt-hour over its whole life cycle (from mining to dismantling). For a coal plant it is about 1,000 grams.
 Forrás: Wikipédia: Atomenergia (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Atomenergia
 Forrás: Comparative assessment of the environmental impact of nuclear power plant technology using life cycle assessment approach: A review (2023) – https://doi.org/10.1088/1755-1315/1267/1/012041
 Forrás: Parametric Life Cycle Assessment of Nuclear Power for Simplified Models (2023) – https://doi.org/10.1021/acs.est.3c03190
-Forrás: Critical Review of Life Cycle Assessment of Hydrogen Production Pathways (2024) – https://doi.org/10.3390/environments11060108
+Forrás: Life Cycle Greenhouse Gas Emissions of Nuclear Electricity Generation: Systematic Review and Harmonization (2012) – https://doi.org/10.1111/j.1530-9290.2012.00472.x
 Lektorálva: igen
 --- technikai ---
 Keresés: nuclear power life cycle greenhouse gas emissions gCO2/kWh|life cycle assessment nuclear electricity carbon intensity|nuclear power lifecycle emissions harmonization

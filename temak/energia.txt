@@ -144,19 +144,20 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyi energiát spórol a napkollektor?
 Röviden: A napkollektor a napfénnyel melegíti a vizet, áram nélkül.
 Ha kikutatod:
-Mire jó?: A napkollektor segít megbecsülni, hogy egy adott helyen mennyi hőenergiát lehet nyerni a napsugárzásból, így csökkenthető az elektromos vagy földgázfogyasztás.
-Mi a gond vele?: A napkollektor hatékonysága függ a napsütéstől, így nem minden időben hasznos. A hőigénytől függően más rendszerekre is szükség lehet, például fűtésre.
-Mennyire bizonyított?: A napkollektor működése és hatékonysága jól vizsgált, de a pontos energiamegtakarítás és hatékonysági számítások a helyi napsugárzástól függenek.
+Mire jó?: A napkollektor ingyen melegíti a vizet, így kevesebb gáz vagy áram kell a melegvízhez.
+Mi a gond vele?: Télen és borús napokon keveset ad, ezért mellé kell kazán vagy hőszivattyú is.
+Mennyire bizonyított?: Sok éghajlaton a napkollektor egy háztartás melegvízhez szükséges energiájának akár 85%-át adhatja. Ha a fűtést is segíti, Észak-Európában a ház fűtési energiájának 15–25%-át fedezi.
 Kérdés angolul: How much energy does a solar water heater save?
 Röviden angolul: A solar collector heats water with sunlight, without electricity.
 Ha kikutatod angolul:
-Mire jó? angolul: A solar collector helps estimate how much thermal energy can be gained from solar radiation at a given location, thereby reducing electricity or natural gas consumption.
-Mi a gond vele? angolul: The efficiency of a solar collector depends on sunlight, so it is not useful at all times. Depending on heat demand, other systems may also be needed, for example for heating.
-Mennyire bizonyított? angolul: How a solar collector works and its efficiency are well studied, though exact energy savings and efficiency calculations depend on local solar radiation.
+Mire jó? angolul: A solar collector heats water for free, so less gas or electricity is needed for hot water.
+Mi a gond vele? angolul: In winter and on cloudy days it gives little, so a boiler or heat pump is needed alongside it.
+Mennyire bizonyított? angolul: In many climates a solar collector can supply up to 85% of the energy a household needs for hot water. Where it also helps with heating, it covers 15–25% of a home's heating energy in northern Europe.
 Forrás: Wikipédia: Napkollektor (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Napkollektor
 Forrás: Nanofluids in Solar Thermal Collectors: Review and Limitations (2020) – https://doi.org/10.1007/s10765-020-02737-1
 Forrás: Review of materials for solar thermal collectors (2005) – https://doi.org/10.1108/00035590510603210
 Forrás: A review of solar hybrid photovoltaic-thermal (PV-T) collectors and systems (2023) – https://doi.org/10.1016/j.pecs.2023.101072
+Forrás: Wikipédia: Solar water heating (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Solar_water_heating
 Lektorálva: igen
 --- technikai ---
 Keresés: solar water heating energy savings emissions|solar thermal collectors domestic hot water performance|solar thermal heating life cycle assessment
@@ -198,19 +199,19 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyi CO2-vel jár a tengeri szélerőművi áram?
 Röviden: A tengeren erősebb és egyenletesebb a szél, mint a szárazföldön.
 Ha kikutatod:
-Mire jó?: A tengeri szélerőművi áram nagy mennyiségű CO2-kibocsátást csökkenthet, mivel a tengeri szél erősebb, így kevesebb szélerőművel vagy kevesebb energia-ráfordítással érhető el ugyanaz a termelés.
-Mi a gond vele?: A tengeri szélerőművi áram gyártása nagy mennyiségű CO2-t és más kibocsátást okozhat a fémek, a beton és az üveg gyártásában, valamint a telepítés során.
-Mennyire bizonyított?: A tudományos vizsgálatok azt mutatják, hogy a tengeri szélerőművi áram kibocsátása alacsonyabb, mint a földi szélerőműveké, de a teljes életciklus-kibocsátás még nem teljesen bizonyított.
+Mire jó?: A tengeren erősebb és egyenletesebb a szél, ezért egy turbina több áramot termel, és nem foglal helyet a szárazföldön.
+Mi a gond vele?: A turbinák, az alapozás és a kábelek gyártásához sok acél kell, ez adja a kibocsátás nagy részét. Ezért a tengeri szél kicsit több CO2-vel jár, mint a szárazföldi.
+Mennyire bizonyított?: Európai szélerőművek vizsgálata szerint a tengeri szélerőművek áramánál kb. 11 gramm CO2 jut egy kilowattórára, a szárazföldieknél 7 gramm alatt. Egy úszó tengeri szélpark tervénél 31 gramm jött ki. A szénerőműnél ez kb. 1000 gramm.
 Kérdés angolul: How much CO2 comes with offshore wind electricity?
 Röviden angolul: At sea the wind is stronger and steadier than on land.
 Ha kikutatod angolul:
-Mire jó? angolul: Offshore wind electricity can reduce large amounts of CO2 emissions because marine wind is stronger, so the same output can be achieved with fewer turbines or lower energy input.
-Mi a gond vele? angolul: Manufacturing for offshore wind electricity can cause large amounts of CO2 and other emissions in the production of metals, concrete, and glass, as well as during installation.
-Mennyire bizonyított? angolul: Scientific studies show that offshore wind electricity has lower emissions than onshore wind turbines, though full life-cycle emissions are not yet fully proven.
+Mire jó? angolul: At sea the wind is stronger and steadier, so a turbine produces more electricity, and it takes up no space on land.
+Mi a gond vele? angolul: Making the turbines, foundations and cables takes a lot of steel, which causes most of the emissions. That is why offshore wind comes with slightly more CO2 than onshore wind.
+Mennyire bizonyított? angolul: A study of European wind farms found about 11 grams of CO2 per kilowatt-hour for offshore wind electricity and under 7 grams for onshore. The plan for one floating offshore wind farm came out at 31 grams. For a coal plant it is about 1,000 grams.
 Forrás: Wikipédia: Offshore wind power (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Offshore_wind_power
 Forrás: Life cycle assessment of floating offshore wind anchors: A state-of-the-art review (2026) – https://doi.org/10.1016/j.rser.2026.117664
-Forrás: Life cycle thinking methodologies for sustainability assessment of offshore wind power production (2026) – https://lutpub.lut.fi/bitstream/10024/171416/1/Mastersthesis_Wimalarathne_Shadika.pdf
 Forrás: Life cycle assessment of a floating offshore wind farm in Italy (2023) – https://doi.org/10.1016/j.spc.2023.05.006
+Forrás: Life cycle assessment of onshore and offshore wind energy: from theory to application (2016) – https://doi.org/10.1016/j.apenergy.2016.07.058
 Lektorálva: igen
 --- technikai ---
 Keresés: offshore wind life cycle assessment gCO2/kWh|offshore wind farm carbon footprint|floating offshore wind life cycle emissions

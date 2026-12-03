@@ -201,19 +201,19 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi szenet tárolnak a mangroveerdők?
 Röviden: A trópusi partok mangroveerdői sok szenet zárnak a sáros talajba, és védik a partot.
 Ha kikutatod:
-Mire jó?: A mangroveerdők nagy mennyiségű szenet tárolnak, ami segíthet csökkenteni a légkörben lévő szén-dioxidot, így mérsékelhetik a globális felmelegedést.
-Mi a gond vele?: A mangroveerdők széntároló képessége csökkenhet az emberek által okozott környezeti változások, például a földhasználat megváltozása miatt, ami a szénkészlet csökkenését okozhatja.
-Mennyire bizonyított?: A tudományos vizsgálatok alapján ismert, hogy a mangroveerdők széntároló képessége csökkenhet a környezeti változások hatására, de a pontos mennyiség és a változás mértéke továbbra is kutatás alatt áll.
+Mire jó?: A mangroveerdők a trópusok legtöbb szenet tároló erdői közé tartoznak, és közben a partot is védik a viharoktól.
+Mi a gond vele?: Az elmúlt fél évszázadban a mangroveerdők 30–50%-a eltűnt, főleg garnélatenyészetek, az építkezés és a fakivágás miatt. Kivágásuk a világ erdőirtásból származó kibocsátásának akár 10%-át adja, pedig a trópusi erdőknek csak 0,7%-át teszik ki.
+Mennyire bizonyított?: 25 indiai- és csendes-óceáni mangroveerdő mérése szerint egy hektáron átlagosan kb. 1000 tonna szén van. Ennek 49–98%-a a sáros talajban rejlik, amely néhol 3 méternél is mélyebb.
 Kérdés angolul: How much carbon do mangrove forests store?
 Röviden angolul: Mangrove forests on tropical coasts lock a lot of carbon in their muddy soil and protect the shore.
 Ha kikutatod angolul:
-Mire jó? angolul: Mangrove forests store large amounts of carbon, which can help reduce carbon dioxide in the atmosphere and thus mitigate global warming.
-Mi a gond vele? angolul: The carbon storage capacity of mangrove forests can decrease due to human-caused environmental changes, such as changes in land use, which can cause a reduction in carbon stocks.
-Mennyire bizonyított? angolul: Based on scientific studies, it is known that the carbon storage capacity of mangrove forests can decrease due to environmental changes, though the exact amount and rate of change remain under research.
-Forrás: Wikipédia: Mangrove (egyértelműsítő lap) (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Mangrove_%28egy%C3%A9rtelm%C5%B1s%C3%ADt%C5%91_lap%29
+Mire jó? angolul: Mangrove forests are among the most carbon-rich forests in the tropics, and they also protect the coast from storms.
+Mi a gond vele? angolul: Over the past half century 30–50% of mangrove forests have disappeared, mainly because of shrimp farms, construction and logging. Clearing them causes up to 10% of the world's emissions from deforestation, although they make up only 0.7% of tropical forests.
+Mennyire bizonyított? angolul: Measurements in 25 mangrove forests of the Indian and Pacific Oceans found about 1,000 tonnes of carbon per hectare on average. Between 49% and 98% of it lies in the muddy soil, which in places is more than 3 metres deep.
 Forrás: Effect of land‐use and land‐cover change on mangrove blue carbon: A systematic review (2019) – https://doi.org/10.1111/gcb.14774
 Forrás: Monitoring mangrove-based blue carbon ecosystems using UAVs: a review (2024) – https://doi.org/10.1080/10106049.2024.2405123
 Forrás: A Review of Remote Sensing Approaches for Monitoring Blue Carbon Ecosystems: Mangroves, Seagrassesand Salt Marshes during 2010–2018 (2019) – https://doi.org/10.3390/s19081933
+Forrás: Mangroves among the most carbon-rich forests in the tropics (2011) – https://doi.org/10.1038/ngeo1123
 Lektorálva: igen
 --- technikai ---
 Keresés: mangrove blue carbon sequestration rate|mangrove restoration carbon|mangrove soil carbon stocks
@@ -227,19 +227,20 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi szenet köt meg a tengerifű?
 Röviden: A sekély tengerek fűmezői szenet raktároznak az aljzatban.
 Ha kikutatod:
-Mire jó?: A tengerifű fontos a tengeri élővilág számára, mert a halaknak és más állatoknak táplálékot és búvóhelyet nyújt, valamint megköti a víz alatti üledéket.
-Mi a gond vele?: A tengerifű károsodhat egy betegség vagy kártevő miatt, ami csökkenti az állományát, és így csökken a rá épülő élővilág is.
-Mennyire bizonyított?: A források szerint a tengerifű jelentősége és károsodása ismert, de a pontos hatásairól és a megelőzésről további kutatások szükségesek.
+Mire jó?: A tengerifű-mezők a tengerfenék iszapjában évszázadokig tárolják a szenet. Ha megvédjük őket, ez a szén ott marad.
+Mi a gond vele?: A tengerifű-mezők világszerte fogynak. Ahol elpusztulnak, a felső talajréteg szene CO2-ként visszajuthat a levegőbe: évente akár 299 millió tonna szén.
+Mennyire bizonyított?: 946 tengerifű-mező mérései szerint a világ tengerifű-mezői 4,2–8,4 milliárd tonna szenet tárolnak, a legmagasabb becslés szerint akár 19,9 milliárd tonnát is.
 Kérdés angolul: How much carbon does seagrass store?
 Röviden angolul: Meadows of seagrass in shallow seas store carbon in the seabed.
 Ha kikutatod angolul:
-Mire jó? angolul: Seagrass is important for marine life because it provides food and shelter for fish and other animals and stabilizes underwater sediment.
-Mi a gond vele? angolul: Seagrass can be damaged by a disease or pest, which reduces its population and therefore also reduces the wildlife that depends on it.
-Mennyire bizonyított? angolul: According to the sources, the importance and damage of seagrass are known, though further research is needed on its exact effects and prevention.
+Mire jó? angolul: Seagrass meadows store carbon in the mud of the sea floor for centuries. If we protect them, that carbon stays there.
+Mi a gond vele? angolul: Seagrass meadows are shrinking worldwide. Where they die, carbon from the top layer of soil can return to the air as CO2: up to 299 million tonnes of carbon a year.
+Mennyire bizonyított? angolul: Measurements from 946 seagrass meadows show that the world's seagrass meadows store 4.2–8.4 billion tonnes of carbon, and by the highest estimate as much as 19.9 billion tonnes.
 Forrás: Wikipédia: Tengerifű (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Tengerif%C5%B1
 Forrás: How can blue carbon burial in seagrass meadows increase long-term, net sequestration of carbon? A critical review (2022) – https://doi.org/10.1088/1748-9326/ac8ab4
 Forrás: Diving into Blue Carbon : A Review on Carbon Sequestration by Mangrove Forests, Seagrass Meadows and Salt Marshes, and Their Capacity to Act as Global Carbon Sinks (2019) – http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-384028
 Forrás: Biodiversity-Centered Blue Carbon Management in Vegetated Coastal Wetlands: A Review of Conservation, Restoration, Monitoring, and Climate Adaptation Across Mangroves, Seagrass Beds, and Salt Marshes (2026) – https://doi.org/10.3390/d18070388
+Forrás: Seagrass ecosystems as a globally significant carbon stock (2012) – https://doi.org/10.1038/ngeo1477
 Lektorálva: igen
 --- technikai ---
 Keresés: seagrass blue carbon sequestration|seagrass meadow restoration carbon|seagrass sediment carbon stocks

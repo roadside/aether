@@ -15,15 +15,15 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyit spórol a hőszivattyú a gázkazánhoz képest?
 Röviden: A hőszivattyú a kinti levegő vagy a föld hőjét hozza be a házba, árammal.
 Ha kikutatod:
-Mire jó?: A hőszivattyú a gázkazánhoz képest akár 50–70 százalékkal kevesebb energiát használ, ami jelentős megtakarítást jelent.
-Mi a gond vele?: A hőszivattyúk kevesebb energiát használnak, de magasabb árúak, és a teljesítményük függhet a külső hőmérséklettől.
-Mennyire bizonyított?: A tudományos tanulmányok szerint a hőszivattyúk energiatakarékosabbak, de a pontos megtakarítás függ a használati körülményektől.
+Mire jó?: A hőszivattyú nem éget el semmit: árammal a kinti levegő, a föld vagy a víz hőjét hozza be a házba. Ha az áram tiszta, a fűtés szinte kibocsátás nélküli.
+Mi a gond vele?: Drágább beszerelni, mint egy gázkazánt, és nagy hidegben kevésbé hatékony. Ha az áram szénerőműből jön, kisebb a nyereség.
+Mennyire bizonyított?: Egy 2025-ös áttekintés szerint a hőszivattyús fűtés akár 90%-kal kevesebb üvegházhatású gáz kibocsátásával járhat, attól függően, milyen a hőszivattyú hatékonysága, és honnan jön az áram.
 Kérdés angolul: How much does a heat pump save compared to a gas boiler?
 Röviden angolul: A heat pump brings heat from the outside air or the ground into the house, using electricity.
 Ha kikutatod angolul:
-Mire jó? angolul: A heat pump uses up to 50–70 percent less energy than a gas boiler, which means significant savings.
-Mi a gond vele? angolul: Heat pumps use less energy, but they are more expensive, and their performance can depend on outdoor temperature.
-Mennyire bizonyított? angolul: According to scientific studies, heat pumps are more energy-efficient, though exact savings depend on operating conditions.
+Mire jó? angolul: A heat pump burns nothing: using electricity, it brings the heat of the outside air, the ground or water into the house. If the electricity is clean, heating is almost emission-free.
+Mi a gond vele? angolul: It costs more to install than a gas boiler and is less efficient in severe cold. If the electricity comes from coal plants, the gain is smaller.
+Mennyire bizonyított? angolul: A 2025 review found that heating with heat pumps can cause up to 90% less greenhouse gas emissions, depending on how efficient the heat pump is and where the electricity comes from.
 Forrás: Wikipédia: Hőszivattyú (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/H%C5%91szivatty%C3%BA
 Forrás: Review of the Role of Heat Pumps in Decarbonization of the Building Sector (2025) – https://doi.org/10.3390/en18133255
 Forrás: Energy efficiency and decarbonization in the paper industry: A review of drying technology and high-temperature heat pumps (2026) – https://doi.org/10.1016/j.seta.2026.105095
@@ -90,22 +90,20 @@ Wikipédia angolul: electric car
 
 === vasut ===
 Korszak: II. (Mérséklés)
-Kérdés: Mennyi CO2-t spórol, ha vonattal utazunk autó és repülő helyett?
+Kérdés: Mennyi CO2-t spórolunk, ha vonattal utazunk autó és repülő helyett?
 Röviden: A vonat sok utast visz egyszerre, és gyakran árammal megy.
 Ha kikutatod:
-Mire jó?: A vonat energiatakarékosabb, így kevesebb kibocsátást okoz, mint az autó vagy a repülő.
-Mi a gond vele?: A vasúti közlekedésnek még mindig lehetnek környezeti hatásai, például a részecskekibocsátás, amely egészségügyi kockázatokat is jelenthet.
-Mennyire bizonyított?: A vonat kibocsátásának összehasonlítása az autóval és a repülővel jól bizonyított, de a részecskekibocsátás részletei továbbra is kutatás alatt állnak.
+Mire jó?: A vonat sok utast visz egyszerre, ezért egy utasra sokkal kevesebb energia jut, mint autóban vagy repülőn.
+Mi a gond vele?: Ahol a vonat dízellel megy, vagy az áram szénerőműből jön, kisebb a nyereség. Sok helyen nincs is vasút, ahová menni kellene.
+Mennyire bizonyított?: A Nemzetközi Energiaügynökség szerint a vasút szállítja a világ utasainak 8%-át és az áruk 7%-át, mégis a közlekedés energiaigényének csak 2%-át használja.
 Kérdés angolul: How much CO2 is saved by taking the train instead of car or plane?
 Röviden angolul: A train carries many passengers at once and often runs on electricity.
 Ha kikutatod angolul:
-Mire jó? angolul: The train is more energy-efficient, so it causes fewer emissions than a car or plane.
-Mi a gond vele? angolul: Rail transport can still have environmental impacts, such as particle emissions, which can also pose health risks.
-Mennyire bizonyított? angolul: Comparing train emissions with cars and planes is well proven, though details of particle emissions remain under research.
+Mire jó? angolul: A train carries many passengers at once, so far less energy is used per passenger than in a car or a plane.
+Mi a gond vele? angolul: Where trains run on diesel, or the electricity comes from coal plants, the gain is smaller. In many places there is no railway to where people need to go.
+Mennyire bizonyított? angolul: According to the International Energy Agency, rail carries 8% of the world's passengers and 7% of its freight, yet uses only 2% of the energy needed for transport.
 Forrás: Wikipédia: Rail transport (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Rail_transport
-Forrás: Particle Emissions from Rail Vehicles: A Review (2012) – https://doi.org/10.4203/ccp.98.173
-Forrás: Particle Emissions From Rail Traffic: A Literature Review (2013) – https://doi.org/10.1080/10643389.2012.685348
-Forrás: Particle emission from rail vehicles : A literature review (2012) – https://kth.diva-portal.org/smash/get/diva2:482389/FULLTEXT01
+Forrás: IEA: The Future of Rail (2019) – https://www.iea.org/reports/the-future-of-rail
 Lektorálva: igen
 --- technikai ---
 Keresés: modal shift rail greenhouse gas emissions reduction|high speed rail emissions compared to aviation|rail passenger transport life cycle emissions

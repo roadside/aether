@@ -1099,3 +1099,7 @@ Az első megnyitáskor megjelenő kis ablak:
 A kártya kérdése: „Mennyi jeget veszít az Antarktisz?” Eddig nem volt benne szám. Javaslat a „Mennyire bizonyított?” részbe (forrás: Otosaka és mtsai 2023, IMBIE, https://doi.org/10.5194/essd-15-1597-2023):
 
 - Műholdas mérések szerint az Antarktisz 1992 és 2020 között kb. 2700 milliárd tonna jeget veszített. Ez kb. 7 milliméterrel emelte a tengert. A veszteség nagy része a nyugati feléről jön, a keleti fele nagyjából egyensúlyban van.
+
+## Kártyajavítás, 1. adag (2026-12-03) – Zoltán lektorálta (22:37)
+
+22 kártya új „Miért jó?”, „Mi a gond vele?” és „Mennyire bizonyított?” szövege, az ő javításaival, a `temak/*.txt` fájlokban: tengerifu, ozon, metan_muhold, felhoszakadas, zold_ammonia, napkollektor, vasut, napaktivitas, kozmikus, hoseg_halal, led, atomenergia, gleccser, n2o_ipar, klimaerzekenyseg, ocean_ho, hoszivattyu, mangrove, gronland, tengeri_szel, cement, lap. A lektorált eredeti: `D:\AETHER_C\felmeres\kartyak_javitas_1_lektoralni.md`.

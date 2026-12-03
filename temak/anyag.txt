@@ -145,19 +145,20 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyivel csökkenthető a cementgyártás kibocsátása?
 Röviden: A cementgyártás a mészkő hevítésekor is CO2-t enged ki, nem csak az égetéskor.
 Ha kikutatod:
-Mire jó?: A cementgyártás kibocsátásának csökkentése segíthet a klímaváltozás ellen, mert a cement gyártása jelentős CO2-kibocsátást okoz. A csökkentés mérsékelheti a globális felmelegedést.
-Mi a gond vele?: A cementgyártás kibocsátásának csökkentése technikailag és gazdaságilag kihívásokkal jár, például a technológiai fejlesztések és a megfelelő energiaforrások szükségessége miatt.
-Mennyire bizonyított?: A cementgyártás kibocsátásának csökkentése tudományosan alapozott, de további kutatások és fejlesztések szükségesek a hatékony megoldások kidolgozásához.
+Mire jó?: A cementgyártás a világ CO2-kibocsátásának kb. 8%-át adja, ezért itt egy kis javulás is sokat számít.
+Mi a gond vele?: A kibocsátás egy része a mészkőből szabadul fel, akkor is, ha a kemencét tiszta energia fűti. Ezt csak más alapanyaggal vagy a CO2 leválasztásával lehet elkerülni. Az építőipar azonban lassan alakul át.
+Mennyire bizonyított?: Egy 2020-as áttekintés szerint, ha a cementben kevesebb a kiégetett mészkő (klinker), és más anyagokkal pótolják, sok apró javítással együtt a kibocsátás akár a felére is csökkenhet.
 Kérdés angolul: How much can cement emissions be cut?
 Röviden angolul: Making cement releases CO2 when limestone is heated, not only from burning fuel.
 Ha kikutatod angolul:
-Mire jó? angolul: Cutting cement emissions can help against climate change because making cement causes significant CO2 emissions. Reducing them can moderate global warming.
-Mi a gond vele? angolul: Cutting cement emissions involves technical and economic challenges, such as the need for technological developments and suitable energy sources.
-Mennyire bizonyított? angolul: Cutting cement emissions is scientifically grounded, but further research and development are needed to work out effective solutions.
+Mire jó? angolul: Cement production causes about 8% of the world's CO2 emissions, so even a small improvement here counts for a lot.
+Mi a gond vele? angolul: Part of the emissions is released from the limestone itself, even if the kiln is heated with clean energy. This can only be avoided with different raw materials or by capturing the CO2. And the building industry changes slowly.
+Mennyire bizonyított? angolul: A 2020 review found that if cement contains less burnt limestone (clinker), replaced by other materials, then together with many small improvements emissions could fall by as much as half.
 Forrás: Wikipédia: Cement (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Cement
 Forrás: Towards decarbonization of cement industry: a critical review of electrification technologies for sustainable cement production (2025) – https://doi.org/10.1038/s44296-025-00068-6
 Forrás: Decarbonizing the cementitious materials cycle: A whole‐systems review of measures to decarbonize the cement supply chain in the UK and European contexts (2021) – https://doi.org/10.1111/jiec.13105
 Forrás: Decarbonizing the cement and concrete industry: A systematic review of socio-technical systems, technological innovations, and policy options (2023) – https://doi.org/10.1016/j.rser.2023.113291
+Forrás: Environmental impacts and decarbonization strategies in the cement and concrete industries (2020) – https://doi.org/10.1038/s43017-020-0093-3
 Lektorálva: igen
 --- technikai ---
 Keresés: cement clinker substitution CO2 emissions reduction|low carbon cement limestone calcined clay|cement industry decarbonization pathways
@@ -189,4 +190,4 @@ Keresés: mass timber buildings embodied carbon compared to concrete|cross-lamin
 Paraméter: kibocsatas_csokkentes_pct
 Wikipédia: faépítészet
 Wikipédia angolul: mass timber
-Áttekintő cikkek keresése: timber buildings carbon review
+Áttekintő cikkek keresése: timber buildings carbon review
