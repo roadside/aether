@@ -244,7 +244,7 @@ const EN := {
 	"Jelölj be egy kártyát, aztán kattints: Ezzel érvelek.": "Tick a card, then click: Make my case.",
 	"Elfogytak a lépéseid. Kattints: Következő 5 év.": "You are out of moves. Click: Next 5 years.",
 	"Kezdd kutatással! Kattints a Kutatás gombra.": "Start with research! Click the Research button.",
-	"Van kártyád! Kattints a világító csoportra.": "You have a card! Click the glowing group.",
+	"Van egy kártyád! Kattints a villogó országra.": "You have a card! Click the flashing country.",
 	"Kutass tovább, amíg van lépésed!": "Keep researching while you have moves!",
 	"Új: metáncsökkentést és felkészülést is kérhetsz.": "New: you can also ask for a methane cut and for preparation.",
 	"Új gomb: CO2-kivonás. Kártya kell hozzá.": "New button: CO2 removal. It needs a card.",

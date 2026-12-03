@@ -1084,3 +1084,7 @@ Az első megnyitáskor megjelenő kis ablak:
 ## Változás (2026-12-03, 18:54) – Zoltán szövege
 
 - A kutatás ablakának címe: „Miről kutatsz?” helyett „Mit kutatsz ki?”
+
+## Változás (2026-12-03, 19:22) – Zoltán szövege
+
+- „Van kártyád! Kattints a világító csoportra.” helyett: Van egy kártyád! Kattints a villogó országra.

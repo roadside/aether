@@ -290,7 +290,7 @@ func _tutor_text() -> String:
 	if world.hand.is_empty():
 		return "Kezdd kutatással! Kattints a Kutatás gombra."
 	if world.groups.any(func(g: Dictionary) -> bool: return _can_now(g)):
-		return "Van kártyád! Kattints a világító csoportra."
+		return "Van egy kártyád! Kattints a villogó országra."
 	return "Kutass tovább, amíg van lépésed!"
 
 
@@ -793,15 +793,15 @@ func _call_pulse(gid: String, on: bool) -> void:
 	var p := Panel.new()
 	p.set_anchors_preset(Control.PRESET_FULL_RECT)
 	p.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var sb := _flat(Color(UI.CYAN, 0.16), UI.CYAN, 5)
-	sb.shadow_color = Color(UI.CYAN, 0.55)
-	sb.shadow_size = 14
+	var sb := _flat(Color(UI.CYAN, 0.07), Color(UI.CYAN, 0.8), 4)
+	sb.shadow_color = Color(UI.CYAN, 0.28)
+	sb.shadow_size = 8
 	p.add_theme_stylebox_override("panel", sb)
 	(entry["gomb"] as Button).add_child(p)
 	entry["hivo"] = p
 	var tw := p.create_tween().set_loops().set_trans(Tween.TRANS_SINE)
-	tw.tween_property(p, "modulate:a", 0.08, 0.55)
-	tw.tween_property(p, "modulate:a", 1.0, 0.55)
+	tw.tween_property(p, "modulate:a", 0.15, 1.1)      # lassabban és halványabban (Zoltán kérése, 2026-12-03)
+	tw.tween_property(p, "modulate:a", 1.0, 1.1)
 
 
 ## A csoport tájképe most: baj idején a bajt mutatja, cél után szélkerekeket, nulla kibocsátás után madarakat is.
