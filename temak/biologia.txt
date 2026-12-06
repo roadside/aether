@@ -150,19 +150,20 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi CO2-t köthet meg az erdősítés?
 Röviden: Új erdők telepítése: a fák növekedés közben szenet építenek be.
 Ha kikutatod: Erdősítés a tervedben.
-Mire jó?: Az erdősítés segíthet a klímaváltozás ellen, mert a fák szén-dioxidot kötnek meg, és megakadályozzák a talajeróziót és a szélkárokat, valamint befolyásolják a vízkörforgást.
-Mi a gond vele?: Az erdősítés nem mindig segít a környezet védelmében, mert a fák telepítése károsíthatja a természetes élőhelyeket, és a szénmegkötés mértéke nem mindig biztos.
-Mennyire bizonyított?: A tudományos kutatások szerint az erdősítés segíthet a klímaváltozás ellen, de viták vannak a hatékonyságáról és a környezeti hatásairól.
+Mire jó?: A növekvő fák szén-dioxidot vonnak ki a levegőből, és a törzsükben, gyökerükben tárolják. Közben védik a talajt a lemosódástól és a széltől.
+Mi a gond vele?: Ha a fákat olyan helyre ültetik, ahol magától nem nőne erdő, például gyepre vagy szavannára, az árt az ott élő állatoknak és növényeknek. A havas vidékeken a sötét erdő több napfényt nyel el, mint a fehér hó, ami melegíthet.
+Mennyire bizonyított?: Egy 2018-as áttekintés szerint az erdősítés és az újraerdősítés 2050-ben fenntartható módon évente 0,5–3,6 milliárd tonna szén-dioxidot köthet meg.
 Kérdés angolul: How much CO2 can new forests store?
 Röviden angolul: Planting new forests: trees build carbon into themselves as they grow.
 Ha kikutatod angolul: Afforestation in your plan.
-Mire jó? angolul: Afforestation can help against climate change because trees capture carbon dioxide and help prevent soil erosion and wind damage, while also influencing the water cycle.
-Mi a gond vele? angolul: Afforestation does not always help protect the environment because planting trees can damage natural habitats, and the amount of carbon sequestration is not always certain.
-Mennyire bizonyított? angolul: Scientific research indicates that afforestation can help against climate change, though there are debates about its effectiveness and environmental impacts.
+Mire jó? angolul: Growing trees take carbon dioxide out of the air and store it in their trunks and roots. They also protect the soil from being washed or blown away.
+Mi a gond vele? angolul: If trees are planted where forest would not grow by itself, for example on grassland or savanna, it harms the animals and plants living there. In snowy regions dark forest absorbs more sunlight than white snow, which can warm.
+Mennyire bizonyított? angolul: A 2018 review found that planting new forests and restoring old ones could sustainably capture 0.5–3.6 billion tonnes of carbon dioxide a year in 2050.
 Forrás: Wikipédia: Afforestation (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Afforestation
 Forrás: Pine afforestation on degraded lands: a global review of carbon sequestration potential (2025) – https://doi.org/10.3389/ffgc.2025.1648094
 Forrás: [Greenhouse gas emissions, carbon leakage and net carbon sequestration from afforestation and forest management: A review.] (2017) – https://doi.org/10.13287/j.1001-9332.201702.004
 Forrás: Economics of afforestation for carbon sequestration in western Canada (2000) – https://doi.org/10.5558/tfc76165-1
+Forrás: Negative emissions—Part 2: Costs, potentials and side effects (2018) – https://doi.org/10.1088/1748-9326/aabf9f
 Lektorálva: igen
 --- technikai ---
 Keresés: afforestation reforestation carbon dioxide removal potential global|global tree restoration potential carbon|negative emissions technologies potentials costs side effects
@@ -176,18 +177,20 @@ Korszak: IV. (Helyreállítás)
 Kérdés: Mennyi szenet köt meg az erdő, ha hagyjuk magától visszanőni?
 Röviden: Az elhagyott földeken az erdő ültetés nélkül is visszanőhet.
 Ha kikutatod:
-Mire jó?: Az erdők magától is képesek visszanőni, így segíthetnek a klímaváltozás ellen, és megőrizhetik az élővilág sokféleségét.
-Mi a gond vele?: Az erdők nem nőnek ki mindenhol, és a növekedés lassú lehet, különösen, ha a talaj nem megfelelő.
-Mennyire bizonyított?: A tudományos vizsgálatok szerint az erdők képesek maguktól visszanőni, de a hatékonyság függ a helyi körülményektől.
+Mire jó?: A magától visszanövő erdő olcsó, mert nem kell ültetni. Az új erdő az élővilágnak is otthont ad.
+Mi a gond vele?: Hogy egy ilyen erdő milyen gyorsan köti meg a szenet, abban a világ különböző részei között több mint százszoros a különbség. A szegényebb országok alkalmas területeinek nagyjából felén az ültetett erdő az olcsóbb megoldás.
+Mennyire bizonyított?: Latin-Amerika trópusi síkvidékein a magától visszanövő erdők 40 év alatt kb. 8,5 milliárd tonna szenet köthetnek meg. Ez 31 milliárd tonna szén-dioxid, annyi, amennyit Latin-Amerika és a Karib-térség 1993 és 2014 között kibocsátott fosszilis tüzelőanyagokból és az iparból.
 Kérdés angolul: How much carbon does a forest store if left to regrow by itself?
 Röviden angolul: On abandoned land, forest can grow back without planting.
 Ha kikutatod angolul:
-Mire jó? angolul: Forests can regrow on their own, so they can help against climate change and preserve biodiversity.
-Mi a gond vele? angolul: Forests do not grow back everywhere, and growth can be slow, especially if the soil is unsuitable.
-Mennyire bizonyított? angolul: Scientific studies show that forests can regrow on their own, though effectiveness depends on local conditions.
+Mire jó? angolul: A forest that regrows by itself is cheap because nobody has to plant it. The new forest also gives wildlife a home.
+Mi a gond vele? angolul: How fast such a forest captures carbon differs more than a hundredfold between different parts of the world. On roughly half of the suitable land in poorer countries, planted forest is the cheaper solution.
+Mennyire bizonyított? angolul: In the tropical lowlands of Latin America, forests regrowing by themselves could capture about 8.5 billion tonnes of carbon in 40 years. That is 31 billion tonnes of carbon dioxide, as much as Latin America and the Caribbean emitted from fossil fuels and industry between 1993 and 2014.
 Forrás: Cost-effectiveness of natural forest regeneration and plantations for climate mitigation (2024) – https://doi.org/10.1038/s41558-024-02068-1
 Forrás: Agricultural fallows are the main driver of natural forest regeneration in Tanzania (2023) – https://doi.org/10.1088/1748-9326/accbd6
 Forrás: Fostering natural forest regeneration on former agricultural land through economic and policy interventions (2020) – https://doi.org/10.1088/1748-9326/ab79e6
+Forrás: Carbon sequestration potential of second-growth forest regeneration in the Latin American tropics (2016) – https://doi.org/10.1126/sciadv.1501639
+Forrás: Mapping carbon accumulation potential from global natural forest regrowth (2020) – https://doi.org/10.1038/s41586-020-2686-x
 Lektorálva: igen
 --- technikai ---
 Keresés: natural forest regrowth carbon accumulation rates|natural regeneration versus tree planting carbon|secondary forest carbon sequestration

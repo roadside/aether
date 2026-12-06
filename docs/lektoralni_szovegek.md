@@ -1103,3 +1103,9 @@ A kártya kérdése: „Mennyi jeget veszít az Antarktisz?” Eddig nem volt be
 ## Kártyajavítás, 1. adag (2026-12-03) – Zoltán lektorálta (22:37)
 
 22 kártya új „Miért jó?”, „Mi a gond vele?” és „Mennyire bizonyított?” szövege, az ő javításaival, a `temak/*.txt` fájlokban: tengerifu, ozon, metan_muhold, felhoszakadas, zold_ammonia, napkollektor, vasut, napaktivitas, kozmikus, hoseg_halal, led, atomenergia, gleccser, n2o_ipar, klimaerzekenyseg, ocean_ho, hoszivattyu, mangrove, gronland, tengeri_szel, cement, lap. A lektorált eredeti: `D:\AETHER_C\felmeres\kartyak_javitas_1_lektoralni.md`.
+
+## Kártyajavítás, 2. adag (2026-12-06) – Zoltán lektorálta (19:51)
+
+16 kártya új szövege, az ő javításaival, a `temak/*.txt` fájlokban: litium_akku, fa_epulet, erdo, erdo_magatol, varosi_fak, feher_teto, zoldteto, hoseg_riasztas, korai_riasztas, metan_szen, geotermia, novenyi_energia, vizi_tarolo, ipari_hoszivattyu, biogaz, legkondi. Új kérdés: hoseg_riasztas, novenyi_energia, legkondi. A lektorált eredeti: `D:\AETHER_C\felmeres\kartyak_javitas_2_lektoralni.md`.
+
+Forrás nélküli, Zoltán által jóváhagyott mondatrészek (nem számok): geotermia „ma még drágák”, vizi_tarolo „ilyen megoldásból még kevés működik”, novenyi_energia „Mi a gond vele?”. Saját számítás: litium_akku (250 Wh : 10 W = 25 óra).

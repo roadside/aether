@@ -96,19 +96,21 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyivel hűvösebb a fák alatt a város?
 Röviden: A fák árnyéka és párologtatása nyáron hűti az utcát.
 Ha kikutatod:
-Mire jó?: A fák segítenek a városok hűvösebbé válásában, így csökkenthetik a hőség hatását az emberekre és az élővilágra.
-Mi a gond vele?: A fák nem tudnak minden időben hűteni, és a városokban kevés hely van a nagy fáknak, ezért csak részben hatnak.
-Mennyire bizonyított?: A tudomány bizonyítja, hogy a fák hűtik a várost, de a pontos mérték függ a fák méretétől, a helytől és a klímától.
+Mire jó?: A hűvösebb utca életeket ment. Egy 93 európai városra kiterjedő számítás szerint ha a városok területének 30%-át fák borítanák, egyetlen nyáron 2644 korai haláleset lenne megelőzhető.
+Mi a gond vele?: A fák hűtő hatása az éghajlattól függ: Dél-Európában kisebb, mint Közép-Európában. A fák nélküli füves terület 2–4-szer kevésbé hűt, mint a fák.
+Mennyire bizonyított?: 293 európai város műholdas mérései szerint nyáron a fák lombja Közép-Európában 8–12 fokkal, Dél-Európában 0–4 fokkal hűvösebb, mint a beépített városrészek felszíne. A levegő ennél kevésbé hűl: ha a városok 30%-át fák borítanák, a levegő átlagosan 0,4 fokkal lenne hűvösebb.
 Kérdés angolul: How much cooler is the city under trees?
 Röviden angolul: Tree shade and evaporation cool the street in summer.
 Ha kikutatod angolul:
-Mire jó? angolul: Trees help cities become cooler, so they can reduce the impact of heat on people and wildlife.
-Mi a gond vele? angolul: Trees cannot cool at all times, and there is little space for large trees in cities, so they only have a partial effect.
-Mennyire bizonyított? angolul: Science shows that trees cool the city, though the exact extent depends on tree size, location, and climate.
+Mire jó? angolul: A cooler street saves lives. A calculation covering 93 European cities found that if trees covered 30% of the cities' area, 2644 early deaths could be prevented in a single summer.
+Mi a gond vele? angolul: The cooling effect of trees depends on the climate: it is smaller in Southern Europe than in Central Europe. Grass without trees cools 2–4 times less than trees do.
+Mennyire bizonyított? angolul: Satellite measurements of 293 European cities show that in summer the tree canopy is 8–12 degrees cooler in Central Europe and 0–4 degrees cooler in Southern Europe than the surface of built-up areas. The air cools less than that: if trees covered 30% of cities, the air would be 0.4 degrees cooler on average.
 Forrás: Wikipédia: Urban heat island (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Urban_heat_island
 Forrás: Critical review on the cooling effect of urban blue-green space: A threshold-size perspective (2020) – https://doi.org/10.1016/j.ufug.2020.126630
 Forrás: The cooling effect of urban green spaces as nature-based solutions for mitigating urban heat: insights from a decade-long systematic review (2025) – https://doi.org/10.1016/j.crm.2025.100731
 Forrás: A Review of Research on the Urban Green Space Cooling Effect (2013) – https://openalex.org/W2376924377
+Forrás: The role of urban trees in reducing land surface temperatures in European cities (2021) – https://doi.org/10.1038/s41467-021-26768-w
+Forrás: Cooling cities through urban green infrastructure: a health impact assessment of European cities (2023) – https://doi.org/10.1016/S0140-6736(22)02585-5
 Lektorálva: igen
 --- technikai ---
 Keresés: urban trees cooling effect air temperature|urban greening heat island mitigation meta-analysis|street trees land surface temperature
@@ -123,18 +125,19 @@ Kérdés: Mennyit hűtenek a világos tetők?
 Röviden: A fehér tető visszaveri a napfényt, ezért kevésbé melegszik fel a ház.
 Ha kikutatod:
 Mire jó?: A világos tetők csökkentik a városi hősziget-hatást, csökkentik a hűtési energiafogyasztást, és így mérséklik a hőmérséklet-emelkedést.
-Mi a gond vele?: A világos tetők hatása kicsi a globális hőmérséklet csökkentésére, és nagyobb területen való alkalmazásuk drága lehet.
-Mennyire bizonyított?: A világos tetők hatása részben bizonyított, mivel több tanulmány mutatja, hogy csökkentik a városi hősziget-hatást és a hűtési energiafogyasztást, de a globális hőmérséklet csökkentésére gyakorolt hatásuk még nem teljesen bizonyított.
+Mi a gond vele?: Az IPCC szerint a világos tetők a Föld egészét csak kissé hűtik, egy-egy régióban viszont 1–3 fokos hőmérséklet-változást okozhatnak. Ha a Föld szárazföldjének 1%-át fehér tetővel fednék, az évente kb. 300 milliárd dollárba kerülne.
+Mennyire bizonyított?: Egy texasi áruházon a fekete tető felszíne nyáron napi átlagban 75 fokos volt, a fehérre cserélt tetőé 52 fokos. Az áruház légkondicionálása 11%-kal kevesebb energiát használt. Egy modellszámítás szerint ha a világ városaiban a tetőket és az utakat világosabbra cserélnék, az kb. 57 milliárd tonna szén-dioxid-kibocsátás melegítő hatását ellensúlyozná.
 Kérdés angolul: How much do light-coloured roofs cool?
 Röviden angolul: A white roof reflects sunlight, so the house heats up less.
 Ha kikutatod angolul:
 Mire jó? angolul: Light-coloured roofs reduce the urban heat island effect, reduce cooling energy consumption, and thus moderate temperature rise.
-Mi a gond vele? angolul: The effect of light-coloured roofs on reducing global temperature is small, and applying them over a larger area can be expensive.
-Mennyire bizonyított? angolul: The effect of light-coloured roofs is partially proven, as several studies show they reduce the urban heat island effect and cooling energy consumption, though their effect on reducing global temperature is not yet fully proven.
+Mi a gond vele? angolul: According to the IPCC, light-coloured roofs cool the Earth as a whole only slightly, but in a single region they can change the temperature by 1–3 degrees. Covering 1% of the Earth's land with white roofs would cost about 300 billion dollars a year.
+Mennyire bizonyított? angolul: On a store in Texas, the surface of the black roof averaged 75 degrees a day in summer, and 52 degrees after it was replaced with a white one. The store's air conditioning used 11% less energy. A model calculation found that making roofs and roads lighter in the world's cities would offset the warming effect of about 57 billion tonnes of carbon dioxide emissions.
 Forrás: Wikipédia: Reflective surfaces (climate engineering) (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Reflective_surfaces_%28climate_engineering%29
 Forrás: A study on the comparative review of cool roof thermal performance in various regions (2021) – https://doi.org/10.1016/j.enbenv.2021.03.001
 Forrás: A REVIEW ON COOLING ROOF TILE MATERIALS (2020) – https://doi.org/10.31838/jcr.07.13.08
 Forrás: A Literature Review of Cooling Center, Misting Station, Cool Pavement, and Cool Roof Intervention Evaluations (2022) – https://doi.org/10.3390/atmos13071103
+Forrás: Radiative forcing and temperature response to changes in urban albedos and associated CO2 offsets (2010) – https://doi.org/10.1088/1748-9326/5/1/014005
 Lektorálva: igen
 --- technikai ---
 Keresés: cool roofs high albedo urban temperature reduction|reflective roofs cooling energy savings
@@ -148,19 +151,19 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyit hűt a zöldtető?
 Röviden: A növényekkel borított tető hűti az épületet, és visszatartja az esővizet.
 Ha kikutatod:
-Mire jó?: A zöldtető hűtést nyújt az épületnek, csökkentheti a hőmérsékletet, és mérsékli a csapadékvizek lefolyását a városokban.
-Mi a gond vele?: A zöldtetők hatása függ a növényfajoktól, a talajtól és a helyi időjárástól, ezért nem minden esetben biztos, hogy ugyanúgy működnek.
-Mennyire bizonyított?: A zöldtetők hatása részben bizonyított, de további kutatásokra van szükség, hogy pontosan megértsék, hogyan működnek különböző körülmények között.
+Mire jó?: A zöldtető nyáron érezhetően mérsékli a felmelegedést és az épület hőterhelését, emellett csökkenti a városi csapadékvíz lefolyását.
+Mi a gond vele?: A hatás az éghajlattól függ: párás, forró városokban a legkisebb. Hogy mennyi esővizet tart vissza, az az eső mennyiségétől, az előző napok időjárásától, a talajtól és a növényektől is függ.
+Mennyire bizonyított?: 89 tanulmány összesítése szerint a zöldtetők a környező levegőt száraz éghajlaton átlagosan 3 fokkal, párás, forró éghajlaton 1 fokkal hűtik. Magának a tetőnek a felszíne 28–30 fokkal hűvösebb lehet. A zöldtető a lezúduló esővíz 30–86%-át visszatartja.
 Kérdés angolul: How much does a green roof cool?
 Röviden angolul: A roof covered in plants cools the building and holds back rainwater.
 Ha kikutatod angolul:
-Mire jó? angolul: A green roof provides cooling to the building, can reduce temperature, and reduces stormwater runoff in cities.
-Mi a gond vele? angolul: The effect of green roofs depends on plant species, soil, and local weather, so it is not always certain that they work the same way.
-Mennyire bizonyított? angolul: The effect of green roofs is partially proven, though further research is needed to understand exactly how they work under different conditions.
-Forrás: Wikipédia: Zöldtető- és zöldfalépítők Országos Szövetsége (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Z%C3%B6ldtet%C5%91-_%C3%A9s_z%C3%B6ldfal%C3%A9p%C3%ADt%C5%91k_Orsz%C3%A1gos_Sz%C3%B6vets%C3%A9ge
+Mire jó? angolul: In summer a green roof noticeably eases the heating-up and the heat load on the building, and it also reduces rainwater runoff in the city.
+Mi a gond vele? angolul: The effect depends on the climate: it is smallest in humid, hot cities. How much rainwater it holds back also depends on the amount of rain, the weather of the previous days, the soil and the plants.
+Mennyire bizonyított? angolul: A summary of 89 studies found that green roofs cool the surrounding air by 3 degrees on average in a dry climate and by 1 degree in a humid, hot climate. The surface of the roof itself can be 28–30 degrees cooler. A green roof holds back 30–86% of the rainwater that falls on it.
 Forrás: Integration of photovoltaic panels and green roofs: review and predictions of effects on electricity production and plant communities (2016) – https://doi.org/10.1080/15659801.2015.1048617
 Forrás: Green roof hydrologic performance and modeling: a review (2013) – https://doi.org/10.2166/wst.2013.770
 Forrás: Green roof substrates—A literature review (2022) – https://doi.org/10.3389/fbuil.2022.1019362
+Forrás: Review on the cooling potential of green roofs in different climates (2021) – https://doi.org/10.1016/j.scitotenv.2021.148407
 Lektorálva: igen
 --- technikai ---
 Keresés: green roof cooling effect building energy|green roofs urban heat island temperature reduction
@@ -171,22 +174,23 @@ Wikipédia angolul: green roof
 
 === hoseg_riasztas ===
 Korszak: II. (Mérséklés)
-Kérdés: Hány életet ment a hőségriasztás?
+Kérdés: Hány életet ment meg a hőségriasztás?
 Röviden: Figyelmeztetés, hűvös termek és segítség az időseknek a hőhullámok idején.
 Ha kikutatod:
 Mire jó?: A hőségriasztás segít megvédeni az embereket a meleg ártalmaitól, különösen az időseket és a hátrányos helyzetűeket.
-Mi a gond vele?: A hőségriasztás hatása nem mindig biztos, mert nem mindenki értesül róla, és nem mindenhol működik jól a védekezés.
-Mennyire bizonyított?: A tudomány bizonyítja, hogy a hőségriasztás csökkentheti a meleg ártalmait, de pontosan mennyire hatékony, azt tovább kell vizsgálni.
+Mi a gond vele?: Nem biztos, hogy a riasztás mindenkihez eljut. Az indiai tapasztalatok szerint még nem tudni pontosan, kiknek az életét mentené meg, és a legszegényebbek kimaradhatnak a segítségből.
+Mennyire bizonyított?: Az indiai Ahmedabad városa egy 2010-es hőhullám után vezette be Dél-Ázsia első hőségriasztási tervét. Egy vizsgálat szerint utána évente átlagosan kb. 1190 halálesetet előztek meg. A kanadai Montrealban is kevesebben haltak meg a forró napokon a hőségterv bevezetése után, főleg az idősek közül.
 Kérdés angolul: How many lives do heat warnings save?
 Röviden angolul: Warnings, cool rooms and help for the elderly during heatwaves.
 Ha kikutatod angolul:
 Mire jó? angolul: Heat warnings help protect people from the harms of heat, especially the elderly and disadvantaged.
-Mi a gond vele? angolul: The effect of heat warnings is not always certain because not everyone receives them and protection does not work well everywhere.
-Mennyire bizonyított? angolul: Science shows that heat warnings can reduce the harms of heat, though how effective they are exactly needs further study.
+Mi a gond vele? angolul: It is not certain that the warning reaches everyone. Experience in India shows it is not yet known exactly whose lives it would save, and the poorest may be left out of the help.
+Mennyire bizonyított? angolul: The Indian city of Ahmedabad introduced South Asia's first heat action plan after a heatwave in 2010. One study found that afterwards about 1190 deaths were prevented a year on average. In Montreal, Canada, fewer people also died on hot days after the heat plan was introduced, especially among the elderly.
 Forrás: Wikipédia: Hőségriasztás (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/H%C5%91s%C3%A9griaszt%C3%A1s
 Forrás: A Difference-in-Differences Approach to Assess the Effect of a Heat Action Plan on Heat-Related Mortality, and Differences in Effectiveness According to Sex, Age, and Socioeconomic Status (Montreal, Quebec) (2016) – https://doi.org/10.1289/ehp203
 Forrás: Message Sent, Now What? A Critical Analysis of the Heat Action Plan in Ahmedabad, India (2020) – https://doi.org/10.3390/urbansci4040053
 Forrás: Effective Community-Based Interventions for the Prevention and Management of Heat-Related Illnesses: A Scoping Review (2021) – https://doi.org/10.3390/ijerph18168362
+Forrás: Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality (2018) – https://doi.org/10.1155/2018/7973519
 Lektorálva: igen
 --- technikai ---
 Keresés: heat health warning system mortality reduction|heat action plan effectiveness mortality
@@ -200,19 +204,18 @@ Korszak: II. (Mérséklés)
 Kérdés: Hány életet ment az árvíz- és viharriasztás?
 Röviden: Ha időben szólnak, az emberek elmenekülhetnek és megvédhetik a házukat.
 Ha kikutatod:
-Mire jó?: Ezek a rendszerek segítenek az embereknek időben készülődni, így kevesebb életveszélyes helyzet alakulhat ki, és csökkenthetik a károkat.
-Mi a gond vele?: Az ilyen rendszerek nem mindig működnek jól, mert a figyelmeztetés nem jut el minden emberhez, és a katasztrófák hirtelen jelentkezhetnek, így az emberek nem tudnak mindig időben reagálni.
-Mennyire bizonyított?: A tudományos kutatások szerint ezek a rendszerek hatékonyak lehetnek, de a gyakorlatban még mindig vannak korlátai, ezért további fejlesztésre van szükség.
+Mire jó?: Ezek a rendszerek segítenek az embereknek időben felkészülni, így kevesebb életveszélyes helyzet alakulhat ki, és csökkenthetők a károk.
+Mi a gond vele?: A figyelmeztetés önmagában nem elég. Sokan nem menekülnek el időben, mert nem tudnak olvasni, nem ismerik a veszélyt, vagy nem jut el hozzájuk a hír.
+Mennyire bizonyított?: Bangladesben 1970-ben kb. 500 000 ember halt meg egy ciklon miatt, 2007-ben 4234. A több mint százszoros csökkenés fő okai a korai figyelmeztetés, a ciklonmenedékek, a kiürítési tervek és a parti gátak.
 Kérdés angolul: How many lives do flood and storm warnings save?
 Röviden angolul: With warnings in time, people can flee and protect their homes.
 Ha kikutatod angolul:
-Mire jó? angolul: These systems help people prepare in time, so fewer life-threatening situations can arise and they can reduce damage.
-Mi a gond vele? angolul: Such systems do not always work well because warnings do not reach everyone and disasters can occur suddenly, so people cannot always react in time.
-Mennyire bizonyított? angolul: Scientific research indicates that these systems can be effective, though in practice they still have limitations, so further development is needed.
+Mire jó? angolul: These systems help people prepare in time, so fewer life-threatening situations arise and damage can be reduced.
+Mi a gond vele? angolul: A warning alone is not enough. Many people do not flee in time because they cannot read, do not know the danger, or the news does not reach them.
+Mennyire bizonyított? angolul: In Bangladesh about 500,000 people died because of a cyclone in 1970, and 4234 in 2007. The main reasons for the more than hundredfold drop are early warning, cyclone shelters, evacuation plans and coastal embankments.
 Forrás: Wikipédia: Early warning system (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Early_warning_system
-Forrás: Effectiveness of early warning systems in the detection of infectious diseases outbreaks: a systematic review (2022) – https://doi.org/10.1186/s12889-022-14625-4
 Forrás: Flash Flood Early Warning Systems: A Critical Review of Their Effectiveness in Reducing Disaster Risks (2023) – https://doi.org/10.4018/978-1-6684-8771-6.ch004
-Forrás: Validity and effectiveness of paediatric early warning systems and track and trigger tools for identifying and reducing clinical deterioration in hospitalised children: a systematic review (2019) – https://doi.org/10.1136/bmjopen-2018-022105
+Forrás: Reduced death rates from cyclones in Bangladesh: what more needs to be done? (2012) – https://doi.org/10.2471/BLT.11.088302
 Lektorálva: igen
 --- technikai ---
 Keresés: early warning systems disaster mortality reduction|flood early warning effectiveness|tropical cyclone early warning mortality

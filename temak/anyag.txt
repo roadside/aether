@@ -41,19 +41,21 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyi energiát tárolnak a mai akkumulátorok?
 Röviden: A lítiumion-akkumulátor hajtja a villanyautókat, és tárolja a napenergiát.
 Ha kikutatod:
-Mire jó?: Az akkumulátorok segítenek az elektronikában, mert az energiát később is elérhetővé teszik, így nem kell mindig a hálózathoz csatlakozni.
-Mi a gond vele?: Az akkumulátorok az energiát csak bizonyos mértékig tudják tárolni, és egy idő után egyre kevesebbet tudnak leadni. A túltöltés vagy a hő is károsíthatja őket.
-Mennyire bizonyított?: A tudományos források szerint az akkumulátorok működése jól ismert, és a kutatások folyamatosak. Az olcsóbb és biztonságosabb lítium-vasfoszfát (LFP) akkumulátorok mára kiszorították a nikkelalapú (NMC) típusokat a tömegpiacról, miközben a nátrium-ion és a szilárdtest-akkumulátorok tömeggyártásának felfuttatása is megkezdődött.
+Mire jó?: Az akkumulátor eltárolja a nap- és szélerőművek áramát, így később is fel lehet használni. Néhány perctől néhány óráig tartó tárolásra már versenyképes a szivattyús víztározókkal.
+Mi a gond vele?: A nagy hatótávú villanyautókhoz ennél több kellene: a kutatók szerint kilogrammonként legalább 400 wattóra.
+Mennyire bizonyított?: A mai kereskedelmi lítiumion-akkumulátorok kilogrammonként kb. 250 wattóra energiát tárolnak. Ennyi energiával egy 10 wattos LED-lámpa 25 órán át világít.
 Kérdés angolul: How much energy do today's batteries store?
 Röviden angolul: Lithium-ion batteries power electric cars and store solar energy.
 Ha kikutatod angolul:
-Mire jó? angolul: Batteries help in electronics by making energy available later, so devices do not always need to stay connected to the grid.
-Mi a gond vele? angolul: Batteries can only store energy up to a certain limit, and over time they can deliver less. Overcharging or heat can also damage them.
-Mennyire bizonyított? angolul: According to scientific sources, how batteries work is well understood, and research is ongoing. Cheaper and safer lithium iron phosphate (LFP) batteries have displaced nickel-based (NMC) types in the mass market, while scaling up mass production of sodium-ion and solid-state batteries has also begun.
+Mire jó? angolul: A battery stores the electricity of solar and wind farms so it can be used later. For storage lasting from a few minutes to a few hours it already competes with pumped hydro reservoirs.
+Mi a gond vele? angolul: Long-range electric cars would need more than this: researchers say at least 400 watt-hours per kilogram.
+Mennyire bizonyított? angolul: Today's commercial lithium-ion batteries store about 250 watt-hours of energy per kilogram. That is enough to light a 10-watt LED lamp for 25 hours.
 Forrás: Wikipédia: Lítiumion-akkumulátor (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/L%C3%ADtiumion-akkumul%C3%A1tor
 Forrás: SoC Estimation for Lithium-ion Batteries: Review and Future Challenges (2017) – https://doi.org/10.3390/electronics6040102
 Forrás: New electrode materials for lithium-ion batteries (Review) (2013) – https://doi.org/10.1134/s1023193513010102
 Forrás: New lithium salts in electrolytes for lithium-ion batteries (Review) (2017) – https://doi.org/10.1134/s1023193517070035
+Forrás: Production of high-energy Li-ion batteries comprising silicon-containing anodes and insertion-type cathodes (2021) – https://doi.org/10.1038/s41467-021-25334-8
+Forrás: A review of pumped hydro energy storage (2021) – https://doi.org/10.1088/2516-1083/abeb5b
 Lektorálva: igen
 --- technikai ---
 Keresés: lithium-ion battery energy density progress|lithium-ion battery cathode energy density|high nickel cathode lithium-ion energy density
@@ -172,15 +174,15 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyi CO2-t spórol, ha fából építünk beton helyett?
 Röviden: A fa beépítés után is tárolja a szenet, és kiválthatja a betont és az acélt.
 Ha kikutatod:
-Mire jó?: A fával való építkezés segíthet csökkenteni a klímaváltozás hatásait, mert a fa tárolja a megkötött CO2-t, és kevesebb kibocsátással jár a gyártása.
-Mi a gond vele?: A CO2-megtakarítás mértéke nagyon változhat attól függően, hogy milyen anyagokat használnak, milyen környezetben építenek, és milyen számítási módszert alkalmaznak.
-Mennyire bizonyított?: A tudományos vizsgálatok szerint a fával való építkezés valamelyest csökkentheti a CO2-kibocsátást, de a pontos számok változók, és a különböző tanulmányok eredményei eltérőek.
+Mire jó?: A fa a növekedése során megkötött szenet az épületben is hosszú ideig tárolja. Ha betont vagy acélt vált ki, azok gyártásának szén-dioxid-kibocsátása is elmarad.
+Mi a gond vele?: Ez csak akkor igaz, ha a fa fenntartható erdőgazdálkodásból származik. A tanulmányok eredményei sokban eltérnek, mert más-más módon számolnak.
+Mennyire bizonyított?: 68 tanulmány összesítése szerint minden kilogramm fa, amely betont vált ki, kb. 1,4 kilogramm szén-dioxid-kibocsátást takarít meg; ha acélt vált ki, 2,3 kilogrammot. Többszintes épületeknél a faszerkezet éghajlati hatása 34–84%-kal kisebb.
 Kérdés angolul: How much CO2 is saved by building with wood instead of concrete?
 Röviden angolul: Wood keeps storing carbon after it is built in, and can replace concrete and steel.
 Ha kikutatod angolul:
-Mire jó? angolul: Building with wood can help reduce the effects of climate change because wood stores captured CO2 and its production involves fewer emissions.
-Mi a gond vele? angolul: The amount of CO2 savings can vary greatly depending on what materials are used, what environment is built in, and what calculation method is applied.
-Mennyire bizonyított? angolul: Scientific studies indicate that building with wood can somewhat reduce CO2 emissions, but exact numbers vary and the results of different studies differ.
+Mire jó? angolul: Wood keeps the carbon it captured while growing stored in the building for a long time. If it replaces concrete or steel, the carbon dioxide emissions from making those are avoided too.
+Mi a gond vele? angolul: This is only true if the wood comes from sustainable forestry. The results of studies differ a lot because they calculate in different ways.
+Mennyire bizonyított? angolul: A summary of 68 studies found that every kilogram of wood that replaces concrete saves about 1.4 kilograms of carbon dioxide emissions; if it replaces steel, 2.3 kilograms. In multi-storey buildings a wooden structure has a 34–84% smaller climate impact.
 Forrás: Carbon Footprint Variability in Engineered Wood Products for Timber Buildings: A Systematic Review of Carbon Accounting Methodologies (2025) – https://doi.org/10.3390/su17114804
 Forrás: Timber as a low-carbon material strategy: A systematic review of substitution effects and mitigation potential in building systems (2026) – https://doi.org/10.15287/afr.2026.4342
 Forrás: Embodied Carbon of Mass Timber Buildings in the United States: A Systematic Review of Life-Cycle Assessment (LCA) Evidence (2026) – https://doi.org/10.15377/2409-9821.2026.13.3

@@ -2859,6 +2859,8 @@ func _fill_ask(area: VBoxContainer, g: Dictionary, ask: Dictionary) -> void:
 		cb.text = Cards.text(id, "Kérdés", L.is_en())
 		cb.focus_mode = Control.FOCUS_NONE
 		cb.add_theme_font_size_override("font_size", 17)
+		cb.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART      # a hosszú kérdés több sorba törik
+		cb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		cb.toggled.connect(func(on: bool) -> void:
 			if on and picked.size() >= need:
 				cb.set_pressed_no_signal(false)

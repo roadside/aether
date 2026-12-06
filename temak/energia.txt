@@ -41,18 +41,19 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyi metán fogható fel a szénbányákban?
 Röviden: A szénrétegekből metán szabadul fel a bányákban, a bezárt bányákból is.
 Ha kikutatod:
-Mire jó?: A metán befogásával csökkenthetők a klímaváltozás kockázatai, és energiát is lehet belőle előállítani.
-Mi a gond vele?: A metán befogásához speciális technológiákat és berendezéseket kell használni, amelyek drágák, és nem mindenhol elérhetők.
-Mennyire bizonyított?: A metán befogásának lehetőségei és előnyei már bizonyítottak, de a hatékony és gazdaságos kivitelezése még fejlődő folyamat.
+Mire jó?: A felfogott metánnal áramot és hőt lehet termelni. Közben a bánya is biztonságosabb lesz, mert a metán a levegővel keveredve robbanásveszélyes.
+Mi a gond vele?: A bányák metánjának kb. fele nagyon hígan, a szellőzőlevegővel távozik, ezért nehéz kinyerni. A külszíni bányákból a metán szétszórtan szivárog, onnan csak kis része fogható fel.
+Mennyire bizonyított?: A szénbányákból 2022-ben valamivel több mint 40 millió tonna metán jutott a levegőbe. A Nemzetközi Energiaügynökség szerint a mélyművelésű bányák metánjának kb. 70%-a, a külszíni bányákénak csak kb. 20%-a fogható fel vagy semmisíthető meg. Már a szellőzőlevegő metánjának kezelése majdnem 30%-kal csökkentené a kibocsátást.
 Kérdés angolul: How much methane can coal mines capture?
 Röviden angolul: Coal seams release methane in mines, even in closed ones.
 Ha kikutatod angolul:
-Mire jó? angolul: Capturing methane can reduce climate change risks, and energy can also be generated from it.
-Mi a gond vele? angolul: Capturing methane requires using special technologies and equipment, which are expensive and not available everywhere.
-Mennyire bizonyított? angolul: The possibilities and benefits of capturing methane are already proven, though implementing it efficiently and economically is still a developing process.
+Mire jó? angolul: Captured methane can be used to make electricity and heat. The mine also becomes safer, because methane mixed with air can explode.
+Mi a gond vele? angolul: About half of the mines' methane leaves very diluted in the ventilation air, so it is hard to recover. From surface mines methane seeps out scattered, and only a small part of it can be captured.
+Mennyire bizonyított? angolul: In 2022 a little more than 40 million tonnes of methane reached the air from coal mines. According to the International Energy Agency, about 70% of the methane of underground mines but only about 20% of that of surface mines can be captured or destroyed. Treating the methane in ventilation air alone would cut emissions by almost 30%.
 Forrás: Satellite-Derived Approaches for Coal Mine Methane Estimation: A Review (2025) – https://doi.org/10.3390/rs17213652
 Forrás: Management of methane emission in coal mines using artificial neural networks: A systematic review (2024) – https://doi.org/10.30574/ijsra.2024.11.2.0579
 Forrás: REVIEW OF METHANE RECOVERY METHODS FROM HARD COAL MINES (2025) – https://doi.org/10.5604/01.3001.0055.5444
+Forrás: IEA – Global Methane Tracker 2023: Strategies to reduce emissions from coal supply (2023) – https://www.iea.org/reports/global-methane-tracker-2023/strategies-to-reduce-emissions-from-coal-supply
 Lektorálva: igen
 --- technikai ---
 Keresés: coal mine methane emissions mitigation|coal mine methane capture utilization|abandoned coal mine methane emissions
@@ -118,19 +119,18 @@ Korszak: II. (Mérséklés)
 Kérdés: Mennyi fűtést és áramot adhat a föld hője?
 Röviden: A föld mélyének hője fűtésre és áramtermelésre is használható. Magyarországon különösen sok van belőle.
 Ha kikutatod:
-Mire jó?: A föld hője segíthet melegíteni otthonokat, üvegházakat és ipari létesítményeket, és akár áramot is termelhet, így csökkentheti a klímaváltozás okozta káros anyagok kibocsátását.
-Mi a gond vele?: A föld hőjének használatához különleges berendezések szükségesek, és a vízutánpótlás hiánya idővel csökkentheti az energiatermelést. A technológiák további fejlesztése szükséges a hatékonyabb használat érdekében.
-Mennyire bizonyított?: A tudományos kutatások alapján a föld hőjének használatának előnyei és korlátai jól ismertek, de a technológia további fejlesztése szükséges a teljes potenciál kibontakoztatásához.
+Mire jó?: A föld hője éjjel-nappal, időjárástól függetlenül rendelkezésre áll. 2023-ban a geotermikus erőművek az idő több mint 75%-ában termeltek, a szélerőművek kevesebb mint 30%-ában, a napelemek kevesebb mint 15%-ában.
+Mi a gond vele?: Jelenleg a geotermikus energia a világ energiaigényének kevesebb mint 1%-át fedezi, és főként ott alkalmazzák, ahol a föld alatti forró víz könnyen hozzáférhető. A mélyebb fúrásokra épülő új erőművek ma még drágák, de a költségük 2035-re akár 80%-kal is csökkenhet.
+Mennyire bizonyított?: A Nemzetközi Energiaügynökség szerint a technológia fejlődésével a föld hője 2050-ig a világ áramigény-növekedésének akár 15%-át fedezhetné.
 Kérdés angolul: How much heat and power can the Earth's heat provide?
 Röviden angolul: Heat from deep underground can be used for heating and electricity. Hungary has a great deal of it.
 Ha kikutatod angolul:
-Mire jó? angolul: Heat from the Earth can help heat homes, greenhouses, and industrial facilities, and can even generate electricity, thus reducing emissions of harmful substances caused by climate change.
-Mi a gond vele? angolul: Using heat from the Earth requires special equipment, and a lack of water recharge can reduce energy production over time. Further development of technologies is needed for more efficient use.
-Mennyire bizonyított? angolul: Based on scientific research, the benefits and limitations of using heat from the Earth are well known, though further development of the technology is needed to unlock its full potential.
+Mire jó? angolul: The Earth's heat is available day and night, whatever the weather. In 2023 geothermal power plants were producing more than 75% of the time, wind farms less than 30%, and solar panels less than 15%.
+Mi a gond vele? angolul: Today geothermal energy covers less than 1% of the world's energy demand, and it is mainly used where hot water underground is easy to reach. New plants built on deeper drilling are still expensive, but their cost could fall by as much as 80% by 2035.
+Mennyire bizonyított? angolul: According to the International Energy Agency, as the technology improves, the Earth's heat could cover up to 15% of the growth in the world's electricity demand by 2050.
 Forrás: Wikipédia: Geotermikus energia (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Geotermikus_energia
-Forrás: Geothermal energy use in hydrogen production: A review (2019) – https://doi.org/10.1002/er.4778
-Forrás: A review of grout materials in geothermal energy applications (2021) – https://doi.org/10.1016/j.ijft.2021.100070
 Forrás: A comprehensive review of geothermal energy evolution and development (2019) – https://doi.org/10.1080/15435075.2019.1650047
+Forrás: IEA – The Future of Geothermal Energy (2024) – https://www.iea.org/reports/the-future-of-geothermal-energy/executive-summary
 Lektorálva: igen
 --- technikai ---
 Keresés: geothermal energy potential emissions reduction|geothermal district heating potential|geothermal power life cycle emissions
@@ -170,22 +170,23 @@ Wikipédia angolul: solar water heating
 
 === novenyi_energia ===
 Korszak: III. (Átalakulás)
-Kérdés: Mennyi CO2-t zárhat a föld alá a növényi energia?
+Kérdés: Mennyi szén-dioxidot tudunk kivonni a levegőből, ha növényi energiát használunk, és a füstből felfogott szén-dioxidot föld alatt tároljuk?
 Röviden: Növényeket égetnek energiáért, a keletkező CO2-t pedig a föld alá zárják.
 Ha kikutatod: Növényi energia CO2-tárolással a tervedben.
-Mire jó?: A növényi energia segíthet a klímaváltozás ellen, mivel a CO2-t leválasztják, így csökkenthetik a légkörben lévő szén-dioxid mennyiségét, ami mérsékelheti a globális felmelegedést.
-Mi a gond vele?: A növényi energia használata kockázatokat hordoz, például a természeti erőforrások kimerülését, a mezőgazdasági termelés csökkenését és az állatvilág veszélyeztetését okozhatja.
-Mennyire bizonyított?: A tudományos bizonyítékok alapján a növényi energia használata a CO2 leválasztására megbízható, de a gyakorlatban a költségek és a környezeti hatások továbbra is kérdésesek.
-Kérdés angolul: How much CO2 can plant-based energy lock underground?
+Mire jó?: A növények növekedésük közben szén-dioxidot kötnek meg. Ha elégetésükkor a szén-dioxidot leválasztják és a föld alá zárják, a levegőből összességében szén-dioxid tűnik el.
+Mi a gond vele?: A növényi alapú energiahasznosítás kockázatokkal jár, például a természeti erőforrások kimerüléséhez, a mezőgazdasági termelés csökkenéséhez és az élővilág veszélyeztetéséhez vezethet.
+Mennyire bizonyított?: Egy 2018-as áttekintés szerint a növényi energia szén-dioxid-leválasztással 2050-ben fenntartható módon évente 0,5–5 milliárd tonna szén-dioxidot vonhatna ki a levegőből. A szerzők szerint egyetlen ilyen módszer sem tud egyedül annyi szén-dioxidot kivonni, amennyi a 1,5 fokos célhoz kellene.
+Kérdés angolul: How much carbon dioxide can we remove from the air if we use plant-based energy and store the carbon dioxide captured from the smoke underground?
 Röviden angolul: Plants are burned for energy, and the resulting CO2 is stored underground.
 Ha kikutatod angolul: Plant energy with CO2 storage in your plan.
-Mire jó? angolul: Plant-based energy can help against climate change because CO2 is captured, which can reduce the amount of carbon dioxide in the atmosphere and thus reduce global warming.
-Mi a gond vele? angolul: Using plant-based energy carries risks; for example, it can cause depletion of natural resources, a decrease in agricultural production, and endangerment of wildlife.
-Mennyire bizonyított? angolul: Based on scientific evidence, using plant-based energy for CO2 capture is reliable, though in practice costs and environmental impacts remain questionable.
+Mire jó? angolul: Plants capture carbon dioxide while they grow. If the carbon dioxide is captured when they are burnt and locked underground, carbon dioxide disappears from the air overall.
+Mi a gond vele? angolul: Using plant-based energy carries risks: for example, it can lead to the depletion of natural resources, a drop in farm production and danger to wildlife.
+Mennyire bizonyított? angolul: A 2018 review found that plant-based energy with carbon capture could sustainably remove 0.5–5 billion tonnes of carbon dioxide a year from the air in 2050. The authors say that no single method of this kind can remove as much carbon dioxide alone as the 1.5-degree goal would need.
 Forrás: Wikipédia: Bioenergy with carbon capture and storage (en, CC BY-SA 4.0) – https://en.wikipedia.org/wiki/Bioenergy_with_carbon_capture_and_storage
 Forrás: The Value of BECCS in IAMs: a Review (2019) – https://doi.org/10.1007/s40518-019-00142-3
 Forrás: A Review of Criticisms of Integrated Assessment Models and Proposed Approaches to Address These, through the Lens of BECCS (2019) – https://doi.org/10.3390/en12091747
 Forrás: Bioenergy with Carbon Capture and Storage (BECCS) in Brazil: A Review (2023) – https://doi.org/10.3390/en16042021
+Forrás: Negative emissions—Part 2: Costs, potentials and side effects (2018) – https://doi.org/10.1088/1748-9326/aabf9f
 Lektorálva: igen
 --- technikai ---
 Keresés: bioenergy with carbon capture and storage BECCS removal potential|BECCS land use sustainable potential|negative emissions technologies potentials costs side effects
@@ -225,15 +226,15 @@ Korszak: III. (Átalakulás)
 Kérdés: Milyen hatékony az energiatárolás víztározókkal?
 Röviden: Ha sok az áram, vizet szivattyúznak fel. Ha kevés, leengedik, és turbinát hajt.
 Ha kikutatod:
-Mire jó?: Ez a módszer segít az energiát az időszakok között elosztani, így azokban az időszakokban, amikor sok energia van, és amikor kevesebb van, is biztosítható a hálózat egyensúlya.
-Mi a gond vele?: A víztározók építése drága és hosszú ideig tart, továbbá környezeti hatásokat is okozhatnak a vízterekre.
-Mennyire bizonyított?: A víztározók működése jól ismert, de a környezeti hatások és a különböző helyeken való alkalmazhatóság további kutatásra szorul.
+Mire jó?: A szivattyús víztározó olcsón tárol nagyon sok energiát, órákig vagy akár hetekig. Ma a világ tárolt villamosenergiájának 99%-a ilyen tározókban van.
+Mi a gond vele?: A legtöbb ilyen rendszer folyón épül, ami károsítja a folyó élővilágát. Folyóktól függetlenül, két kisebb medence között is lehet vizet fel- és leszivattyúzni, de ilyen megoldásból még kevés működik.
+Mennyire bizonyított?: Ha vizet szivattyúznak fel, majd leengedik, a befektetett áram kb. 80%-a jön vissza. A turbina önmagában kb. 90%-os hatásfokkal termel áramot.
 Kérdés angolul: How efficient is energy storage with reservoirs?
 Röviden angolul: When power is plentiful, water is pumped up. When it is scarce, it flows down and drives a turbine.
 Ha kikutatod angolul:
-Mire jó? angolul: This method helps distribute energy across periods, so grid balance can be ensured both when there is plenty of energy and when there is less.
-Mi a gond vele? angolul: Building reservoirs is expensive and takes a long time, and they can also cause environmental impacts on water bodies.
-Mennyire bizonyított? angolul: How reservoirs work is well known, though environmental impacts and applicability in different places need further research.
+Mire jó? angolul: A pumped hydro reservoir stores a great deal of energy cheaply, for hours or even weeks. Today 99% of the world's stored electricity is in such reservoirs.
+Mi a gond vele? angolul: Most of these systems are built on rivers, which harms the river's wildlife. Water can also be pumped up and down between two smaller basins away from rivers, but few such plants are working yet.
+Mennyire bizonyított? angolul: When water is pumped up and then let down, about 80% of the electricity put in comes back. The turbine alone makes electricity at about 90% efficiency.
 Forrás: Wikipédia: Avče szivattyús energiatározó (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Av%C4%8De_szivatty%C3%BAs_energiat%C3%A1roz%C3%B3
 Forrás: A review of pumped hydro energy storage (2021) – https://doi.org/10.1088/2516-1083/abeb5b
 Forrás: A Review of Pumped Hydro Storage Systems (2023) – https://doi.org/10.3390/en16114516
@@ -251,18 +252,20 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyit spórolhat a gyárakban a hőszivattyú?
 Röviden: Sok gyár forró vizet és gőzt használ. Ipari hőszivattyú is előállíthatja áramból.
 Ha kikutatod:
-Mire jó?: A gyárakban a hőszivattyúk segíthetnek csökkenteni a fűtési költségeket, mivel kevesebb fosszilis energiát igényelnek, és a hőt újrahasznosítják, így csökkentik a klímaváltozás kockázatát.
-Mi a gond vele?: A hőszivattyúk alkalmazása a gyárakban még nem elterjedt, mert magas a kezdőköltség, és a rendszerhez különleges tervezés szükséges. Ezenkívül a hőszivattyúk hatékony működéséhez bizonyos feltételek is kellenek, például megfelelő hőforrások.
-Mennyire bizonyított?: A hőszivattyúk hatékonyságáról és az ipari alkalmazásukról már sok tudományos tanulmány szól, de a pontos költségmegtakarítás és a hatékonyság mértéke attól függ, milyen körülmények között alkalmazzák őket.
+Mire jó?: Az ipari hőszivattyú a gyár hulladékhőjét hasznosítja újra: árammal melegebbé teszi, és visszavezeti a gyártásba.
+Mi a gond vele?: A mai ipari hőszivattyúk legfeljebb kb. 150–160 fokos hőt adnak, ezért a forróbb hőt igénylő gyártáshoz nem elegendők.
+Mennyire bizonyított?: A piacon kapható, magas hőmérsékletű hőszivattyúk egységnyi áramból 2,4–5,8 egységnyi hőt adnak. Egy 2019-es számítás szerint az EU-ban a mai technológiával a gyárak hőigényének 1,5%-át, évente 28 terawattórát lehetne így fedezni.
 Kérdés angolul: How much can heat pumps save in factories?
 Röviden angolul: Many factories use hot water and steam. Industrial heat pumps can make it from electricity.
 Ha kikutatod angolul:
-Mire jó? angolul: In factories, heat pumps can help reduce heating costs because they require less fossil energy and recycle heat, thus reducing the risk of climate change.
-Mi a gond vele? angolul: Using heat pumps in factories is not yet widespread because initial costs are high and special design is required for the system. In addition, certain conditions are needed for heat pumps to work efficiently, such as suitable heat sources.
-Mennyire bizonyított? angolul: Many scientific studies already address the efficiency of heat pumps and their industrial use, though the exact cost savings and degree of efficiency depend on the conditions under which they are applied.
+Mire jó? angolul: An industrial heat pump reuses the factory's waste heat: it makes it hotter with electricity and feeds it back into production.
+Mi a gond vele? angolul: Today's industrial heat pumps deliver heat of about 150–160 degrees at most, so they are not enough for production that needs hotter heat.
+Mennyire bizonyított? angolul: High-temperature heat pumps on the market give 2.4–5.8 units of heat from one unit of electricity. A 2019 calculation found that with today's technology 1.5% of the heat demand of factories in the EU, 28 terawatt-hours a year, could be covered this way.
 Forrás: Energy flexible heat pumps in industrial energy systems: A review (2023) – https://doi.org/10.1016/j.egyr.2022.12.110
 Forrás: Review of Business Models for Industrial Heat Pumps (2023) – https://doi.org/10.52202/069564-0068
 Forrás: Defining an industrial heat pump: A review & synthesis (2025) – https://doi.org/10.1016/j.ecmx.2025.101442
+Forrás: High temperature heat pumps: Market overview, state of the art, research status, refrigerants, and application potentials (2018) – https://doi.org/10.1016/j.energy.2018.03.166
+Forrás: Estimating the potential of industrial (high-temperature) heat pumps for exploiting waste heat in EU industries (2019) – https://doi.org/10.1016/j.applthermaleng.2019.04.082
 Lektorálva: igen
 --- technikai ---
 Keresés: industrial heat pumps decarbonization potential process heat|high temperature heat pump industrial applications
@@ -276,19 +279,21 @@ Korszak: III. (Átalakulás)
 Kérdés: Mennyi kibocsátást spórol a biogáz?
 Röviden: A trágya és az ételmaradék erjesztésekor éghető gáz keletkezik.
 Ha kikutatod:
-Mire jó?: A biogáz energiát tud nyújtani, például főzéshez, melegvíz-előállításhoz, vagy villamos energiává alakítható, így csökkentheti a földgázfüggőséget.
-Mi a gond vele?: A biogáz nem teljesen tisztított formájában káros anyagokat is tartalmazhat, amelyek környezeti károsodást okozhatnak, és a tisztítás költséges lehet.
-Mennyire bizonyított?: A tudomány bizonyítja, hogy a biogáz energiatermelésre használható, de a tisztítási módszerek és hatásuk továbbra is vizsgálás alatt állnak.
+Mire jó?: A biogáz trágyából, növényi maradékból és ételhulladékból készül. Így az a metán, amely a hulladék bomlásakor a levegőbe jutna, hasznos energiává válik.
+Mi a gond vele?: Ha a gáz tisztításakor metán szökik el, az jelentősen csökkentheti a biogáz klímavédelmi hasznát. A tisztított biogáz (biometán) ma többnyire drágább a földgáznál.
+Mennyire bizonyított?: A Nemzetközi Energiaügynökség szerint ha a világ teljesíti a párizsi célokat, a biometán 2040-ben évente kb. 1 milliárd tonna üvegházhatású gáz kibocsátását előzheti meg. Ebben benne van a kiváltott földgáz szén-dioxidja és a bomló hulladék metánja is.
 Kérdés angolul: How much emission does biogas save?
 Röviden angolul: Fermenting manure and food waste produces a gas that can be burned.
 Ha kikutatod angolul:
-Mire jó? angolul: Biogas can provide energy, for example for cooking or hot water production, or can be converted into electricity, thus reducing dependence on natural gas.
-Mi a gond vele? angolul: If not fully purified, biogas can also contain harmful substances that can cause environmental damage, and purification can be expensive.
-Mennyire bizonyított? angolul: Science shows that biogas can be used for energy production, though purification methods and their effects remain under investigation.
+Mire jó? angolul: Biogas is made from manure, plant residues and food waste. This way the methane that would reach the air as the waste rots becomes useful energy.
+Mi a gond vele? angolul: If methane escapes when the gas is cleaned, it can greatly reduce the climate benefit of biogas. Cleaned biogas (biomethane) is mostly more expensive than natural gas today.
+Mennyire bizonyított? angolul: According to the International Energy Agency, if the world meets the Paris goals, biomethane could prevent about 1 billion tonnes of greenhouse gas emissions a year in 2040. This includes the carbon dioxide of the natural gas it replaces and the methane of rotting waste.
 Forrás: Wikipédia: Biogáz (hu, CC BY-SA 4.0) – https://hu.wikipedia.org/wiki/Biog%C3%A1z
 Forrás: Biogas-to-biomethane upgrading: A comparative review and assessment in a life cycle perspective (2020) – https://doi.org/10.1016/j.rser.2020.110588
 Forrás: Life cycle assessment of electricity from biogas: A systematic literature review (2018) – https://doi.org/10.1002/ep.13133
 Forrás: A Review of the Life Cycle Analysis of a Solar Biogas Hybrid System for Power Generation (2025) – https://doi.org/10.21203/rs.3.rs-6606830/v1
+Forrás: IEA – Outlook for biogas and biomethane: Prospects for organic growth (2020) – https://www.iea.org/reports/outlook-for-biogas-and-biomethane-prospects-for-organic-growth
+Forrás: Environmental impact of biogas: A short review of current knowledge (2018) – https://doi.org/10.1080/10934529.2018.1459076
 Lektorálva: igen
 --- technikai ---
 Keresés: biogas anaerobic digestion greenhouse gas emissions savings|biomethane life cycle emissions|anaerobic digestion food waste life cycle assessment
@@ -481,18 +486,18 @@ Keresés: oil gas supply chain methane emissions measurement inventory
 
 === legkondi ===
 Korszak: II. (Alkalmazkodás)
-Kérdés: Mennyi áramot visz el a légkondicionálás a melegben?
+Kérdés: Mennyi áramot használ el a légkondicionálás a melegben?
 Röviden: Ahogy melegszik a Föld és nő a jólét, egyre több családnak lesz légkondicionálója. Ez sok áramot igényel.
 Ha kikutatod:
 Mire jó?: Ha időben számolnak vele, több tiszta áram, jobb szigetelés és hatékonyabb gépek kellenek, hogy a hűtés ne növelje a kibocsátást.
 Mi a gond vele?: A légkondicionáló életet ment a hőségben, ezért nem lehet egyszerűen lemondani róla. A régi gépek hűtőgáza is melegít.
-Mennyire bizonyított?: Mexikói háztartások adatai szerint a jövedelem és a hőmérséklet emelkedésével gyorsan terjed a légkondicionálás: néhány évtized alatt szinte minden meleg vidéken általánossá válik. Ez jelentősen növeli az áramfogyasztást.
+Mennyire bizonyított?: A légkondicionálók és a ventilátorok ma az épületek áramfogyasztásának közel 20%-át, a világ teljes áramfogyasztásának kb. 10%-át használják. Ha nem lépünk, a hűtés energiaigénye 2050-re több mint háromszorosára nő. Hatékonyabb gépekkel ez 45%-kal kisebb lehetne.
 Kérdés angolul: How much electricity does air conditioning use in the heat?
 Röviden angolul: As the Earth warms and incomes rise, more and more families get air conditioners. They use a lot of power.
 Ha kikutatod angolul:
 Mire jó? angolul: If planned in time, more clean power, better insulation and efficient machines can keep cooling from raising emissions.
 Mi a gond vele? angolul: Air conditioning saves lives in heatwaves, so it cannot simply be given up. Refrigerant gases in old units also warm the climate.
-Mennyire bizonyított? angolul: Data from Mexican households show that air conditioning spreads quickly as income and temperature rise: within a few decades it will be nearly universal in all warm areas. This raises electricity use substantially.
+Mennyire bizonyított? angolul: Air conditioners and fans today use nearly 20% of the electricity consumed in buildings and about 10% of the world's total electricity. If we do nothing, the energy needed for cooling will more than triple by 2050. With more efficient machines it could be 45% smaller.
 Forrás: Contribution of air conditioning adoption to future energy use under global warming (2015) – https://doi.org/10.1073/pnas.1423558112
 Forrás: IEA – The Future of Cooling (2018) – https://www.iea.org/reports/the-future-of-cooling
 Lektorálva: igen
